@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My Porsche Feedback</title>
+  <script src="https://cdn.ui.porsche.com/porsche-design-system/components-js/latest/components-js/components-js.min.js"></script>
+  <style>
+    body { margin: 0; padding: 2rem; font-family: "Porsche Next", Arial, sans-serif; }
+    .grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); margin-top: 1.5rem; }
+    .filters { display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 1.5rem; }
+    .filters > * { min-width: 220px; }
+    .meta { display: flex; gap: .5rem; flex-wrap: wrap; margin: .5rem 0; }
+    blockquote { margin: .75rem 0 0; padding-left: .75rem; border-left: 2px solid currentColor; opacity: .75; }
+  </style>
+</head>
+<body>
+  <p-heading size="xx-large" tag="h1">My Porsche App Feedback</p-heading>
+  <p-text id="count"></p-text>
+
+  <div class="filters">
+    <p-select id="f-source" name="source" label="Source"></p-select>
+    <p-select id="f-sentiment" name="sentiment" label="Sentiment"></p-select>
+    <p-select id="f-theme" name="theme" label="Theme"></p-select>
+  </div>
+
+  <div class="grid" id="list"></div>
+
+  <script>
+    const ALL = "All";
+    const colors = { Positive: "success", Negative: "error", Mixed: "warning", Neutral: "neutral-contrast-high" };
+    let rows = [];
+
+    const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+    const safeUrl = (u) => (/^https?:\/\//i.test(u) ? u : "#");
+
+    function fillSelect(id, values) {
+      const el = document.getElementById(id);
+      el.innerHTML = [ALL, ...values].map((v) => `<p-select-option value="${esc(v)}">${esc(v)}</p-select-option>`).join("");
+      el.value = ALL;
+    }
+
+    function render() {
+      const src = document.getElementById("f-source").value || ALL;
+      const sen = document.getElementById("f-sentiment").value || ALL;
+      const thm = document.getElementById("f-theme").value || ALL;
+      const shown = rows
+        .filter((r) => (src === ALL || r.source === src) && (sen === ALL || r.sentiment === sen) && (thm === ALL || (r.themes || []).includes(thm)))
+        .sort((a, b) => String(b.postDate || b.collectedAt).localeCompare(String(a.postDate || a.collectedAt)));
+      document.getElementById("count").textContent = `${shown.length} of ${rows.length} items`;
+      document.getElementById("list").innerHTML = shown.map((r) => `
+        <article>
+          <p-heading size="medium" tag="h2">${esc(r.title)}</p-heading>
+          <div class="meta">
+            <p-tag>${esc(r.source)}</p-tag>
+            <p-tag color="${colors[r.sentiment] || "background-surface"}">${esc(r.sentiment)}</p-tag>
+            ${(r.themes || []).map((t) => `<p-tag color="background-surface">${esc(t)}</p-tag>`).join("")}
+            ${r.duplicate ? '<p-tag color="warning">Possible duplicate</p-tag>' : ""}
+          </div>
+          <p-text size="small">${esc(r.summary)}</p-text>
+          <blockquote><p-text size="small">${esc(r.rawExcerpt)}</p-text></blockquote>
+          <p-text size="x-small">${esc(r.postDate || "date unknown")} · <p-link-pure href="${esc(safeUrl(r.sourceUrl))}" target="_blank" rel="noopener noreferrer" icon="none">Source</p-link-pure></p-text>
+        </article>`).join("");
+    }
+
+    fetch("data/feedback.json").then((r) => r.json()).then((data) => {
+      rows = data;
+      fillSelect("f-source", [...new Set(rows.map((r) => r.source))].sort());
+      fillSelect("f-sentiment", ["Positive", "Neutral", "Negative", "Mixed"]);
+      fillSelect("f-theme", [...new Set(rows.flatMap((r) => r.themes || []))].sort());
+      ["f-source", "f-sentiment", "f-theme"].forEach((id) => document.getElementById(id).addEventListener("update", render));
+      render();
+    });
+  </script>
+</body>
+</html>
