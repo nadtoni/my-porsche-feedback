@@ -1,0 +1,192 @@
+[
+ {
+  "id": "nostart",
+  "kind": "problem",
+  "title": "Charging won't start or can't be controlled",
+  "summary": "Porsche's own support lists several reasons charging may not start: an active timer, plug issues, failed authentication or incompatible chargers.",
+  "hmw": "How might we explain why charging didn't start, right where it happens?",
+  "tries": [
+   "Select Direct Charging",
+   "Check charging timers and profiles",
+   "Use compatibility mode"
+  ],
+  "short": "Won't start",
+  "step": "Starting",
+  "domain": "public",
+  "customerValue": "Drivers know why charging didn't start and can fix it on the spot.",
+  "businessValue": "Fewer support calls and dealer visits about 'charging not possible'."
+ },
+ {
+  "id": "schedule",
+  "kind": "problem",
+  "title": "Departure time can't be set after an app update",
+  "summary": "After app version 15, setting a departure time fails with “Something went wrong”. Reinstalling and logging out don't help.",
+  "hmw": "How might we make scheduling failures explain themselves and be recoverable?",
+  "tries": [
+   "Reinstall the app",
+   "Log out and back in"
+  ],
+  "short": "Departure time",
+  "step": "Planning",
+  "domain": "home",
+  "customerValue": "Departure charging works, so the car is ready when they leave.",
+  "businessValue": "Fewer reinstall and support cases after app releases."
+ },
+ {
+  "id": "pub-session-wont-start",
+  "kind": "problem",
+  "title": "Public charging session won't start",
+  "short": "Session won't start",
+  "summary": "Plug & Charge and in-app starts fail at Electrify America and Ionity chargers with errors like 'server unreachable', 'payment declined' or 'charging not possible'. Owners fall back to calling the network, paying manually or resetting the car.",
+  "hmw": "How might we make starting a public charge work the first time, and tell drivers exactly what to do when it doesn't?",
+  "tries": [],
+  "step": "Starting",
+  "domain": "public",
+  "customerValue": "A charge starts the first time, so no time is lost at the charger.",
+  "businessValue": "Fewer failed paid sessions, protecting Charging Service retention."
+ },
+ {
+  "id": "pub-planner-unreliable",
+  "kind": "problem",
+  "title": "Charge planner and map can't be trusted",
+  "short": "Unreliable planner",
+  "summary": "Charger availability disappears or is wrong, planned stops can have no working chargers, and drivers cannot prefer a network such as Ionity. They cross-check third-party apps for every trip.",
+  "hmw": "How might we give drivers a charge plan and live availability they can rely on without cross-checking other apps?",
+  "tries": [],
+  "step": "Finding",
+  "domain": "public",
+  "customerValue": "Trips are planned without cross-checking other apps.",
+  "businessValue": "The Porsche app stays the default for trips, not a third-party planner."
+ },
+ {
+  "id": "pub-cost-unclear",
+  "kind": "problem",
+  "title": "Unclear what public charging costs",
+  "short": "Unclear costs",
+  "summary": "Owners don't understand what Porsche Charging Service includes or costs after the free period, and can't assign cards or addresses per car. Some features also appear locked behind a paid subscription.",
+  "hmw": "How might we make charging prices, billing and subscription terms clear before and after every session?",
+  "tries": [],
+  "step": "Paying",
+  "domain": "public",
+  "customerValue": "They know the price before and after every session.",
+  "businessValue": "Fewer billing queries and less churn when the free period ends."
+ },
+ {
+  "id": "home-wallbox-wont-sync",
+  "kind": "problem",
+  "title": "Wallbox and car won't stay in sync",
+  "short": "Out of sync",
+  "summary": "Owners can't pair a home charger with the app, or find the app blank, stuck or showing the wrong charging status. Some chargers shipped with the car aren't supported at all.",
+  "hmw": "How might we make pairing a home charger easy and keep the app's charging status accurate?",
+  "tries": [],
+  "step": "Connecting",
+  "domain": "home",
+  "customerValue": "Pairing works and the app shows the true charging status.",
+  "businessValue": "Fewer Wallbox and app support cases, and fewer returns."
+ },
+ {
+  "id": "home-schedule-wont-run",
+  "kind": "problem",
+  "title": "Home charging schedule doesn't run",
+  "short": "Schedule fails",
+  "summary": "Scheduled or departure-based charging pauses, never starts, or phantom timers appear, and fixes such as factory resets often don't work. Owners end up starting charges manually.",
+  "hmw": "How might we make scheduled home charging start reliably when the driver expects it?",
+  "tries": [],
+  "step": "Planning",
+  "domain": "home",
+  "customerValue": "The car charges when they expect, without starting it by hand.",
+  "businessValue": "Less trust lost in the app and fewer service contacts."
+ },
+ {
+  "id": "home-timers-too-complex",
+  "kind": "problem",
+  "title": "Charging timers are too complicated",
+  "short": "Complex timers",
+  "summary": "Profiles, timers, minimum charge and preferred periods interact in ways owners find confusing, with no weekday/weekend schedules. Tesla-style simplicity is the common comparison.",
+  "hmw": "How might we let drivers set a simple charging plan without learning profile and timer rules?",
+  "tries": [],
+  "step": "Setting up",
+  "domain": "home",
+  "customerValue": "A simple plan, set once, without learning profile rules.",
+  "businessValue": "Higher use of scheduled charging and fewer setup questions."
+ },
+ {
+  "id": "home-tariff-apps-clash",
+  "kind": "problem",
+  "title": "Smart tariff apps clash with Porsche",
+  "short": "Tariff conflicts",
+  "summary": "Octopus Intelligent and third-party chargers fight with the car's profiles and timers, causing charges to 100%, 'charging not possible' errors or no charge at all. Owners disable Porsche timers to cope.",
+  "hmw": "How might we let drivers charge on cheap tariffs without conflicts between Porsche and third-party scheduling?",
+  "tries": [],
+  "step": "Planning",
+  "domain": "home",
+  "customerValue": "Cheap-tariff charging works without the car and tariff app fighting.",
+  "businessValue": "Keeps owners on Porsche's app instead of switching to third-party tariff apps."
+ },
+ {
+  "id": "pub-planner-lacks-filters",
+  "kind": "problem",
+  "title": "Charge planner can't be filtered to my networks, price or amenities",
+  "short": "No planner filters",
+  "summary": "Drivers want to limit the map and route plan to their own charging providers, to price, to stop duration and to places with food or restrooms. Without these filters the plan feels generic and sometimes proposes the wrong operators or networks.",
+  "hmw": "How might we let drivers shape charge plans around their own networks, budget and breaks?",
+  "tries": [
+   "Set preferred stations in the filter",
+   "Plan stops by hand",
+   "Compare with other brands' apps"
+  ],
+  "step": "Planning",
+  "domain": "public",
+  "customerValue": "Drivers get charge stops on the networks they actually use, with the amenities they need.",
+  "businessValue": "A more convincing charging proposition lifts use of Porsche Charging Service and wins EV buyers comparing apps."
+ },
+ {
+  "id": "home-status-stale",
+  "kind": "problem",
+  "title": "Charging status is missing or out of date in the app",
+  "short": "Stale status",
+  "summary": "Home chargers drivers report that the charge level and charging process stop updating, vanish after an update, or lose the connection to the car for days. They can then neither see nor control a session.",
+  "hmw": "How might we keep charging status trustworthy and say clearly when it is stale?",
+  "tries": [
+   "Refresh or reinstall the app",
+   "Contact Porsche support",
+   "Check the car on its own display"
+  ],
+  "step": "Monitoring",
+  "domain": "home",
+  "customerValue": "Drivers can trust the charge level and know when data is old.",
+  "businessValue": "Fewer support contacts and better store ratings from EV owners."
+ },
+ {
+  "id": "home-charging-insights-thin",
+  "kind": "problem",
+  "title": "Charging progress and insights are too thin",
+  "short": "Thin insights",
+  "summary": "Drivers want richer, live charging information: progress on the lock screen or Dynamic Island, finer-grained percentage updates, charging statistics and power curves. Some data is hidden or behind a paywall.",
+  "hmw": "How might we show charging progress and history where drivers already look?",
+  "tries": [
+   "Open the app and unlock the phone to check",
+   "Compare with BMW, Tesla or Audi apps"
+  ],
+  "step": "Monitoring",
+  "domain": "home",
+  "customerValue": "Drivers see charging progress at a glance without opening the app.",
+  "businessValue": "Richer charging insight raises daily engagement and perceived app quality."
+ },
+ {
+  "id": "home-fixed-start-time",
+  "kind": "problem",
+  "title": "Can't start charging at a fixed clock time",
+  "short": "No fixed start",
+  "summary": "Schedules are tied to a departure time and charge level, so drivers cannot simply say start charging at a given hour. They find the timer model less useful than a plain start time.",
+  "hmw": "How might we let drivers schedule charging by clock time as well as by departure?",
+  "tries": [
+   "Use departure time",
+   "Switch direct charging on and off manually"
+  ],
+  "step": "Setting up",
+  "domain": "home",
+  "customerValue": "Drivers can match charging to cheap-rate windows without guessing.",
+  "businessValue": "Fewer complaints about scheduling and better fit with smart tariffs."
+ }
+]

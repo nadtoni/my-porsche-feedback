@@ -1,0 +1,1742 @@
+[
+ {
+  "id": "2925994f",
+  "title": "Porsche Connect app frustrations: PCM reset leads to login blocked",
+  "source": "Reddit",
+  "sourceUrl": "https://www.reddit.com/r/Taycan/comments/1twsq8p/porsche_connect_app_frustrations/",
+  "postDate": null,
+  "collectedAt": "2026-06-29T08:30:00",
+  "summary": "A Taycan owner reports the My Porsche app stopped connecting for ~5 days. After Porsche support advised a factory reset of the PCM, the owner can no longer log into their account in the car (“Logging in is currently not possible. Please try again later”), leaving them stuck using the Guest profile and potentially needing a dealer visit.",
+  "sentiment": "Negative",
+  "themes": [
+   "Account",
+   "Bugs",
+   "Connectivity"
+  ],
+  "rawExcerpt": "“My app stopped connecting… had me factory reset the PCM. Now I cannot log in… ‘Logging in is currently not possible. Please try again later’.”",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app"
+ },
+ {
+  "id": "f0f4f2c2",
+  "title": "Reddit: “My Porsche Connect Services worth it?” — perceived low value + reliability concerns",
+  "source": "Reddit",
+  "sourceUrl": "https://www.reddit.com/r/Taycan/comments/1cwn1hx/porsche_connect_services_worth_it/",
+  "postDate": null,
+  "collectedAt": "2026-06-15T08:30:00",
+  "summary": "A Taycan owner asks whether Porsche Connect/My Porsche app services are worth paying for and which features matter most (e.g., preheat/precool, charging, locating the car). Replies emphasize that reliability can be spotty and that value depends on use cases like charging status and climate control.",
+  "sentiment": "Neutral",
+  "themes": [],
+  "rawExcerpt": "“The biggest features for me are the preheat precool, charging… and the locate my car.”",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app"
+ },
+ {
+  "id": "a192c20e",
+  "title": "Reddit: “She’s here!” — Porsche Connect/My Porsche app described as ‘completely useless’",
+  "source": "Reddit",
+  "sourceUrl": "https://www.reddit.com/r/Porsche/comments/rjpt9a/shes_here_and_i_have_questions_about_porsche/",
+  "postDate": null,
+  "collectedAt": "2026-06-15T08:30:00",
+  "summary": "In a discussion about Porsche Connect, a commenter asserts the app is “completely useless,” listing missing/blocked capabilities like vehicle status, trip info, lock/unlock, and sending navigation destinations. The post reflects frustration with basic connected-car expectations not being met.",
+  "sentiment": "Negative",
+  "themes": [
+   "Connectivity",
+   "UX"
+  ],
+  "rawExcerpt": "“The app will be completely useless… you won't be able to check your car status… lock/unlock… send navigation destinations”",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app"
+ },
+ {
+  "id": "5788ca52",
+  "title": "Reddit: “Love all this high end fancy tech!!” — app looks great but routing is terrible",
+  "source": "Reddit",
+  "sourceUrl": "https://www.reddit.com/r/Taycan/comments/1p2kdju/love_all_this_high_end_fancy_tech_with_porsche/",
+  "postDate": null,
+  "collectedAt": "2026-06-15T08:30:00",
+  "summary": "A Taycan owner praises the My Porsche/Porsche Connect app’s presentation and “fancy tech,” but calls it flaky. They specifically complain that routing—especially dynamic routing—performs poorly, which reflects badly on Porsche’s overall tech experience.",
+  "sentiment": "Mixed",
+  "themes": [
+   "Performance",
+   "UX"
+  ],
+  "rawExcerpt": "“The app is good but flakey… Looks fantastic in full screen but routing (especially dynamic) is terrible.”",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app"
+ },
+ {
+  "id": "263c1a7f",
+  "title": "Widget + watch app now available (users notice new options)",
+  "source": "Reddit",
+  "sourceUrl": "https://www.reddit.com/r/Taycan/comments/1mnwvrn/widget_and_watch_app_now_available_for_my_porsche/",
+  "postDate": null,
+  "collectedAt": "2026-06-08T08:30:00",
+  "summary": "A Taycan subreddit user asks whether others have noticed that phone widgets and a watch app are now available for the My Porsche app. The post suggests a recent rollout that makes key vehicle info and controls accessible from the home screen and smartwatch, which users view as a helpful convenience.",
+  "sentiment": "Positive",
+  "themes": [
+   "UX"
+  ],
+  "rawExcerpt": "“Anyone else notice that phone widgets and watch apps are now available for the My Porsche app?”",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app"
+ },
+ {
+  "id": "1332171c",
+  "title": "Not possible to log in to the Porsche ID in the car (Taycan subreddit)",
+  "source": "Reddit",
+  "sourceUrl": "https://www.reddit.com/r/Taycan/comments/1i8hy55/not_possible_to_log_in_to_the_porsche_id_in_the/",
+  "postDate": null,
+  "collectedAt": "2026-05-10T08:29:00",
+  "summary": "A new owner reports they cannot log in to Porsche ID in the car for several days. They are asking for any fix or workaround, suggesting an onboarding/login flow issue in-vehicle that likely impacts My Porsche account connectivity.",
+  "sentiment": "Negative",
+  "themes": [
+   "Account",
+   "Login"
+  ],
+  "rawExcerpt": "Any fix to it? Just got the car and it has been like this few days already.",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app"
+ },
+ {
+  "id": "c0621644",
+  "title": "Can't login to MyPorsche app due to WebKit being outdated (jailbreak subreddit)",
+  "source": "Reddit",
+  "sourceUrl": "https://www.reddit.com/r/jailbreak/comments/1so5ps3/cant_login_to_myporsche_app_due_to_webkit_being/",
+  "postDate": null,
+  "collectedAt": "2026-05-10T08:29:00",
+  "summary": "A user reports being unable to log in to the My Porsche app and suspects the embedded Safari/WebKit login flow is failing due to an outdated WebKit component on their device setup. They note the login page works in an alternative browser engine but can’t be used inside the app.",
+  "sentiment": "Negative",
+  "themes": [
+   "Login"
+  ],
+  "rawExcerpt": "The login pages works fine on [another] browser which uses Gecko but I can't get the Porsche app to use it instead of Safari to login.",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app"
+ },
+ {
+  "id": "7335b289",
+  "title": "My Porsche Log In issue (Taycan subreddit)",
+  "source": "Reddit",
+  "sourceUrl": "https://www.reddit.com/r/Taycan/comments/1ljvd1u/my_porsche_log_in_issue/",
+  "postDate": null,
+  "collectedAt": "2026-05-10T08:29:00",
+  "summary": "A user reports being unable to log in to My Porsche. They note the car shows LTE connectivity, but they still can’t connect from the phone app and are looking for a solution.",
+  "sentiment": "Negative",
+  "themes": [
+   "Connectivity",
+   "Login"
+  ],
+  "rawExcerpt": "Does anyone have a solution for the failure of My Porsche log in? The car is connected to the internet as the PCM says LTE. I tried connecting from the phone app to no avail.",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app"
+ },
+ {
+  "id": "227ddcef",
+  "title": "2026 owners report “Porsche Connected Services inactive” after app update",
+  "source": "Reddit",
+  "sourceUrl": "https://www.reddit.com/r/Porsche/comments/1st4uvf/porsche_connect_services_inactive/",
+  "postDate": null,
+  "collectedAt": "2026-05-09T08:30:00",
+  "summary": "A new 2026 911 owner reports that Porsche Connect and the My Porsche app worked for a few days, then both the app and PCM began showing “Porsche Connected Services inactive.” Multiple commenters with new 2026 models (Panamera, Carrera, Taycan) report the same issue and suspect it started after an iPhone app update around 4/18–4/19, with support escalating to Germany.",
+  "sentiment": "Negative",
+  "themes": [
+   "Account",
+   "Connectivity"
+  ],
+  "rawExcerpt": "“the app shows ‘Porsche Connected Services inactive’ … pcm says the same … worked perfectly for the first 3 days … after the 4/18-19 update.”",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app"
+ },
+ {
+  "id": "4de5ef16",
+  "title": "MacanEV owner: My Porsche app stops working depending on which key/profile is used",
+  "source": "Reddit",
+  "sourceUrl": "https://www.reddit.com/r/MacanEV/comments/1t1ig5k/porse_app_stop_working_after_a_day/",
+  "postDate": "2026-05-02",
+  "collectedAt": "2026-05-09T08:30:00",
+  "summary": "A MacanEV subreddit post describes the My Porsche app working briefly and then stopping. The poster later identifies that the car has two keys and their spouse’s profile had Connect turned off while theirs was on; whenever the other profile/key was used to unlock or drive, app connectivity stopped, and it resumed when the profile with Connect enabled was used. They suggest checking both keys and driver profiles if the app stops working intermittently.",
+  "sentiment": "Neutral",
+  "themes": [
+   "Account",
+   "Connectivity"
+  ],
+  "rawExcerpt": "“Car has two keys… in her profile Connect was off… in my it was on… that seems to be why it stopped working anytime she drove or unlocked the car.”",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app"
+ },
+ {
+  "id": "1ff60df0",
+  "title": "My Porsche app update (user says it’s pretty good; compares favorably to Audi)",
+  "source": "Reddit",
+  "sourceUrl": "https://www.reddit.com/r/Taycan/comments/1svj64p/my_porsche_app_update/",
+  "postDate": "2026-04-25",
+  "collectedAt": "2026-06-08T08:30:00",
+  "summary": "A Taycan subreddit user shares that, in their experience, the My Porsche app is \"pretty good\" and contrasts it with friends’ experiences using the Audi Q4 app, which they describe as terrible. The post implies relative satisfaction and positions the Porsche app as stronger than some competitors’ companion apps.",
+  "sentiment": "Positive",
+  "themes": [
+   "UX"
+  ],
+  "rawExcerpt": "“To be fair, the Porsche app is pretty good IMHO. A couple of friends have Audi Q4s and their app is terrible.”",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app"
+ },
+ {
+  "id": "e40a02dc",
+  "title": "Reddit: App stops updating status, preheat not working despite 4G (Taycan)",
+  "source": "Reddit",
+  "sourceUrl": "https://www.reddit.com/r/Taycan/comments/1k5i345/porsche_app_stops_updating/",
+  "postDate": null,
+  "collectedAt": "2026-04-12T08:30:00",
+  "summary": "A Taycan owner says the My Porsche app has shown the same vehicle status for days while claiming it is “just updated.” They also note remote preheating is not working, even though the car appears connected to the mobile network, suggesting a backend or vehicle connectivity sync issue.",
+  "sentiment": "Negative",
+  "themes": [],
+  "rawExcerpt": "My Porsche app is showing the same status since 3 days, despite saying “just updated”. And definitely it’s not preheating! The car says it’s connected to 4G network…",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app"
+ },
+ {
+  "id": "2feba6a3",
+  "title": "System-wide My Porsche app outage reported (Taycan subreddit)",
+  "source": "Reddit",
+  "sourceUrl": "https://www.reddit.com/r/Taycan/comments/1qlymf4/my_porsche_app_not_working_complete_outage_for/",
+  "postDate": null,
+  "collectedAt": "2026-04-11T08:30:00",
+  "summary": "A user reports the My Porsche app is not working and suggests it may be a broader outage. They claim Porsche support indicated it was a system-wide problem and that teams in Germany were aware and working on a fix. This indicates perceived instability and dependency on backend services.",
+  "sentiment": "Negative",
+  "themes": [
+   "Bugs",
+   "Connectivity",
+   "Performance"
+  ],
+  "rawExcerpt": "“I was told there was a system-wide problem and that ‘Germany is aware and working to fix it.’”",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app"
+ },
+ {
+  "id": "b2530687",
+  "title": "Remote lock/unlock commands slow; major features break after updates (iOS App Store review)",
+  "source": "App Store (iOS)",
+  "sourceUrl": "https://apps.apple.com/us/app/my-porsche/id1542743354",
+  "postDate": null,
+  "collectedAt": "2026-04-11T08:30:00",
+  "summary": "A reviewer says remote lock/unlock and remote heat/cool can take 30–60 seconds to reach the vehicle, which feels unacceptably slow. They also mention a version update that “completely broke” Remote Park Assist on the Taycan, criticizing quality assurance. The review indicates improvement over time but continued performance and reliability problems.",
+  "sentiment": "Mixed",
+  "themes": [],
+  "rawExcerpt": "“Remote lock/unlock… take 30–60 seconds… v10 completely broke remote park assist… fix it and do better with QA.”",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app"
+ },
+ {
+  "id": "11821959",
+  "title": "App Store reviews (recent): redesign + reliability issues",
+  "source": "App Store (iOS)",
+  "sourceUrl": "https://apps.apple.com/us/app/my-porsche/id1542743354?see-all=reviews&platform=iphone",
+  "postDate": null,
+  "collectedAt": "2026-04-11T08:30:00",
+  "summary": "Recent iOS App Store reviews mention that a redesign/upgrade looks better but core functionality still feels unreliable. Repeated themes include inconsistent remote lock/unlock and remote climate actions, missing/removed features (e.g., build/vehicle creation tracking), and lack of security notifications (e.g., doors/tailgate).",
+  "sentiment": "Mixed",
+  "themes": [
+   "Bugs",
+   "Notifications",
+   "Performance",
+   "UX"
+  ],
+  "rawExcerpt": "Examples from recent reviews: “With the last app upgrade, that information disappeared…”, “looks pretty but definitely didn’t fix the problems… remote unlocking/locking… only work… about 50% of the time”, “No notifications when doors are unlocked…”",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app"
+ },
+ {
+  "id": "887037df",
+  "title": "App lost connectivity for months; status messaging changed (TaycanForum)",
+  "source": "Other",
+  "sourceUrl": "https://www.taycanforum.com/forum/threads/my-porsche-app-lost-connectivity-again.33223/",
+  "postDate": null,
+  "collectedAt": "2026-04-11T08:30:00",
+  "summary": "A TaycanForum poster says both car and app lost connectivity previously, then a workshop update restored it, but connectivity was lost again for roughly two months. They note the app used to say “Just updated,” but now admits it is not connecting to the Porsche cloud. The post asks for troubleshooting ideas, reflecting ongoing reliability concerns.",
+  "sentiment": "Negative",
+  "themes": [
+   "Bugs",
+   "Connectivity",
+   "Performance"
+  ],
+  "rawExcerpt": "“The app has been useless… now it’s being truthful about not connecting to the Porsche cloud.”",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app"
+ },
+ {
+  "id": "5a3d113f",
+  "title": "My Porsche web portal retired; app missing vehicle details (owner frustration)",
+  "source": "Reddit",
+  "sourceUrl": "https://www.reddit.com/r/Taycan/comments/1h8azfv/disappointed_to_learn_porsche_has_retired_the_my/",
+  "postDate": null,
+  "collectedAt": "2026-04-10T08:30:00",
+  "summary": "A Taycan owner is frustrated that Porsche retired the My Porsche web portal and pushed users to the app, but the app does not show the same level of vehicle detail they relied on. The post frames the change as a downgrade and questions the rationale behind removing the web experience.",
+  "sentiment": "Negative",
+  "themes": [
+   "Other",
+   "UX"
+  ],
+  "rawExcerpt": "\"the app doesn't have the same set of details on my vehicle\"",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app"
+ },
+ {
+  "id": "a236cc24",
+  "title": "Remote Services troubleshooting (remote features grayed out / privacy mode / subscription)",
+  "source": "Other",
+  "sourceUrl": "https://ask.porsche.com/us/en-US/remote-services-in-app/",
+  "postDate": null,
+  "collectedAt": "2026-04-10T08:30:00",
+  "summary": "Porsche support guidance lists common reasons remote services do not work in the My Porsche app, such as missing vehicle-to-Porsche-ID linking, expired Porsche Connect subscription, privacy mode enabled, or missing remote access authorization. It recommends basic steps like refreshing/reinstalling the app and checking access settings (including for secondary users).",
+  "sentiment": "Neutral",
+  "themes": [
+   "Account",
+   "Connectivity",
+   "Other"
+  ],
+  "rawExcerpt": "\"If remote functions are grayed out, privacy mode might be on.\"",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app"
+ },
+ {
+  "id": "07d34857",
+  "title": "Rennlist: My Porsche app not updating for days (Panamera)",
+  "source": "Other",
+  "sourceUrl": "https://rennlist.com/forums/panamera/1471565-app-not-updating.html",
+  "postDate": null,
+  "collectedAt": "2026-04-07T08:30:00",
+  "summary": "A Rennlist user reports the My Porsche app stopped updating vehicle information for several days despite being normally accurate. They describe trying common troubleshooting steps without success and ask others for ideas, suggesting a service-side or connectivity issue.",
+  "sentiment": "Negative",
+  "themes": [
+   "Bugs",
+   "Connectivity",
+   "Performance"
+  ],
+  "rawExcerpt": "\"My Porsche app, usually so exact, has now not updated in three days...\"",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app"
+ },
+ {
+  "id": "fc1941b4",
+  "title": "Reddit: “data package not activated” after software updates; some PCM services greyed out",
+  "source": "Reddit",
+  "sourceUrl": "https://www.reddit.com/r/Taycan/comments/1r9r90d/odd_data_package_issue_after_software_updates/",
+  "postDate": null,
+  "collectedAt": "2026-04-05T08:30:00",
+  "summary": "A Taycan owner reports that after dealer-performed software updates, some PCM features (e.g., Apple Music/Internet Radio) became greyed out and a message appeared saying the data package was not activated. They note other LTE-dependent services still work, suggesting a partial service/configuration issue rather than total connectivity loss. The post asks how to restore the data package/services and implies the problem may have been triggered by the recent updates.",
+  "sentiment": "Negative",
+  "themes": [
+   "Account",
+   "Connectivity"
+  ],
+  "rawExcerpt": "\"I rebooted the PCM ... got a message that my data package was not activated ... It seems to only affect the services that require the 3 Mb/sec unlimited data package.\"",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app"
+ },
+ {
+  "id": "7c4689c6",
+  "title": "Facebook group: 'Data package not configured' / no remote access; users report fix rolling out",
+  "source": "Facebook Group",
+  "sourceUrl": "https://www.facebook.com/groups/906635230138954/posts/2115471912588607/",
+  "postDate": null,
+  "collectedAt": "2026-04-04T08:30:00",
+  "summary": "A Facebook group post discusses an issue where Porsche Connect services appear misconfigured (e.g., no remote access in the My Porsche app). A follow-up snippet suggests the ongoing problem may have been fixed by Porsche, based on reports elsewhere. The post reflects uncertainty around backend/service reliability and the need for clearer status messaging.",
+  "sentiment": "Mixed",
+  "themes": [
+   "Account",
+   "Connectivity"
+  ],
+  "rawExcerpt": "“This ongoing problem seems to have been fixed by Porsche possibly as early as yesterday based on reports elsewhere.”",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app"
+ },
+ {
+  "id": "e4fc57fa",
+  "title": "Digital Key stops working after ~14 hours + app loses connection (2026 Macan EV)",
+  "source": "Reddit",
+  "sourceUrl": "https://www.reddit.com/r/Porsche/comments/1ruys1t/phonedigital_key_is_a_mess_on_the_2026_macan_ev/",
+  "postDate": null,
+  "collectedAt": "2026-04-03T08:29:00",
+  "summary": "A 2026 Macan EV owner reports that the Porsche Digital Key works initially but then stops working after roughly 14 hours, and they also lose connection with the My Porsche app. They say re-pairing the digital key and key card restores functionality temporarily (about a day) before the issue returns. This suggests an intermittent reliability problem in the digital-key/app connectivity experience.",
+  "sentiment": "Negative",
+  "themes": [
+   "Connectivity",
+   "UX"
+  ],
+  "rawExcerpt": "“Digital key worked, but stopped working after about ~14 hours. I also lost connection with the Porsche App… re-pairing… resolved it for basically a day. But the problem comes back.”",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app"
+ },
+ {
+  "id": "34e23e12",
+  "title": "iOS app shows no vehicle / car disappears despite active Connect subscription",
+  "source": "Reddit",
+  "sourceUrl": "https://www.reddit.com/r/Taycan/comments/1ja1ue2/my_porsche_app_ios_issues/",
+  "postDate": null,
+  "collectedAt": "2026-04-02T08:30:00",
+  "summary": "A Taycan owner reports the My Porsche iOS app intermittently losing the vehicle view, eventually showing nothing and making the car appear to disappear from the app. They note their Porsche Connect subscription is active and in-car functionality still works, suggesting a server-side or account sync issue rather than an in-car connectivity failure. The user is asking if others are seeing the same behavior and what might be causing it.",
+  "sentiment": "Negative",
+  "themes": [
+   "Bugs",
+   "Connectivity"
+  ],
+  "rawExcerpt": "“I was able to see the car earlier, but now it has disappeared… all in-car functionality is working. What gives?”",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app"
+ },
+ {
+  "id": "e4fc57fa",
+  "title": "Digital Key passive entry intermittent (2026 Macan EV, iPhone)",
+  "source": "Reddit",
+  "sourceUrl": "https://www.reddit.com/r/Porsche/comments/1ruys1t/phonedigital_key_is_a_mess_on_the_2026_macan_ev/",
+  "postDate": null,
+  "collectedAt": "2026-04-02T08:30:00",
+  "summary": "A 2026 Macan EV owner reports that Digital Key passive entry via iPhone is unreliable: sometimes the car unlocks on approach, other times nothing happens. Re-pairing the digital key and key card fixes it only briefly, and toggling Bluetooth and soft reboots do not help. The user suspects the car is not maintaining a persistent Bluetooth connection while parked and is looking for a software fix/OTA update.",
+  "sentiment": "Negative",
+  "themes": [
+   "Bugs",
+   "Connectivity",
+   "UX"
+  ],
+  "rawExcerpt": "“Passive entry via iPhone is intermittent — sometimes the car unlocks as I approach, other times nothing happens.”",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app"
+ },
+ {
+  "id": "30781c4e",
+  "title": "Google Play listing + reviews: V19 timeframe update and themes",
+  "source": "Google Play (Android)",
+  "sourceUrl": "https://play.google.com/store/apps/details?id=com.porsche.one&hl=en_US",
+  "postDate": null,
+  "collectedAt": "2026-04-01T08:30:00",
+  "summary": "Google Play shows an update in late April 2026 (aligning with the V19 timeframe). Review themes include app usefulness/functionality gaps, status accuracy problems (e.g., tracking/status being wrong), and account/vehicle connectivity frustrations (e.g., vehicle removed from app).",
+  "sentiment": "Mixed",
+  "themes": [
+   "Bugs",
+   "Connectivity",
+   "UX"
+  ],
+  "rawExcerpt": "Play Store page shows “Updated on Apr 27, 2026”. Review examples: “Track Your Dream… almost always wrong…”, “my car was removed from the app… no way to use remote…”",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app"
+ },
+ {
+  "id": "d4b89248",
+  "title": "App Store review criticizes subscription paywall and limited functionality in My Porsche app",
+  "source": "App Store (iOS)",
+  "sourceUrl": "https://apps.apple.com/us/app/1542743354?see-all=reviews&platform=iphone",
+  "postDate": null,
+  "collectedAt": "2026-03-30T08:30:00",
+  "summary": "An iOS App Store review complains that the My Porsche app offers limited functionality and feels like a “cash grab,” especially because connectivity features can be lost after a couple of years unless the owner pays a subscription fee. The reviewer compares the experience unfavorably to other brands and expresses frustration that a premium-priced vehicle comes with limited connected services without ongoing payment.",
+  "sentiment": "Negative",
+  "themes": [
+   "Other",
+   "UX"
+  ],
+  "rawExcerpt": "The app doesn’t do much... after you own your car for a couple of years, you lose all connectivity, unless you pay a subscription fee... The limited functionality is the app equivalent of a flip phone.",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app"
+ },
+ {
+  "id": "a236cc24",
+  "title": "Ask Porsche: Remote Services in My Porsche app troubleshooting (privacy mode, subscription, security code)",
+  "source": "Other",
+  "sourceUrl": "https://ask.porsche.com/us/en-US/remote-services-in-app/",
+  "postDate": null,
+  "collectedAt": "2026-03-29T08:30:00",
+  "summary": "Porsche’s support guidance states Remote Services require a vehicle linked to a Porsche ID and an active Porsche Connect subscription. It highlights that privacy mode can disable or gray out remote functions and that stable internet access is needed for both phone and vehicle. It also notes that resetting the security code can unlink the Porsche ID from the vehicle and disconnect Remote Services, and recommends refresh or reinstall if problems persist.",
+  "sentiment": "Neutral",
+  "themes": [
+   "Account",
+   "Connectivity"
+  ],
+  "rawExcerpt": "\"your vehicle must be linked to your Porsche ID, and you must have an active Porsche Connect subscription... If remote functions are grayed out, privacy mode might be on... Verify stable internet access on both your phone and car... If you recently reset your security code, it can disconnect Remote Services.\"",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app"
+ },
+ {
+  "id": "94e849a4",
+  "title": "Can’t log in: My Porsche iOS login button does nothing (Reddit r/PorscheMacan)",
+  "source": "Reddit",
+  "sourceUrl": "https://www.reddit.com/r/PorscheMacan/comments/1pe5jb2/cant_login_into_my_porsche_app/",
+  "postDate": null,
+  "collectedAt": "2026-03-26T08:30:00",
+  "summary": "A user reports being unexpectedly logged out of the My Porsche app on iPhone and says tapping the login button does nothing, with no login screen appearing. They ask if others are seeing the same behavior, suggesting a possible app-side login/UI bug.",
+  "sentiment": "Negative",
+  "themes": [
+   "Account",
+   "Bugs",
+   "Login"
+  ],
+  "rawExcerpt": "“Tapping on the login button doesn't do anything … It's not even a login issue, the button doesn't even work!”",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app"
+ },
+ {
+  "id": "779e6854",
+  "title": "Macan EV owners debate dealer software update: bug fixes vs new bugs",
+  "source": "Reddit",
+  "sourceUrl": "https://www.reddit.com/r/MacanEV/comments/1qnpay0/got_an_email_from_porsche_about_updating_my/",
+  "postDate": null,
+  "collectedAt": "2026-03-25T08:30:00",
+  "summary": "Macan EV owners discuss an email from Porsche about a dealer-installed software update, with some reporting bug fixes (fewer warnings, better CarPlay stability) and others worried about new issues like charging problems. The thread also highlights frustration with vague release notes and service lead times.",
+  "sentiment": "Mixed",
+  "themes": [
+   "Bugs",
+   "Connectivity",
+   "Other"
+  ],
+  "rawExcerpt": "\"Reports from the update adding new bugs, like charging issues, is keeping me away for the moment.\"",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app"
+ },
+ {
+  "id": "a236cc24",
+  "title": "Ask Porsche: troubleshooting steps when Remote Services in My Porsche app are unavailable",
+  "source": "Other",
+  "sourceUrl": "https://ask.porsche.com/us/en-US/remote-services-in-app/",
+  "postDate": null,
+  "collectedAt": "2026-03-25T08:30:00",
+  "summary": "Porsche’s official troubleshooting guide lists common causes when remote functions are grayed out or unavailable, including subscription status, privacy mode, and Porsche ID linking. It recommends refreshing or reinstalling the app, checking connectivity, and notes that resetting the security code can disconnect Remote Services.",
+  "sentiment": "Neutral",
+  "themes": [
+   "Account",
+   "Connectivity",
+   "Other"
+  ],
+  "rawExcerpt": "\"If remote functions are grayed out, privacy mode might be on.\"",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app"
+ },
+ {
+  "id": "887037df",
+  "title": "My Porsche app lost connectivity for weeks; status not updating (TaycanForum)",
+  "source": "Other",
+  "sourceUrl": "https://www.taycanforum.com/forum/threads/my-porsche-app-lost-connectivity-again.33223/",
+  "postDate": null,
+  "collectedAt": "2026-03-22T08:29:00",
+  "summary": "A Taycan owner reports repeated periods where the car and app lose connectivity to Porsche’s cloud, making the app effectively unusable and leaving stale “last updated” data. They note the issue previously resolved after a workshop update, but later recurred and lasted weeks. The post suggests intermittent backend or vehicle modem connectivity issues with long recovery times.",
+  "sentiment": "Negative",
+  "themes": [
+   "Bugs",
+   "Connectivity",
+   "Performance"
+  ],
+  "rawExcerpt": "“I had previously lost all connectivity in both the car and app… the app has been useless… not connecting to the Porsche cloud.”",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app"
+ },
+ {
+  "id": "94e849a4",
+  "title": "My Porsche app can’t log in: login button unresponsive (iOS 26)",
+  "source": "Reddit",
+  "sourceUrl": "https://www.reddit.com/r/PorscheMacan/comments/1pe5jb2/cant_login_into_my_porsche_app/",
+  "postDate": null,
+  "collectedAt": "2026-03-22T08:29:00",
+  "summary": "A Porsche owner reports being logged out of the My Porsche app on iPhone and being unable to log back in because tapping the login button does nothing. The issue appears to be a UI or authentication flow failure rather than incorrect credentials. They are asking if others have seen the same behavior and how to fix it.",
+  "sentiment": "Negative",
+  "themes": [
+   "Bugs",
+   "Login",
+   "UX"
+  ],
+  "rawExcerpt": "“Tapping on the login button doesn't do anything… the button doesn't even work!”",
+  "duplicate": true,
+  "place": null,
+  "product": "My Porsche app"
+ },
+ {
+  "id": "1566de4b",
+  "title": "My Porsche app setup is frustrating; disconnect between dealer setup and Porsche Connect (Macan)",
+  "source": "Reddit",
+  "sourceUrl": "https://www.reddit.com/r/PorscheMacan/comments/1b6ppeq/porsche_app_vs_carplay_and_other_stuff/",
+  "postDate": null,
+  "collectedAt": "2026-03-22T08:29:00",
+  "summary": "A Porsche owner says they rely on CarPlay because the Porsche app was annoying to set up. They describe a disconnect between the dealership and Porsche Connect, implying the onboarding and account linking process is confusing or unreliable. This feedback points to setup friction rather than a single feature bug.",
+  "sentiment": "Negative",
+  "themes": [
+   "Account",
+   "Connectivity",
+   "UX"
+  ],
+  "rawExcerpt": "“I found the Porsche app to be annoying to setup. There's a disconnect between the dealership and Porsche Connect.”",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app"
+ },
+ {
+  "id": "fb0fd33e",
+  "title": "My Porsche app feels useless without Porsche Connect Services subscription (Taycan owner)",
+  "source": "Reddit",
+  "sourceUrl": "https://www.reddit.com/r/Taycan/comments/1n99v00/is_the_porsche_app_basically_useless_without_a/",
+  "postDate": null,
+  "collectedAt": "2026-03-22T08:29:00",
+  "summary": "A Taycan owner compares the My Porsche app to Tesla’s app and says the My Porsche app feels low value without paying for Porsche Connect Services. They question what functionality they are missing and whether the subscription is worth it. Replies mention some remote features still work, but reliability is described as spotty.",
+  "sentiment": "Mixed",
+  "themes": [
+   "Other",
+   "UX"
+  ],
+  "rawExcerpt": "“I'm having a hard time finding value in the MyPorsche app unless I subscribe… the app seems pretty worthless.”",
+  "duplicate": true,
+  "place": null,
+  "product": "My Porsche app"
+ },
+ {
+  "id": "e40a02dc",
+  "title": "Porsche app stops updating / stale status + preheat not working (Reddit r/Taycan)",
+  "source": "Reddit",
+  "sourceUrl": "https://www.reddit.com/r/Taycan/comments/1k5i345/porsche_app_stops_updating/",
+  "postDate": null,
+  "collectedAt": "2026-03-21T08:30:00",
+  "summary": "User reports the My Porsche app shows the same vehicle status for three days while claiming it \"just updated\", and remote preheating is not working. They suspect an issue with the car-to-server connection rather than the phone app, referencing similar reports on TaycanForum.",
+  "sentiment": "Negative",
+  "themes": [
+   "Bugs",
+   "Charging",
+   "Connectivity"
+  ],
+  "rawExcerpt": "\"My Porsche app is showing the same status since 3 days, despite saying \"just updated\". And definitely it’s not preheating!\"",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app"
+ },
+ {
+  "id": "94e849a4",
+  "title": "Taycan: Login button in My Porsche app does nothing (iOS 26)",
+  "source": "Reddit",
+  "sourceUrl": "https://www.reddit.com/r/PorscheMacan/comments/1pe5jb2/cant_login_into_my_porsche_app/",
+  "postDate": null,
+  "collectedAt": "2026-03-20T08:29:00",
+  "summary": "A user on iOS 26 says the My Porsche app logged them out and tapping the login button produces no response, preventing access to vehicle features. Other commenters report the same behavior and suggest it may have been a temporary outage since it later started working again for at least one person.",
+  "sentiment": "Negative",
+  "themes": [
+   "Bugs",
+   "Connectivity",
+   "Login"
+  ],
+  "rawExcerpt": "“Tapping on the login button doesn't do anything… It's not even a login issue, the button doesn't even work!”",
+  "duplicate": true,
+  "place": null,
+  "product": "My Porsche app"
+ },
+ {
+  "id": "a236cc24",
+  "title": "Official Porsche guidance: Troubleshooting Remote Services issues in My Porsche app",
+  "source": "Other",
+  "sourceUrl": "https://ask.porsche.com/us/en-US/remote-services-in-app/",
+  "postDate": null,
+  "collectedAt": "2026-03-20T08:29:00",
+  "summary": "Porsche’s support article advises ensuring the My Porsche app is up to date, refreshing the app, or reinstalling it if Remote Services are not working. It also recommends verifying stable internet on both phone and car, checking the connection status shown on the app home screen, and notes that resetting the security code can unlink the Porsche ID from the vehicle and revoke remote access authorization.",
+  "sentiment": "Neutral",
+  "themes": [
+   "Account",
+   "Connectivity",
+   "Other"
+  ],
+  "rawExcerpt": "“Ensure the app is up to date… Refresh… uninstall and reinstall… Verify stable internet… If you recently reset your security code, it can disconnect Remote Services.”",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app"
+ },
+ {
+  "id": "e99f3b8a",
+  "title": "Fix reported: disabling Privacy Mode in Guest profile restored My Porsche app connection",
+  "source": "Reddit",
+  "sourceUrl": "https://www.reddit.com/r/Taycan/comments/1krjd8w/my_porsche_app_doesnt_connect/",
+  "postDate": null,
+  "collectedAt": "2026-03-18T08:29:00",
+  "summary": "A Taycan owner reports the My Porsche app stopped connecting and the car showed \"Unable to Register\". In an update, they say turning off Privacy Mode in the Guest profile allowed them to log in again and the app started working normally.",
+  "sentiment": "Mixed",
+  "themes": [
+   "Account",
+   "Connectivity",
+   "Other"
+  ],
+  "rawExcerpt": "Update 2: I deactivated Privacy Mode in the Guest profile and it let me Log In... My Porsche App works normally once again.",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app"
+ },
+ {
+  "id": "8107ac15",
+  "title": "My Porsche app feels useless without Porsche Connect Services subscription",
+  "source": "Reddit",
+  "sourceUrl": "https://www.reddit.com/r/PorscheMacan/comments/1fq3bnf/do_you_guys_use_porsche_connect/",
+  "postDate": null,
+  "collectedAt": "2026-03-18T08:29:00",
+  "summary": "A Porsche Macan owner says the Porsche Connect capabilities feel barely useful, aside from theft tracking. They report the app never worked properly from day one, citing a broken tire pressure page and limited value once the free year ends.",
+  "sentiment": "Negative",
+  "themes": [
+   "Bugs",
+   "Connectivity",
+   "Other"
+  ],
+  "rawExcerpt": "The capabilities are not super useful... The app never worked for me from day 1... after the free year there is literally no point in paying ...",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app"
+ },
+ {
+  "id": "551199ea",
+  "title": "TaycanForum: trust/connection concerns with latest My Porsche app",
+  "source": "Other",
+  "sourceUrl": "https://www.taycanforum.com/forum/threads/psa-do-not-trust-the-latest-myporsche-app.18736/",
+  "postDate": null,
+  "collectedAt": "2026-03-18T08:29:00",
+  "summary": "A recurring forum complaint is that the app can present vehicle status as ‘updated’/OK even when the backend connection is stale, which reduces user trust. Discussion frames the redesign as cosmetic if underlying connectivity and error transparency aren’t improved.",
+  "sentiment": "Negative",
+  "themes": [
+   "Connectivity",
+   "UX"
+  ],
+  "rawExcerpt": "Thread summary: users argue the app should clearly indicate when it has no live connection, rather than showing reassuring status; otherwise remote status/controls can’t be trusted.",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app"
+ },
+ {
+  "id": "b2530687",
+  "title": "Remote functions latency + Remote Park Assist breaking after update (iOS review)",
+  "source": "App Store (iOS)",
+  "sourceUrl": "https://apps.apple.com/us/app/my-porsche/id1542743354",
+  "postDate": null,
+  "collectedAt": "2026-03-17T08:30:00",
+  "summary": "A reviewer praises improvements but reports that remote lock/unlock and climate commands can take 30 to 60 seconds to reach the vehicle. They also say a prior app version broke Remote Park Assist on Taycan, calling out quality assurance issues. The review frames Porsche as improving but still lagging on responsiveness and stability for key remote features.",
+  "sentiment": "Mixed",
+  "themes": [
+   "Bugs",
+   "Connectivity",
+   "Performance"
+  ],
+  "rawExcerpt": "“remote lock/unlock… take 30–60 seconds to reach the vehicle… v10 completely broke remote park assist.”",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app"
+ },
+ {
+  "id": "fb0fd33e",
+  "title": "Feature/value confusion: app feels limited without Porsche Connect subscription",
+  "source": "Reddit",
+  "sourceUrl": "https://www.reddit.com/r/Taycan/comments/1n99v00/is_the_porsche_app_basically_useless_without_a/",
+  "postDate": null,
+  "collectedAt": "2026-03-17T08:30:00",
+  "summary": "A Taycan owner compares the My Porsche experience to Tesla’s app and says the app feels “worthless” without an active Porsche Connect Services subscription. They ask what value they are missing if they do not subscribe, highlighting perceived paywalling of key remote and monitoring features.",
+  "sentiment": "Mixed",
+  "themes": [
+   "Account",
+   "Other",
+   "UX"
+  ],
+  "rawExcerpt": "“I'm having a hard time finding value in the MyPorsche app unless I subscribe…”",
+  "duplicate": true,
+  "place": null,
+  "product": "My Porsche app"
+ },
+ {
+  "id": "2feba6a3",
+  "title": "System-wide outage reported: My Porsche app not working for multiple days",
+  "source": "Reddit",
+  "sourceUrl": "https://www.reddit.com/r/Taycan/comments/1qlymf4/my_porsche_app_not_working_complete_outage_for/",
+  "postDate": null,
+  "collectedAt": "2026-03-17T08:30:00",
+  "summary": "A Taycan owner reports the My Porsche app was completely down and shares that Porsche support described it as a system-wide issue being worked on in Germany. The thread discusses troubleshooting attempts and uncertainty about whether the problem is app-side or vehicle-side, suggesting reliability concerns for remote features.",
+  "sentiment": "Negative",
+  "themes": [
+   "Connectivity",
+   "Performance"
+  ],
+  "rawExcerpt": "“I was told there was a system-wide problem and that ‘Germany is aware and working to fix it.’”",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app"
+ },
+ {
+  "id": "94e849a4",
+  "title": "Can't login into My Porsche app (login button does nothing)",
+  "source": "Reddit",
+  "sourceUrl": "https://www.reddit.com/r/PorscheMacan/comments/1pe5jb2/cant_login_into_my_porsche_app/",
+  "postDate": null,
+  "collectedAt": "2026-03-16T08:30:00",
+  "summary": "A user reports being unexpectedly logged out on iPhone and that tapping the login button does nothing (no screen change), preventing any access. Multiple commenters confirm the same behavior and customer service reportedly said they were working on it with an expected fix within 48 hours. Later comments indicate an app update resolved the issue for some users.",
+  "sentiment": "Negative",
+  "themes": [
+   "Bugs",
+   "Login"
+  ],
+  "rawExcerpt": "Tapping on the login button doesn't do anything, no screen changes or pop up, just nothing.",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app"
+ },
+ {
+  "id": "d4b89248",
+  "title": "App Store (US): Connectivity/subscription complaints and missing vehicle data",
+  "source": "App Store (iOS)",
+  "sourceUrl": "https://apps.apple.com/us/app/1542743354?see-all=reviews&platform=iphone",
+  "postDate": null,
+  "collectedAt": "2026-03-16T08:30:00",
+  "summary": "Several App Store reviews describe the app as having limited functionality and unreliable connectivity, especially compared with other OEM apps. One recurring theme is losing connectivity without paying for a subscription after a couple of years, and the app not showing basic vehicle data or features even with connectivity packages enabled. Reviews also mention missing notifications and generally poor experience for a premium vehicle brand.",
+  "sentiment": "Negative",
+  "themes": [
+   "Connectivity",
+   "Other",
+   "UX"
+  ],
+  "rawExcerpt": "\"after you own your car for a couple of years, you lose all connectivity, unless you pay a subscription fee.\"",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app"
+ },
+ {
+  "id": "a236cc24",
+  "title": "Ask Porsche: Troubleshooting Remote Services issues in My Porsche app",
+  "source": "Other",
+  "sourceUrl": "https://ask.porsche.com/us/en-US/remote-services-in-app/",
+  "postDate": null,
+  "collectedAt": "2026-03-16T08:30:00",
+  "summary": "Porsche's troubleshooting guidance notes that Remote Services require the vehicle to be linked to the Porsche ID and an active Porsche Connect subscription. It highlights common causes like privacy mode, inactive/expired services, unstable internet access in the phone or car, and recent security code resets that can unlink the Porsche ID from the vehicle. Recommended steps include updating, refreshing, or reinstalling the app and checking connection status in the app.",
+  "sentiment": "Neutral",
+  "themes": [
+   "Account",
+   "Connectivity",
+   "Other"
+  ],
+  "rawExcerpt": "\"If you recently reset your security code, it can disconnect Remote Services, as it unlinks your Porsche ID from the car.\"",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app"
+ },
+ {
+  "id": "43933ae1",
+  "title": "App Store (UK): New app has too many menus and reduced preheat controls vs old Porsche app",
+  "source": "App Store (iOS)",
+  "sourceUrl": "https://apps.apple.com/gb/app/my-porsche/id1559529059?see-all=reviews&platform=iphone",
+  "postDate": null,
+  "collectedAt": "2026-03-15T08:30:00",
+  "summary": "Multiple iOS reviewers report usability issues, including a login page showing as a blank/white screen, clunky navigation with too many menu layers, and missing or hard-to-find controls compared to the old Porsche Connect app. One review highlights preheating controls feeling reduced and less configurable, and others cite connection instability after updates.",
+  "sentiment": "Negative",
+  "themes": [
+   "Charging",
+   "Connectivity",
+   "UX"
+  ],
+  "rawExcerpt": "\"It feels far too much of a faff every time you reopen the app.\" / \"Worked for ten days after the app update, but now the car is again failing to connect to the server.\"",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app"
+ },
+ {
+  "id": "fb0fd33e",
+  "title": "Reddit: My Porsche app feels useless without Porsche Connect subscription",
+  "source": "Reddit",
+  "sourceUrl": "https://www.reddit.com/r/Taycan/comments/1n99v00/is_the_porsche_app_basically_useless_without_a/",
+  "postDate": null,
+  "collectedAt": "2026-03-15T08:30:00",
+  "summary": "A Taycan owner says the My Porsche app feels \"pretty worthless\" without a Porsche Connect Services subscription, especially compared with Tesla. Replies say the app can be unreliable and \"spotty\" even with a subscription, though remote climate and charge state are cited as the main remaining value.",
+  "sentiment": "Mixed",
+  "themes": [
+   "Account",
+   "Charging",
+   "UX"
+  ],
+  "rawExcerpt": "\"Without PCS, the app seems pretty worthless.\" / \"Functionality of the app is so spotty that I didn’t find a use to subscribe to the service.\"",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app"
+ },
+ {
+  "id": "b2530687",
+  "title": "App Store review: Repeated app crashes and connection failures after latest update — 2018 Cayenne",
+  "source": "App Store (iOS)",
+  "sourceUrl": "https://apps.apple.com/us/app/my-porsche/id1542743354",
+  "postDate": null,
+  "collectedAt": "2026-03-14T15:17:00",
+  "summary": "An owner of a 2018 Cayenne and 2018 Macan reports that since the latest app update, the Cayenne consistently fails to connect to the app after about 10 minutes and only reconnects after a full app reinstall. The user also describes a recurring weekly connectivity dropout on their Macan that started after a 5G SIM upgrade, requiring a PCM restart to fix.",
+  "sentiment": "Negative",
+  "themes": [
+   "Bugs",
+   "Connectivity"
+  ],
+  "rawExcerpt": "I have to keep deleting my app and now keep reinstalling it to connect to my first vehicle /2018 Cayenne— my Macan works fine. After just about 10 minutes my Cayenne will not go into standby mode and just spins and never connects until I delete the app and reinstall — started since the newest update.",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app"
+ },
+ {
+  "id": "b2530687",
+  "title": "App Store review: No push notifications when car doors are left unlocked",
+  "source": "App Store (iOS)",
+  "sourceUrl": "https://apps.apple.com/us/app/my-porsche/id1542743354",
+  "postDate": null,
+  "collectedAt": "2026-03-14T15:17:00",
+  "summary": "A user reports that the app failed to send any notification when their tailgate was accidentally left open for over 90 minutes. Notifications are enabled in the app, but the feature appears unreliable. The user contrasts this with a Mercedes vehicle that proactively alerts within 3 minutes of an unlocked door.",
+  "sentiment": "Negative",
+  "themes": [
+   "Bugs",
+   "Notifications"
+  ],
+  "rawExcerpt": "Today I went to an appointment and I was in there for about 1.5 hours I came back out and my tailgate was open with no notification to my phone. Luckily I live in a good city and was in a safe area with low crime.",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app"
+ },
+ {
+  "id": "1ff8a5b2",
+  "title": "Rennlist: My Porsche app loses connection to 2026 Cayenne",
+  "source": "Other",
+  "sourceUrl": "https://rennlist.com/forums/general-porsche-discussions-forum/1503950-porsche-app-issues.html",
+  "postDate": null,
+  "collectedAt": "2026-03-14T15:17:00",
+  "summary": "A Florida-based 2026 Cayenne owner reports that the My Porsche app has completely lost communication with the vehicle since the previous day. The post asks whether others are experiencing the same issue, hinting at a possible regional or server-side outage.",
+  "sentiment": "Negative",
+  "themes": [
+   "Connectivity"
+  ],
+  "rawExcerpt": "My Porsche app won't talk to my 2026 Cayenne at all since yesterday, anyone else having issues with the app and car connectivity (in FL)…",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app"
+ },
+ {
+  "id": "1da054da",
+  "title": "TaycanForum: My Porsche App completely unresponsive — stuck on loading screen",
+  "source": "Other",
+  "sourceUrl": "https://www.taycanforum.com/forum/threads/my-porsche-app-not-working.33390/",
+  "postDate": "2026-03-08",
+  "collectedAt": "2026-03-14T15:17:00",
+  "summary": "A UK-based Taycan GTS Sport Turismo owner reports that after being prompted to log in again, the app became stuck on an infinite loading screen. Reinstalling and clearing data did not resolve the issue. The thread attracted multiple watchers, suggesting the problem is widespread.",
+  "sentiment": "Negative",
+  "themes": [
+   "Bugs",
+   "Connectivity",
+   "Login"
+  ],
+  "rawExcerpt": "It decided I need to login again... run through that process and am now stuck with a 'Loading' and spinning circle.... Have tried reinstalling, clearing data etc etc all to no avail.",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app"
+ },
+ {
+  "id": "e85c127f",
+  "title": "Facebook group: Porsche Connect app \"total garbage\" vs Mercedes electronics",
+  "source": "Facebook Group",
+  "sourceUrl": "https://www.facebook.com/groups/3547490242193819/posts/4246475615628608/",
+  "postDate": "2026-02-26",
+  "collectedAt": "2026-06-08T08:35:00",
+  "summary": "In a public Facebook group thread about whether the Porsche Connect/My Porsche app is useful, a commenter says they use it but find it \"total garbage\" compared to Mercedes. The comment frames Porsche’s app/electronics experience as behind a key competitor and implies dissatisfaction with infotainment integration overall.",
+  "sentiment": "Negative",
+  "themes": [
+   "Other",
+   "UX"
+  ],
+  "rawExcerpt": "“We use it, but it's total garbage compared to Mercedes for example. Merc kills Porsche all day long in the electronics and infotainment”",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app"
+ },
+ {
+  "id": "1da054da",
+  "title": "TaycanForum: App stuck loading / remote functions unavailable (Feb 2026)",
+  "source": "Other",
+  "sourceUrl": "https://www.taycanforum.com/forum/threads/my-porsche-app-not-working.33390/",
+  "postDate": "2026-02-09",
+  "collectedAt": "2026-04-12T08:30:00",
+  "summary": "A Taycan owner reports the My Porsche app getting stuck on a loading screen after being forced to log in again. Another user notes frequent lack of connectivity and that remote preconditioning often shows “function is not available.”",
+  "sentiment": "Negative",
+  "themes": [
+   "Bugs",
+   "Connectivity",
+   "Login"
+  ],
+  "rawExcerpt": "Stuck with a “Loading” and spinning circle… not being able to precondition remotely; more often than not there is no connectivity and says function is not available.",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app"
+ },
+ {
+  "id": "887037df",
+  "title": "My Porsche app lost connectivity again (TaycanForum)",
+  "source": "Other",
+  "sourceUrl": "https://www.taycanforum.com/forum/threads/my-porsche-app-lost-connectivity-again.33223/",
+  "postDate": "2026-02-01",
+  "collectedAt": "2026-03-21T08:30:00",
+  "summary": "Owner reports the My Porsche app has been unusable for ~2 months due to lost connectivity to the Porsche cloud, after a previous workshop update briefly restored it. Replies suggest the car needs strong LTE signal to communicate with Porsche servers, and some cases required dealer intervention to reboot/reset the Conbox or apply backend fixes/updates.",
+  "sentiment": "Negative",
+  "themes": [
+   "Bugs",
+   "Connectivity",
+   "Performance"
+  ],
+  "rawExcerpt": "\"The app has been useless for the past 2-months... not connecting to the Porsche cloud since early December.\"",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app"
+ },
+ {
+  "id": "b2530687",
+  "title": "App Store review: \"Useless app, pathetic cash grab\" — subscription required after a few years",
+  "source": "App Store (iOS)",
+  "sourceUrl": "https://apps.apple.com/us/app/my-porsche/id1542743354",
+  "postDate": "2026-01-29",
+  "collectedAt": "2026-03-14T15:17:00",
+  "summary": "An iOS user criticises the My Porsche app for offering minimal functionality and requiring a subscription after the initial ownership period expires. The reviewer compares the experience unfavourably to cheaper vehicles and references Porsche's poor software reputation in China as further evidence of systemic quality issues.",
+  "sentiment": "Negative",
+  "themes": [
+   "Account",
+   "UX"
+  ],
+  "rawExcerpt": "The app doesn't do much, but the joke of it all is that after you own your car for a couple of years, you lose all connectivity, unless you pay a subscription fee. For your $100k+ car. Is it worth it? No. The limited functionality is the app equivalent of a flip phone.",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app"
+ },
+ {
+  "id": "11821959",
+  "title": "App Store review: connectivity removed without subscription; calls app a 'cash grab'",
+  "source": "App Store (iOS)",
+  "sourceUrl": "https://apps.apple.com/us/app/my-porsche/id1542743354?see-all=reviews&platform=iphone",
+  "postDate": "2026-01-29",
+  "collectedAt": "2026-04-10T08:30:00",
+  "summary": "A reviewer complains that core connectivity features stop working after a couple of years unless the owner pays a subscription, calling it an unacceptable experience for a premium vehicle. The review says functionality is limited and compares the software unfavorably to cheaper cars.",
+  "sentiment": "Negative",
+  "themes": [
+   "Account",
+   "Other",
+   "UX"
+  ],
+  "rawExcerpt": "\"after you own your car for a couple of years, you lose all connectivity, unless you pay a subscription fee\"",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app"
+ },
+ {
+  "id": "51d8ce97",
+  "title": "MacanEVowners: My Porsche app update shows last status check; skepticism about meaningful MY26 parity",
+  "source": "Other",
+  "sourceUrl": "https://www.macanevowners.com/forum/threads/2026-software-update-via-dealer-what-does-it-do-exactly.24765/page-3",
+  "postDate": "2026-01-26",
+  "collectedAt": "2026-03-25T08:30:00",
+  "summary": "Forum members note a recent My Porsche app update that changes the Online Software Update UI (for example, showing when the app last checked the car’s status). The broader discussion is skeptical that 2024/2025 vehicles will receive substantial MY2026 UI/features, and users express frustration at the lack of clear release notes.",
+  "sentiment": "Mixed",
+  "themes": [
+   "Other",
+   "Performance",
+   "UX"
+  ],
+  "rawExcerpt": "\"The latest My Porsche app (released today) has an updated UI in the Online Software Update feature\"",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app"
+ },
+ {
+  "id": "2feba6a3",
+  "title": "Reddit: System-wide My Porsche app outage (\"Germany is aware\")",
+  "source": "Reddit",
+  "sourceUrl": "https://www.reddit.com/r/Taycan/comments/1qlymf4/my_porsche_app_not_working_complete_outage_for/",
+  "postDate": "2026-01-24",
+  "collectedAt": "2026-04-09T08:30:00",
+  "summary": "A Taycan owner reports the My Porsche app was completely down and says phone support indicated it was a system-wide issue and that \"Germany is aware\" and working on it. The post reflects frustration with the duration of the outage and lack of clear timeline for resolution.",
+  "sentiment": "Negative",
+  "themes": [
+   "Connectivity",
+   "Performance"
+  ],
+  "rawExcerpt": "\"...told there was a system-wide problem and that ‘Germany is aware and working to fix it.’\"",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app"
+ },
+ {
+  "id": "2feba6a3",
+  "title": "My Porsche app outage: reports of system-wide issue affecting all users",
+  "source": "Reddit",
+  "sourceUrl": "https://www.reddit.com/r/Taycan/comments/1qlymf4/my_porsche_app_not_working_complete_outage_for/",
+  "postDate": "2026-01-24",
+  "collectedAt": "2026-04-10T08:30:00",
+  "summary": "A user reports that the My Porsche app is not working and suggests it may be a complete outage impacting all users. In replies, the poster says support indicated a system-wide problem and that the issue was acknowledged centrally, implying failures are on the backend rather than the phone or vehicle.",
+  "sentiment": "Negative",
+  "themes": [
+   "Bugs",
+   "Connectivity",
+   "Performance"
+  ],
+  "rawExcerpt": "\"I was told there was a system-wide problem and that \"Germany is aware and working to fix it.\"\"",
+  "duplicate": true,
+  "place": null,
+  "product": "My Porsche app"
+ },
+ {
+  "id": "94e849a4",
+  "title": "Login button does nothing: users report being logged out and unable to sign in",
+  "source": "Reddit",
+  "sourceUrl": "https://www.reddit.com/r/PorscheMacan/comments/1pe5jb2/cant_login_into_my_porsche_app/",
+  "postDate": "2026-01-17",
+  "collectedAt": "2026-03-17T08:30:00",
+  "summary": "An iPhone user reports being unexpectedly logged out of the My Porsche app and that tapping the login button does nothing. Multiple commenters say they see the same behavior and speculate about a temporary backend outage. The issue blocks basic access needed for pairing and vehicle interactions.",
+  "sentiment": "Negative",
+  "themes": [
+   "Account",
+   "Bugs",
+   "Login"
+  ],
+  "rawExcerpt": "“Tapping on the login button doesn't do anything… the button doesn't even work!”",
+  "duplicate": true,
+  "place": null,
+  "product": "My Porsche app"
+ },
+ {
+  "id": "6da35922",
+  "title": "New 2025 Macan owner frustrated with app limitations and subscription paywall",
+  "source": "Reddit",
+  "sourceUrl": "https://www.reddit.com/r/PorscheMacan/comments/1q5jp5y/new_owner_app_question/",
+  "postDate": "2026-01-14",
+  "collectedAt": "2026-03-14T15:17:00",
+  "summary": "Multiple 2025 Macan owners express frustration that the My Porsche app requires a paid subscription for basic features like lock/unlock, which are free on competing brands like BMW. One user notes there is no remote start, which is a significant issue for cold-climate owners. Several commenters agree the app offers very limited value even with a subscription.",
+  "sentiment": "Negative",
+  "themes": [
+   "Account",
+   "Connectivity",
+   "UX"
+  ],
+  "rawExcerpt": "I just got my 2025 Macan and I'm really disappointed with the app and technology. It just sucks. It's a paid subscription and doesn't do much. Forget remote start, you can't even lock/unlock your car with it. I came from BMW where the technology and car is fully integrated AND free.",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app"
+ },
+ {
+  "id": "f26426ad",
+  "title": "Facebook group: App can’t reconnect even after reinstall; paying $26/mo (server connectivity complaints)",
+  "source": "Facebook Group",
+  "sourceUrl": "https://www.facebook.com/groups/906635230138954/posts/2070326783769787/",
+  "postDate": "2026-01-09",
+  "collectedAt": "2026-04-08T08:29:00",
+  "summary": "A Taycan owner in a public Facebook group reports the My Porsche app stopped working and they can’t reconnect, even after deleting the app and restarting the car’s OS. They complain that paying about $26/month makes the outage especially frustrating. Replies suggest forcing a reconnect from the car and checking the car’s SIM/network status, and that random server disconnects can happen.",
+  "sentiment": "Negative",
+  "themes": [
+   "Connectivity"
+  ],
+  "rawExcerpt": "“The App is not working and I can’t reconnect. I’ve tried deleting the app and also restarting the OS in the cars. For paying $26/mo this sucks.”",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app"
+ },
+ {
+  "id": "81f854df",
+  "title": "My Porsche app not syncing after car sat 10 days (Cayenne GTS thread)",
+  "source": "Other",
+  "sourceUrl": "https://rennlist.com/forums/cayenne-9y0-2019/1495398-my-porsche-app-not-syncing-with-2025-cayenne-gts.html",
+  "postDate": "2025-12-01",
+  "collectedAt": "2026-05-11T08:30:00",
+  "summary": "Thread reports the My Porsche app stopped updating after the car sat in a garage for ~10 days; users see stale vehicle data and connect services showing inactive/connection errors. Replies suggest the car may show a “no data” indicator in PCM and that dealer intervention is sometimes required (e.g., replacing a connectivity/com module), though some cases resume after OTA updates or a backend/server-side reset.",
+  "sentiment": "Negative",
+  "themes": [
+   "Bugs",
+   "Connectivity"
+  ],
+  "rawExcerpt": "\"Went on a trip and car sat for 10 days in my garage. Upon my return, the app isn't updating on my iPhone and stuck with the last data before I left.\" / \"Look on your PCM... icon with a / through it indicating the car doesnt have data... took the dealer to sort it (replacement part).\"",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app"
+ },
+ {
+  "id": "f2ff7b42",
+  "title": "Connect module replaced under warranty fixed My Porsche app sync (Cayenne)",
+  "source": "Other",
+  "sourceUrl": "https://rennlist.com/forums/cayenne-9y0-2019/1493312-connect-module-replaced-under-warranty-app-sync-fixed.html",
+  "postDate": "2025-11-12",
+  "collectedAt": "2026-03-29T08:30:00",
+  "summary": "A Cayenne owner reports the My Porsche app stopped syncing vehicle data such as location and trip info. After standard troubleshooting failed, a dealer diagnosed a defective Connect module and replaced it under warranty, restoring instant syncing and remote functions. The owner notes an out-of-warranty estimate of about $1,400 for the module and roughly $2,500 including labor and programming.",
+  "sentiment": "Negative",
+  "themes": [
+   "Bugs",
+   "Connectivity"
+  ],
+  "rawExcerpt": "\"My Porsche app stopped syncing... Tried the usual fixes — logging out, resetting connection, etc. — but nothing worked... Turns out the Connect module itself was defective. They replaced it under warranty... Everything works perfectly now... module alone is about $1,400, and with labor and programming, it runs close to $2,500.\"",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app"
+ },
+ {
+  "id": "89c1d7a8",
+  "title": "TaycanForum: MyPorsche app/server temporarily dead after iOS update",
+  "source": "Other",
+  "sourceUrl": "https://www.taycanforum.com/forum/threads/myporsche-app-server-temporarily-dead-now-ok.29859/",
+  "postDate": "2025-09-16",
+  "collectedAt": "2026-04-09T08:30:00",
+  "summary": "A TaycanForum member reports the MyPorsche app crashing or showing “This function is currently not available” after upgrading to iOS 26, with errors indicating Porsche identity servers could not be reached. The poster later attributes it to a temporary Porsche server failure and notes it eventually recovered.",
+  "sentiment": "Mixed",
+  "themes": [
+   "Connectivity",
+   "Login"
+  ],
+  "rawExcerpt": "\"...error messages about http://identity.porsche.com server not found...\"",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app"
+ },
+ {
+  "id": "d5d6f39d",
+  "title": "Reddit: Privacy mode enabled message prevents data refresh",
+  "source": "Reddit",
+  "sourceUrl": "https://www.reddit.com/r/Taycan/comments/1lffx99/porsche_app_says_privacy_mode_enabled_wont_fetch/",
+  "postDate": "2025-06-19",
+  "collectedAt": "2026-04-09T08:30:00",
+  "summary": "A Taycan owner says the app will not pull vehicle data and displays a privacy mode warning, even though privacy mode appears inactive in the car. They describe trying common troubleshooting steps (log in/out and reconnecting) without resolving the mismatch.",
+  "sentiment": "Negative",
+  "themes": [
+   "Account",
+   "Connectivity"
+  ],
+  "rawExcerpt": "\"App won't pull data... it says privacy mode is ‘Inactive.’\"",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app"
+ },
+ {
+  "id": "98c86607",
+  "title": "Vehicle location shows “privacy mode activated” even though car is at dealer (possible app glitch)",
+  "source": "Reddit",
+  "sourceUrl": "https://www.reddit.com/r/Porsche/comments/1j2l1lk/anyone_else_having_issues_with_their_vehicle/",
+  "postDate": "2025-03-03",
+  "collectedAt": "2026-04-08T08:29:00",
+  "summary": "A Porsche owner reports that after dropping their car off for service, the My Porsche app shows “privacy mode activated” and will not display location. The app suggests privacy mode can only be enabled in the car’s PCM, but the service department confirms the vehicle is still at the dealer. The user suspects the status/location display is incorrect due to an app-side issue.",
+  "sentiment": "Negative",
+  "themes": [
+   "Connectivity",
+   "UX"
+  ],
+  "rawExcerpt": "“went to check on its location… and the app says privacy mode activated… I just called the service department and they said the car is there. They said it might be an issue with the app.”",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app"
+ },
+ {
+  "id": "3c73f92c",
+  "title": "Taycan climate app reliability concerns — pre-conditioning works only ~50% of the time",
+  "source": "Other",
+  "sourceUrl": "https://www.taycanforum.com/forum/threads/taycan-climate-app-reliability-feedback-2025-facelift.18219/",
+  "postDate": "2025-01-01",
+  "collectedAt": "2026-03-14T15:17:00",
+  "summary": "A prospective Taycan buyer with medical needs (unable to regulate body temperature) shares that their 2020 and 2022 Taycan pre-climate app worked only about 50% of the time. They contrast this with BMW's app, which works reliably 99% of the time and receives frequent updates. The post reflects broader concern about the My Porsche app's reliability for critical remote features.",
+  "sentiment": "Negative",
+  "themes": [
+   "Connectivity",
+   "Performance"
+  ],
+  "rawExcerpt": "Our 20 & 22 Taycan pre-climate app would work maybe 50/50. But... our BMW iX and i4 pre-climate app works 99% of the time. We are always amazed how well the BMW app works.",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app"
+ },
+ {
+  "id": "8918fa22",
+  "title": "My Porsche app cannot update vehicle status (red dot / “Zzzz” connection indicator)",
+  "source": "Other",
+  "sourceUrl": "https://www.macanforums.co.uk/viewtopic.php?t=13608",
+  "postDate": "2023-07-30",
+  "collectedAt": "2026-03-19T08:29:00",
+  "summary": "A Macan owner reports the My Porsche app is unable to update vehicle status (lock state, range, etc.) and instead shows a red dot or “Zzzz” connection indicator. Reinstalling the app and trying resets did not help, suggesting a server-side or service reliability issue affecting connectivity/status refresh.",
+  "sentiment": "Negative",
+  "themes": [
+   "Bugs",
+   "Connectivity"
+  ],
+  "rawExcerpt": "“There is currently a problem whereby it cannot update the status of the car (e.g. locked, unlocked, range, etc) and shows a red dot and/or ‘Zzzz’ regarding the connection to the car.”",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app"
+ },
+ {
+  "id": "43933ae1",
+  "title": "Feedback on usability: too many menus, fewer climate controls vs old app",
+  "source": "App Store (iOS)",
+  "sourceUrl": "https://apps.apple.com/gb/app/my-porsche/id1559529059?see-all=reviews&platform=iphone",
+  "postDate": "2023-01-18",
+  "collectedAt": "2026-03-17T08:30:00",
+  "summary": "A reviewer says the newer My Porsche app feels harder to use than the previous Porsche app because it requires extra navigation through multiple menus to reach common actions. They also report reduced climate control functionality, describing the new pre-heat/cool experience as limited to a simple on/off toggle compared to selectable heating regions and temperature settings in the old app.",
+  "sentiment": "Negative",
+  "themes": [
+   "Charging",
+   "Other",
+   "UX"
+  ],
+  "rawExcerpt": "“It feels far too much of a faff… this app I feel is missing tons of the functionality.”",
+  "duplicate": true,
+  "place": null,
+  "product": "My Porsche app"
+ },
+ {
+  "id": "b2530687",
+  "title": "App Store review: No vehicle data or tracking despite paying for connectivity package",
+  "source": "App Store (iOS)",
+  "sourceUrl": "https://apps.apple.com/us/app/my-porsche/id1542743354",
+  "postDate": "2022-07-02",
+  "collectedAt": "2026-03-14T15:17:00",
+  "summary": "A 2022 Cayman owner reports that despite having the Porsche connectivity package, the app shows almost no vehicle information — no fuel level, mileage, or service schedule. In-car Wi-Fi connectivity is also broken, making PCM services inaccessible. The user highlights that BMW, Mercedes, GM, and Audi all offer far better app experiences.",
+  "sentiment": "Negative",
+  "themes": [
+   "Bugs",
+   "Connectivity",
+   "UX"
+  ],
+  "rawExcerpt": "Despite whatever claims they made about consolidating their otherwise fragmented mobile app offering into some streamlined experience, this app is useless for me and my 2022 Cayman. There's no basic info available for my vehicle other than my VIN. No fuel level, mileage, service schedule.",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app"
+ },
+ {
+  "id": "3553920f",
+  "title": "App dropped vehicle; asks for VIN + ownership docs; multi-day approval wait",
+  "source": "Reddit",
+  "sourceUrl": "https://www.reddit.com/r/Taycan/comments/uktum5/having_trouble_with_my_porsche_app/",
+  "postDate": "2022-05-08",
+  "collectedAt": "2026-06-08T08:35:00",
+  "summary": "A Taycan subreddit user reports that the My Porsche app suddenly \"dropped\" their car from the account. The app then prompts them to re-add the VIN, upload documents to prove ownership, and wait several days for approval—blocking the ability to use the app normally in the meantime.",
+  "sentiment": "Negative",
+  "themes": [
+   "Account",
+   "Connectivity"
+  ],
+  "rawExcerpt": "“My Porsche App dropped my car. Now it wants me to add VIN, upload docs… then wait a few days for approval.”",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app"
+ },
+ {
+  "id": "9dcf9a54",
+  "title": "Feature improvement: Charging status refresh + diagnostics",
+  "source": "Other",
+  "sourceUrl": "",
+  "postDate": null,
+  "collectedAt": "2026-04-13T11:35:00",
+  "summary": "Add a dedicated Charging Status reliability layer in the app: (1) show last successful vehicle sync time for SoC/charging session, (2) allow manual refresh with a visible progress state, (3) display reason codes when data is stale (e.g., car offline, server degraded, permissions/subscription), and (4) provide an in-app ‘Reconnect vehicle’ flow (step-by-step) that collects logs and can open a support ticket.\n\nExpected impact: reduces ‘stuck % / not updating’ confusion, prevents pointless reinstalls, and turns outages/connectivity problems into actionable guidance.",
+  "sentiment": "Neutral",
+  "themes": [
+   "Charge status & sync",
+   "Battery level",
+   "App experience"
+  ],
+  "rawExcerpt": "Repeated issue cluster: state of charge / charging session data is missing or stale, sometimes while other vehicle data updates.",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app",
+  "car": "",
+  "site": "Other",
+  "problem": "idea-sync",
+  "archivedReason": "Remote/connected-car issue, outside Public/Home charging"
+ },
+ {
+  "id": "f941d88d",
+  "title": "My Porsche app doesn't connect; battery status and location not updating (Taycan subreddit)",
+  "source": "Reddit",
+  "sourceUrl": "https://www.reddit.com/r/Taycan/comments/1iqvflb/assist_needediphone_app_says_no_remote_access/",
+  "postDate": null,
+  "collectedAt": "2026-04-11T08:30:00",
+  "summary": "A Taycan owner reports the My Porsche app shows “No Remote Access” and is not providing expected remote functionality. Replies suggest trying an in-car hard reset (holding the Info button to reboot the system). The thread reflects frustration with reliability and confusion about how to restore remote access.",
+  "sentiment": "Negative",
+  "themes": [
+   "Charge status & sync",
+   "Battery level",
+   "Remote charging"
+  ],
+  "rawExcerpt": "“iPhone App says ‘No Remote Access’… A hard reset is press and hold the ‘Info’ button… until the system reboots.”",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app",
+  "car": "Taycan",
+  "site": "Reddit",
+  "problem": "offline",
+  "archivedReason": "Remote/connected-car issue, outside Public/Home charging"
+ },
+ {
+  "id": "70503ef0",
+  "title": "MacanEVowners: Charging info in My Porsche app no longer updates",
+  "source": "Other",
+  "sourceUrl": "https://www.macanevowners.com/forum/threads/charging-info-in-the-my-porsche-app-does-not-update-anymore.19130/",
+  "postDate": null,
+  "collectedAt": "2026-04-07T08:30:00",
+  "summary": "A Macan EV owner reports that the My Porsche app stopped updating charging information, and a dealer suggested reinitializing everything (with a downside of losing trip info). Comments suggest the issue may be related to weak cellular signal near where the car is parked, since the app can’t refresh without the vehicle’s mobile connection.",
+  "sentiment": "Negative",
+  "themes": [
+   "Charge status & sync",
+   "App experience"
+  ],
+  "rawExcerpt": "\"Since 2 days my Porsche App doesn't update anymore.\"",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app",
+  "car": "Macan Electric",
+  "site": "MacanEVowners",
+  "problem": "frozen",
+  "archivedReason": "Remote/connected-car issue, outside Public/Home charging"
+ },
+ {
+  "id": "88beab50",
+  "title": "PFF: Missing charging status in My Porsche app (Macan E)",
+  "source": "Other",
+  "sourceUrl": "https://www.pff.de/en/thread/2826419-missing-charging-status-in-the-my-porsche-app/",
+  "postDate": null,
+  "collectedAt": "2026-04-07T08:30:00",
+  "summary": "A forum user reports that the charging status display in the My Porsche app intermittently fails, attributing it to immature software and unreliable internet connectivity. The comment frames it as an ongoing, recurring reliability issue rather than a one-off outage.",
+  "sentiment": "Negative",
+  "themes": [
+   "Charge status & sync"
+  ],
+  "rawExcerpt": "\"Unfortunately, the charging status display in the app sometimes fails...\"",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app",
+  "car": "Macan Electric",
+  "site": "PFF",
+  "problem": "frozen",
+  "archivedReason": "Remote/connected-car issue, outside Public/Home charging"
+ },
+ {
+  "id": "e99f3b8a",
+  "title": "My Porsche app doesn’t connect / won’t update: LTE module + privacy mode workaround (Reddit r/Taycan)",
+  "source": "Reddit",
+  "sourceUrl": "https://www.reddit.com/r/Taycan/comments/1krjd8w/my_porsche_app_doesnt_connect/",
+  "postDate": null,
+  "collectedAt": "2026-03-26T08:30:00",
+  "summary": "A user reports the app suddenly stops updating battery status and location, and remote charging features fail despite an active subscription. They later update that an LTE module issue in the car was involved and that a 12V reset helped restore connectivity. They also mention that turning off Privacy Mode in a guest profile enabled login again.",
+  "sentiment": "Mixed",
+  "themes": [
+   "Charge status & sync",
+   "Battery level",
+   "Remote charging"
+  ],
+  "rawExcerpt": "“All of a sudden MyPorsche doesn't update battery status and location … Appears that the LTE module wasn't working … I deactivated Privacy Mode … and it let me Log In.”",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app",
+  "car": "Taycan",
+  "site": "Reddit",
+  "problem": "offline",
+  "archivedReason": "Remote/connected-car issue, outside Public/Home charging"
+ },
+ {
+  "id": "d75a84ea",
+  "title": "My Porsche app: can’t see charge status, multiple reinstalls tried (Macan EV)",
+  "source": "Reddit",
+  "sourceUrl": "https://www.reddit.com/r/MacanEV/comments/1mghl7f/my_porsche_app/",
+  "postDate": null,
+  "collectedAt": "2026-03-22T08:29:00",
+  "summary": "A Macan EV owner reports that the My Porsche app will not show charge status and that reinstall attempts have not fixed it. The issue suggests a connectivity or data sync failure between vehicle, Porsche services, and the app. They are looking for troubleshooting steps or confirmation it is a broader outage.",
+  "sentiment": "Negative",
+  "themes": [
+   "Charge status & sync"
+  ],
+  "rawExcerpt": "“I have not been able to get my Porsche app to work to show my charge status. Tried all sorts of reinstalls.”",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app",
+  "car": "Macan Electric",
+  "site": "Reddit",
+  "problem": "frozen",
+  "archivedReason": "Remote/connected-car issue, outside Public/Home charging"
+ },
+ {
+  "id": "83cc3726",
+  "title": "Taycan: My Porsche app not updating (battery/location frozen; remote functions fail)",
+  "source": "Reddit",
+  "sourceUrl": "https://www.reddit.com/r/Taycan/comments/1k6wxso/my_porsche_app_not_updating/",
+  "postDate": null,
+  "collectedAt": "2026-03-20T08:29:00",
+  "summary": "A Taycan owner reports the My Porsche app has not updated battery percentage and location for multiple days, and remote features like preconditioning and direct charging do not work. The post frames the issue as an app-to-car communication failure and asks others for fixes.",
+  "sentiment": "Negative",
+  "themes": [
+   "Charge status & sync",
+   "Battery level",
+   "Remote charging"
+  ],
+  "rawExcerpt": "“battery percentage and the location of my car has not updated in 3+ days… preconditioning and direct charging do not work.”",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app",
+  "car": "Taycan",
+  "site": "Reddit",
+  "problem": "offline",
+  "archivedReason": "Remote/connected-car issue, outside Public/Home charging"
+ },
+ {
+  "id": "a0ab2867",
+  "title": "Taycan: My Porsche app doesn't connect; remote features and updates stop",
+  "source": "Reddit",
+  "sourceUrl": "https://www.reddit.com/r/Taycan/comments/1krjd8w/my_porsche_app_doesnt_connect/",
+  "postDate": null,
+  "collectedAt": "2026-03-20T08:29:00",
+  "summary": "A user says MyPorsche suddenly stopped updating battery status and location and cannot execute features like direct charge despite an active subscription. They later attribute it to an LTE module issue and report that disconnecting the 12V battery briefly restored connectivity.",
+  "sentiment": "Mixed",
+  "themes": [
+   "Charge status & sync",
+   "Battery level",
+   "Remote charging"
+  ],
+  "rawExcerpt": "“doesn't update battery status and location… Can't use the direct charge feature… Update: Appears that the LTE module wasn't working… disconnected the 12V battery… came back on.”",
+  "duplicate": true,
+  "place": null,
+  "product": "My Porsche app",
+  "car": "Taycan",
+  "site": "Reddit",
+  "problem": "offline",
+  "archivedReason": "Remote/connected-car issue, outside Public/Home charging"
+ },
+ {
+  "id": "a72f268b",
+  "title": "Macan 4: MyPorsche app stopped syncing vehicle data (battery, location, charging)",
+  "source": "Other",
+  "sourceUrl": "https://www.macanevowners.com/forum/threads/myporsche-app-issues.20793/",
+  "postDate": null,
+  "collectedAt": "2026-03-20T08:29:00",
+  "summary": "A Macan 4 owner reports the MyPorsche app stopped receiving current data from the vehicle, with battery level, location, and charging status frozen and remote pre-climate unavailable. Reinstalling the app did not help and Porsche support was slow to provide a case update, leading to frustration.",
+  "sentiment": "Negative",
+  "themes": [
+   "Charge status & sync",
+   "Battery level",
+   "Remote charging"
+  ],
+  "rawExcerpt": "“the MyPorsche App stopped getting any current data from the vehicle… battery levels, vehicle location etc is stuck… I cannot start pre-climate… deleting and re-installing the app, without any success.”",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app",
+  "car": "Macan Electric",
+  "site": "MacanEVowners",
+  "problem": "frozen",
+  "archivedReason": "Remote/connected-car issue, outside Public/Home charging"
+ },
+ {
+  "id": "2e1d48bd",
+  "title": "Reddit: Porsche Connect not updating battery level or pre-climate in My Porsche app",
+  "source": "Reddit",
+  "sourceUrl": "https://www.reddit.com/r/Taycan/comments/1qh42ga/porsche_connect_not_working_on_2020_4s/",
+  "postDate": null,
+  "collectedAt": "2026-03-15T08:30:00",
+  "summary": "A Taycan owner reports the app stopped showing battery level and remote pre-climate for several days. Commenters describe the experience as intermittent, sometimes requiring dealer software updates, account re-adds in PCM, switching to Guest and back, or rebooting the car to restore connectivity.",
+  "sentiment": "Negative",
+  "themes": [
+   "Charge status & sync",
+   "Battery level",
+   "Remote charging"
+  ],
+  "rawExcerpt": "\"Mine won’t show battery level or do pre-climate for the last few days.\" / \"it’s hit or miss.\"",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app",
+  "car": "Taycan",
+  "site": "Reddit",
+  "problem": "frozen",
+  "archivedReason": "Remote/connected-car issue, outside Public/Home charging"
+ },
+ {
+  "id": "3baf66a7",
+  "title": "TaycanForum: Data connection lost — app not connecting; returned briefly then failed again",
+  "source": "Other",
+  "sourceUrl": "https://www.taycanforum.com/forum/threads/data-connection-lost.34094/",
+  "postDate": "2026-03-13",
+  "collectedAt": "2026-04-06T08:29:00",
+  "summary": "A Taycan owner reports losing the vehicle’s data connection, causing the My Porsche app to show outdated information and fail to connect (e.g., charger status). Replies suggest troubleshooting steps like conn box hard reset, logging out/in, privacy mode toggles, and checking SOS LED status; the original poster later says service returned briefly (15/03/2026) but failed again within ~24 hours. The thread suggests intermittent, possibly server-side Porsche Connect reliability issues.",
+  "sentiment": "Negative",
+  "themes": [
+   "Charge status & sync",
+   "Plug & Charge",
+   "App experience"
+  ],
+  "rawExcerpt": "“anybody lost data connection this week - issue I have is my Porsche app not connecting to car… no update car info for some two days… weather app states no data connection on PCM… this morning 15/03/2026 all the data started working again… back to square one - lost Data connection again after some 24 hours”",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app",
+  "car": "Taycan",
+  "site": "TaycanForum",
+  "problem": "offline",
+  "archivedReason": "Remote/connected-car issue, outside Public/Home charging"
+ },
+ {
+  "id": "5366bcf5",
+  "title": "App stopped updating charging data (Macan EV owners report outage + missing charge status and preconditioning)",
+  "source": "Other",
+  "sourceUrl": "https://www.macanevowners.com/forum/threads/app-stopped-updating-charging-data.25049/",
+  "postDate": "2026-02-16",
+  "collectedAt": "2026-03-31T08:29:00",
+  "summary": "Macan EV owners report the My Porsche app stopped updating charging data and state of charge, and some also cannot remote pre-condition.\nMultiple users say reinstalling the app and rebooting the PCM did not help, and several suspect a Porsche backend outage or server-side issue.\nSome report the issue resolved on its own later, while others say calling Porsche support or removing and re-adding the Porsche account in the car (PCM) restored functionality.",
+  "sentiment": "Mixed",
+  "themes": [
+   "Charge status & sync",
+   "Battery level",
+   "Remote charging"
+  ],
+  "rawExcerpt": "\"My App stopped showing the latest home charging data.\" \"Im also not able to remote pre-condition the car from the app.\" \"Im thinking it might be an outage on Porsches systems now.\"",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app",
+  "car": "Macan Electric",
+  "site": "MacanEVowners",
+  "problem": "frozen",
+  "archivedReason": "Remote/connected-car issue, outside Public/Home charging"
+ },
+ {
+  "id": "c1bc759c",
+  "title": "Push notifications stopped working (charging, preconditioning complete)",
+  "source": "Other",
+  "sourceUrl": "https://www.taycanforum.com/forum/threads/no-longer-getting-push-notifications-from-my-porsche.29736/",
+  "postDate": "2025-09-10",
+  "collectedAt": "2026-04-10T08:30:00",
+  "summary": "A Taycan owner says push notifications from the My Porsche app stopped arriving, including notifications for charging completion and preconditioning completion. The thread asks whether others see the same and suggests the problem may be recent or related to app or backend changes.",
+  "sentiment": "Negative",
+  "themes": [
+   "Notifications"
+  ],
+  "rawExcerpt": "\"I've stopped getting push notifications from the app\"",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app",
+  "car": "Taycan",
+  "site": "TaycanForum",
+  "problem": "notify",
+  "archivedReason": "Remote/connected-car issue, outside Public/Home charging"
+ },
+ {
+  "id": "e61f4292",
+  "title": "MacanEVowners: charge status and remote climate missing in My Porsche app despite other data working",
+  "source": "Other",
+  "sourceUrl": "https://www.macanevowners.com/forum/threads/charge-status-and-remote-climate-not-available-in-my-porsche-app.20938/",
+  "postDate": "2025-05-07",
+  "collectedAt": "2026-03-25T08:30:00",
+  "summary": "A Macan EV owner reports that the app shows location and basic vehicle status, but does not show state of charge or allow remote climate control. Replies suggest it may be a backend/server-side issue that Porsche customer service can fix, with one user saying reinstalling the app resolved it.",
+  "sentiment": "Negative",
+  "themes": [
+   "Charge status & sync",
+   "Battery level",
+   "Remote charging"
+  ],
+  "rawExcerpt": "\"I am able to see the location and the status of the car, but not able to see state of charge and control climate.\"",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app",
+  "car": "Macan Electric",
+  "site": "MacanEVowners",
+  "problem": "frozen",
+  "archivedReason": "Remote/connected-car issue, outside Public/Home charging"
+ },
+ {
+  "id": "58147521",
+  "title": "r/Taycan: App stops updating battery and location for days, remote features non-functional",
+  "source": "Reddit",
+  "sourceUrl": "https://www.reddit.com/r/Taycan/comments/1k6wxso/my_porsche_app_not_updating/",
+  "postDate": "2025-04-24",
+  "collectedAt": "2026-03-14T15:17:00",
+  "summary": "Multiple Taycan and Cayenne owners report that the app stops reflecting live vehicle data (battery state, location) for days at a time, and remote commands like preconditioning and charging fail silently. Community workarounds include switching to Guest mode on the PCM, using Spotify to force a server reconnect, or driving outside the local area. Porsche support is aware of the issue but has no official fix.",
+  "sentiment": "Negative",
+  "themes": [
+   "Charge status & sync",
+   "Battery level",
+   "Remote charging"
+  ],
+  "rawExcerpt": "The battery percentage and the location of my car has not updated in 3+ days. Turning on features like preconditioning and direct charging do not work. I've tried reinstalling the app on my iPhone and doing the two-finger reset in my Taycan.",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app",
+  "car": "Taycan",
+  "site": "Reddit",
+  "problem": "offline",
+  "archivedReason": "Remote/connected-car issue, outside Public/Home charging"
+ },
+ {
+  "id": "685fcda6",
+  "title": "Macan EV: MyPorsche app charge % not updating (mass issue)",
+  "source": "Other",
+  "sourceUrl": "https://www.macanevowners.com/forum/threads/myporsche-app-battery-charge-status-update.19742/",
+  "postDate": "2025-02-27",
+  "collectedAt": "2026-03-28T08:30:00",
+  "summary": "A Macan EV owner reports that the My Porsche app updates location and other vehicle data, but the battery charge percentage never updates and stays stuck at the initial value. Another new owner confirms the same behavior and says resets, reinstalling the app, Wi‑Fi, and even a factory reset did not fix it. Porsche support allegedly said it was a broader issue and that they were working on a backend fix.",
+  "sentiment": "Negative",
+  "themes": [
+   "Charge status & sync",
+   "Battery level",
+   "Remote charging"
+  ],
+  "rawExcerpt": "\"Everything else updates no problem... only charging related data is the same as on the day I picked up the car... it never worked.\" Another new owner reports the charge percentage is \"stuck at the same number\" while location and remote controls still work.",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app",
+  "car": "Macan Electric",
+  "site": "MacanEVowners",
+  "problem": "frozen",
+  "archivedReason": "Remote/connected-car issue, outside Public/Home charging"
+ },
+ {
+  "id": "dc5f4027",
+  "title": "Charging status not available + pre-climate missing in My Porsche app (Macan EV owners)",
+  "source": "Other",
+  "sourceUrl": "https://www.macanevowners.com/forum/threads/cannot-access-charging-or-pre-climate-in-app-all-other-app-features-work.18345/",
+  "postDate": "2024-12-11",
+  "collectedAt": "2026-06-22T08:30:00",
+  "summary": "Multiple Macan EV owners report that the My Porsche iPhone app shows “charge status not available” and/or the charging and pre-climate features disappear or are greyed out, even though other functions (location, lock/unlock) work. Users tried toggling privacy/connect services, PCM resets, and reinstalling the app without success. Several commenters suggest it’s a backend issue that required Porsche support escalation for resolution.",
+  "sentiment": "Negative",
+  "themes": [
+   "Charge status & sync"
+  ],
+  "rawExcerpt": "“the charging screen shows ‘charge status not available’ and then I cannot activate/use the pre-climate screen… Toggling them off/on again doesn’t help, logging out and back into the app doesn’t help.”",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app",
+  "car": "Macan Electric",
+  "site": "MacanEVowners",
+  "problem": "frozen",
+  "archivedReason": "Remote/connected-car issue, outside Public/Home charging"
+ },
+ {
+  "id": "a96e399a",
+  "title": "Porsche Newsroom: My Porsche app receives extensive update",
+  "source": "Other",
+  "sourceUrl": "https://newsroom.porsche.com/en_US/2024/products/porscheextensive-update-my-porsche-app-35134.html",
+  "postDate": "2024-01-30",
+  "collectedAt": "2026-05-08T09:54:00",
+  "summary": "Porsche describes an extensive update: revamped home screen with Quick Actions, EV charging widget, and deeper ecosystem integration. Also highlights expanded Apple CarPlay integration (vehicle functions + Performance Dashboard), Siri voice control, Apple Maps EV routing expansion, and Apple Watch support.",
+  "sentiment": "Neutral",
+  "themes": [
+   "Remote charging",
+   "App experience"
+  ],
+  "rawExcerpt": "“The home screen of the My Porsche app has been completely revamped… Users… can start many functions directly from the home screen via the Quick Actions… In electric vehicles… a charging widget combines all the relevant charging functions… The combination… makes it possible to control many vehicle functions using Siri® voice control…”",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app",
+  "car": "",
+  "site": "Porsche Newsroom",
+  "problem": "ctx-update",
+  "archivedReason": "Remote/connected-car issue, outside Public/Home charging"
+ }
+]

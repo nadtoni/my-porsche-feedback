@@ -1,76 +1,188 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>My Porsche Feedback</title>
-  <script src="https://cdn.ui.porsche.com/porsche-design-system/components-js/latest/components-js/components-js.min.js"></script>
-  <style>
-    body { margin: 0; padding: 2rem; font-family: "Porsche Next", Arial, sans-serif; }
-    .grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); margin-top: 1.5rem; }
-    .filters { display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 1.5rem; }
-    .filters > * { min-width: 220px; }
-    .meta { display: flex; gap: .5rem; flex-wrap: wrap; margin: .5rem 0; }
-    blockquote { margin: .75rem 0 0; padding-left: .75rem; border-left: 2px solid currentColor; opacity: .75; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>My Porsche · Charging Feedback</title>
+<link rel="stylesheet" href="vendor/pds/variables.css">
+<link rel="stylesheet" href="vendor/pds/font-face.css">
+<link rel="stylesheet" href="vendor/pds/normalize.css">
+<link rel="stylesheet" href="vendor/pds/color-scheme.css">
+<script src="vendor/pds/index.js"></script>
+<style>
+:root{--cream:#f0eed3}
+body{background:var(--p-color-canvas);color:var(--p-color-primary);margin:0}
+button{font:inherit;color:inherit}
+main{max-width:1200px;margin:0 auto;padding:56px clamp(20px,5vw,64px) 120px}
+.lede{margin:20px 0 56px;max-width:680px}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
+.card{display:flex;flex-direction:column;text-align:left;border:0;padding:0;overflow:hidden;cursor:pointer;background:var(--p-color-surface);border-radius:28px;transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(0,0,0,.16)}
+.card:focus-visible{outline:2px solid var(--p-color-focus);outline-offset:3px}
+.art{display:grid;place-items:center;height:210px;color:var(--cream)}
+.art svg{width:150px;max-height:170px;height:auto}
+.art.ico{position:relative}
+.art.ico::before{content:"";position:absolute;width:150px;height:150px;border-radius:50%;background:rgba(0,0,0,.14)}
+.art.ico p-icon{position:relative;transform:scale(3)}
+.body{padding:28px 28px 32px;display:flex;flex-direction:column;gap:12px;flex:1}
+.body h3{margin:0;font-size:26px;line-height:1.2;font-weight:600;letter-spacing:-.01em}
+.body p{margin:0;color:var(--p-color-contrast-high);font-size:17px;line-height:1.5}
+.meta{margin-top:auto;padding-top:8px;display:flex;align-items:center;gap:8px;font-size:14px;color:var(--p-color-contrast-medium)}
+.meta b{color:var(--p-color-primary);font-weight:600}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--p-color-contrast-medium)}
+.dot.bad{background:#e0002b}.dot.good{background:#018a16}.dot.mid{background:#f5a300}
+.new{font-size:11px;padding:1px 8px;border-radius:99px;background:var(--p-color-primary);color:var(--p-color-canvas)}
+.card.empty{background:transparent;box-shadow:inset 0 0 0 1px var(--p-color-frame-subtle)}
+.card.empty .art{opacity:.55}
+h2.sec{margin:80px 0 24px;font-size:16px;font-weight:400;color:var(--p-color-contrast-medium)}
+
+.back{display:inline-flex;align-items:center;gap:8px;border:0;background:var(--p-color-surface);border-radius:16px;padding:14px 20px;cursor:pointer;font-size:15px;letter-spacing:.04em;text-transform:uppercase;margin-bottom:32px}
+.back:hover{background:var(--p-color-contrast-low)}
+main.wide{max-width:none;padding:0 0 120px}
+.hero{position:relative;min-height:420px;box-sizing:border-box;padding:96px clamp(24px,8vw,140px) 56px;display:grid;grid-template-columns:1fr auto;gap:40px;align-items:center;color:var(--cream)}
+.hero .back{position:absolute;top:20px;left:clamp(20px,2vw,28px);margin:0;background:var(--cream);color:#010205}
+.hero .back:hover{background:#fff}
+.article{padding:0 clamp(20px,5vw,64px)}
+.hero h1{margin:0;font-size:clamp(36px,5.6vw,68px);line-height:1.05;font-weight:700;letter-spacing:-.02em}
+.hero .step{display:block;margin-bottom:20px;font-size:14px;letter-spacing:.08em;text-transform:uppercase;opacity:.75}
+.hero svg{width:min(300px,28vw);height:auto}
+.article{max-width:760px;box-sizing:content-box;margin:0 auto}
+.article .sum{font-size:clamp(22px,2.6vw,30px);line-height:1.4;margin:64px 0 48px;font-weight:400}
+.article h2{margin:56px 0 20px;font-size:26px;font-weight:600}
+.hmw{background:var(--p-color-surface);border-radius:20px;padding:24px 28px;font-size:20px;line-height:1.45}
+.vals{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
+.val{background:var(--p-color-surface);border-radius:20px;padding:22px 24px}
+.val small{display:block;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--p-color-contrast-medium);margin-bottom:10px}
+.val p{margin:0;font-size:18px;line-height:1.4;font-weight:600}
+@media(max-width:600px){.vals{grid-template-columns:1fr}}
+.rep{display:flex;align-items:center;gap:24px;text-decoration:none;color:inherit;background:var(--p-color-surface);border-radius:20px;padding:26px 28px;margin-bottom:16px;border-left:6px solid var(--accent);transition:transform .15s,box-shadow .15s}
+a.rep:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(0,0,0,.12)}
+.rep blockquote{margin:0 0 10px;font-size:19px;line-height:1.45;font-weight:600}
+.rep small{display:block;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--p-color-contrast-medium)}
+.rep .arr{margin-left:auto;font-size:24px}
+
+@keyframes rise{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes reveal{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0 0 0 0)}}
+@keyframes pop{from{opacity:0;transform:scale(.2)}}
+@keyframes slidein{from{opacity:0;transform:translateX(-24px)}to{opacity:1;transform:none}}
+#app>*{animation:rise .6s cubic-bezier(.2,.7,.2,1) backwards}
+#app>:nth-child(2){animation-delay:.06s}#app>:nth-child(3){animation-delay:.12s}
+.grid>.card{animation:rise .7s cubic-bezier(.2,.7,.2,1) backwards;animation-delay:calc(var(--i,0)*90ms + .15s)}
+.card .art svg circle,.card .art svg rect,.hero svg circle,.hero svg rect{transform-box:fill-box;transform-origin:center;animation:pop .5s cubic-bezier(.3,1.5,.5,1) backwards;animation-delay:calc(var(--n,0)*22ms + .35s)}
+.card .art.ico p-icon{animation:pop .6s cubic-bezier(.3,1.5,.5,1) backwards .3s}
+#app>.hero{animation:reveal .7s cubic-bezier(.7,0,.2,1) backwards}
+.hero h1,.hero .step{animation:rise .7s cubic-bezier(.2,.7,.2,1) backwards .3s}
+.hero .step{animation-delay:.2s}
+.article>*{animation:rise .6s cubic-bezier(.2,.7,.2,1) backwards;animation-delay:.45s}
+.rep{animation:slidein .55s cubic-bezier(.2,.7,.2,1) backwards;animation-delay:calc(var(--i,0)*70ms + .6s)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important}}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.hero svg{display:none}}
+</style>
 </head>
-<body>
-  <p-heading size="xx-large" tag="h1">My Porsche App Feedback</p-heading>
-  <p-text id="count"></p-text>
+<body class="scheme-light-dark">
+<main id="app"></main>
 
-  <div class="filters">
-    <p-select id="f-source" name="source" label="Source"></p-select>
-    <p-select id="f-sentiment" name="sentiment" label="Sentiment"></p-select>
-    <p-select id="f-theme" name="theme" label="Theme"></p-select>
-  </div>
+<script>
+porscheDesignSystem.load();
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const fmt=d=>d?new Date(d.length<=10?d+'T00:00:00':d).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'}):'';
+const quote=r=>{const p=(r.rawExcerpt||'').split(/\s\/\s/).map(s=>s.replace(/^["“]|["”]$/g,'').trim()).filter(Boolean);return p.sort((a,b)=>Math.abs(a.length-110)-Math.abs(b.length-110))[0]||r.summary.split('. ')[0]};
+const SW={Negative:0,Mixed:1,Neutral:2,Positive:3};
+const PAL=['#4b5878','#386b8d','#c45543','#5b7a5e','#6b4f7a','#b0813a','#3f7a7a'];
+const DOMAINS=[
+ {id:'public',icon:'charging-station',color:'#4b5878',name:'Public charging',desc:'Porsche Charging Service: finding chargers, starting a session, paying and Plug & Charge.'},
+ {id:'home',icon:'home',color:'#386b8d',name:'Home charging',desc:'Porsche Wallbox and charging at home: setup, pairing and schedules.'}];
+let P=[],LIVE=[];
 
-  <div class="grid" id="list"></div>
+const sev=rs=>{const n=rs.length,neg=rs.filter(r=>r.sentiment==='Negative').length;
+  if(n===1)return{t:rs[0].sentiment,c:rs[0].sentiment==='Negative'?'bad':rs[0].sentiment==='Positive'?'good':'mid'};
+  const f=neg/n;return f>=.75?{t:'Almost all negative',c:'bad'}:f>=.5?{t:'Mostly negative',c:'bad'}:{t:'Mixed reactions',c:'mid'}};
+const SEEN=new Set(JSON.parse(localStorage.getItem('seen')||'[]')),key=r=>r.id||r.sourceUrl;
+const isNew=r=>!SEEN.has(key(r));
+const markSeen=rs=>{rs.forEach(r=>SEEN.add(key(r)));localStorage.setItem('seen',JSON.stringify([...SEEN]))};
+const plural=(n,w)=>`${n} ${w}${n===1?'':'s'}`;
 
-  <script>
-    const ALL = "All";
-    const colors = { Positive: "success", Negative: "error", Mixed: "warning", Neutral: "neutral-contrast-high" };
-    let rows = [];
+// One mark per report (bright = negative, dim = other, faint = empty slot). Each problem gets its own pattern.
+const VARIANTS=['grid','orbit','honey','sun','pills'];
+const LAYOUT={
+  grid(n){const cols=5,t=Math.max(25,Math.ceil(n/cols)*cols);
+    return{pts:Array.from({length:t},(_,i)=>[14+(i%cols)*28,14+Math.floor(i/cols)*28]),r:11,w:140,h:14+(Math.ceil(t/cols)-1)*28+14}},
+  orbit(n){let R=3;while(3*R*(R+1)/2<Math.max(n,18))R++;const c=14*R+10,pts=[];let rings='';
+    for(let k=1;k<=R;k++){rings+=`<circle cx="${c}" cy="${c}" r="${14*k}" fill="none" stroke="#f0eed3" stroke-width="1.2" opacity=".55"/>`;
+      for(let j=0;j<3*k;j++){const a=2*Math.PI*j/(3*k)+k*.9;pts.push([c+14*k*Math.cos(a),c+14*k*Math.sin(a)])}}
+    return{pts,r:5.5,w:2*c,h:2*c,extra:rings}},
+  honey(n){let R=1;while(3*R*(R+1)+1<Math.max(n,7))R++;const sp=24,pts=[];
+    for(let q=-R;q<=R;q++)for(let r=-R;r<=R;r++){if(Math.abs(q+r)>R)continue;pts.push([sp*(q+r/2),sp*r*.866])}
+    pts.sort((p,q)=>Math.hypot(...p)-Math.hypot(...q)||p[1]-q[1]);const c=sp*R+14;
+    return{pts:pts.map(p=>[p[0]+c,p[1]+c]),r:10,w:2*c,h:2*c}},
+  sun(n){const t=Math.max(n,24),k=11,c=k*Math.sqrt(t)+10,pts=[];
+    for(let i=0;i<t;i++){const rr=k*Math.sqrt(i+.5),a=i*2.39996;pts.push([c+rr*Math.cos(a),c+rr*Math.sin(a)])}
+    return{pts,r:6.5,w:2*c,h:2*c}},
+  pills(n){const cols=3,t=Math.max(15,Math.ceil(n/cols)*cols);
+    return{pts:Array.from({length:t},(_,i)=>[18+(i%cols)*44,8+Math.floor(i/cols)*20]),pill:true,w:136,h:8+(Math.ceil(t/cols)-1)*20+8}}
+};
+const dots=(rs,v='grid')=>{const L=LAYOUT[v](rs.length),sorted=[...rs].sort((a,b)=>SW[a.sentiment]-SW[b.sentiment]);
+  let o=L.extra||'';
+  L.pts.forEach(([x,y],i)=>{const r=sorted[i],f=r?'#f0eed3':'#000',op=r?(r.sentiment==='Negative'?1:.45):.14;
+    o+=L.pill?`<rect style="--n:${i}" x="${x-18}" y="${y-6}" width="36" height="12" rx="6" fill="${f}" opacity="${op}"/>`
+      :`<circle style="--n:${i}" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${L.r}" fill="${f}" opacity="${op}"/>`});
+  return `<svg viewBox="0 0 ${L.w} ${L.h}" aria-hidden="true">${o}</svg>`};
 
-    const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-    const safeUrl = (u) => (/^https?:\/\//i.test(u) ? u : "#");
+const meta=rs=>{const s=rs.length?sev(rs):null,fresh=rs.filter(isNew).length;
+  return `<div class="meta">${s?`<span class="dot ${s.c}"></span>${s.t} ·`:''}<b>${rs.length?plural(rs.length,'report'):'No reports yet'}</b>${fresh?`<span class="new">${fresh} new</span>`:''}</div>`};
+const domainCard=(d,i)=>{const rs=P.filter(p=>p.domain===d.id&&p.kind==='problem').flatMap(p=>p.rs);
+  return `<button class="card ${rs.length?'':'empty'}" style="--i:${i}" data-go="${d.id}">
+    <div class="art ico" style="background:${d.color}"><p-icon name="${d.icon}" color="inherit" aria-hidden="true"></p-icon></div>
+    <div class="body"><h3>${d.name}</h3><p>${d.desc}</p>${meta(rs)}</div></button>`};
+const problemCard=(p,i)=>`<button class="card" style="--i:${i}" data-go="${p.domain}/${p.id}">
+  <div class="art" style="background:${p.color}">${dots(p.rs,p.variant)}</div>
+  <div class="body"><h3>${esc(p.title)}</h3><p>${esc(p.summary.split(/(?<=\.)\s/)[0])}</p>${meta(p.rs)}</div></button>`;
 
-    function fillSelect(id, values) {
-      const el = document.getElementById(id);
-      el.innerHTML = [ALL, ...values].map((v) => `<p-select-option value="${esc(v)}">${esc(v)}</p-select-option>`).join("");
-      el.value = ALL;
-    }
+function home(){
+  $('#app').innerHTML=`<p-heading size="xx-large" tag="h1">Where do you want to look?</p-heading>
+    <p-text size="large" class="lede">What people say about charging in the My Porsche app. ${LIVE.length} reports so far.</p-text>
+    <div class="grid">${DOMAINS.map(domainCard).join('')}</div>`}
 
-    function render() {
-      const src = document.getElementById("f-source").value || ALL;
-      const sen = document.getElementById("f-sentiment").value || ALL;
-      const thm = document.getElementById("f-theme").value || ALL;
-      const shown = rows
-        .filter((r) => (src === ALL || r.source === src) && (sen === ALL || r.sentiment === sen) && (thm === ALL || (r.themes || []).includes(thm)))
-        .sort((a, b) => String(b.postDate || b.collectedAt).localeCompare(String(a.postDate || a.collectedAt)));
-      document.getElementById("count").textContent = `${shown.length} of ${rows.length} items`;
-      document.getElementById("list").innerHTML = shown.map((r) => `
-        <article>
-          <p-heading size="medium" tag="h2">${esc(r.title)}</p-heading>
-          <div class="meta">
-            <p-tag>${esc(r.source)}</p-tag>
-            <p-tag color="${colors[r.sentiment] || "background-surface"}">${esc(r.sentiment)}</p-tag>
-            ${(r.themes || []).map((t) => `<p-tag color="background-surface">${esc(t)}</p-tag>`).join("")}
-            ${r.duplicate ? '<p-tag color="warning">Possible duplicate</p-tag>' : ""}
-          </div>
-          <p-text size="small">${esc(r.summary)}</p-text>
-          <blockquote><p-text size="small">${esc(r.rawExcerpt)}</p-text></blockquote>
-          <p-text size="x-small">${esc(r.postDate || "date unknown")} · <p-link-pure href="${esc(safeUrl(r.sourceUrl))}" target="_blank" rel="noopener noreferrer" icon="none">Source</p-link-pure></p-text>
-        </article>`).join("");
-    }
+function domain(d){
+  const main=P.filter(p=>p.domain===d.id&&p.kind==='problem').sort((a,b)=>b.rs.length-a.rs.length),other=P.filter(p=>p.domain===d.id&&p.kind!=='problem');
+  const n=main.reduce((a,p)=>a+p.rs.length,0),neg=main.reduce((a,p)=>a+p.rs.filter(r=>r.sentiment==='Negative').length,0);
+  $('#app').innerHTML=`<button class="back" data-go="">← All areas</button>
+    <p-heading size="xx-large" tag="h1">${d.name}</p-heading>
+    <p-text size="large" class="lede">${n?`${n} reports, ${neg} negative. Each dot is one report. Pick a problem to read what people said.`:'No reports yet. They will appear here once they are collected.'}</p-text>
+    <div class="grid">${main.map(problemCard).join('')}</div>
+    ${other.length?`<h2 class="sec">Ideas and context</h2><div class="grid">${other.map(problemCard).join('')}</div>`:''}`}
 
-    fetch("data/feedback.json").then((r) => r.json()).then((data) => {
-      rows = data;
-      fillSelect("f-source", [...new Set(rows.map((r) => r.source))].sort());
-      fillSelect("f-sentiment", ["Positive", "Neutral", "Negative", "Mixed"]);
-      fillSelect("f-theme", [...new Set(rows.flatMap((r) => r.themes || []))].sort());
-      ["f-source", "f-sentiment", "f-theme"].forEach((id) => document.getElementById(id).addEventListener("update", render));
-      render();
-    });
-  </script>
+function problem(p){
+
+  $('#app').innerHTML=`<section class="hero" style="background:${p.color}"><button class="back" data-go="${p.domain}">← Back to all</button><div>${p.step?`<span class="step">${esc(p.step)}</span>`:''}<h1>${esc(p.title)}</h1></div>${dots(p.rs,p.variant)}</section>
+    <article class="article">
+      <p class="sum">${esc(p.summary)}</p>
+      ${p.hmw?`<h2>Thought</h2><div class="hmw">${esc(p.hmw)}</div>`:''}
+      ${p.customerValue||p.businessValue?`<div class="vals">${p.customerValue?`<div class="val"><small>Customer value</small><p>${esc(p.customerValue)}</p></div>`:''}${p.businessValue?`<div class="val"><small>Business value</small><p>${esc(p.businessValue)}</p></div>`:''}</div>`:''}
+      <h2>What people said · ${p.rs.length}</h2>
+      ${p.rs.map((r,i)=>{const acc=r.sentiment==='Negative'?'#e0002b':r.sentiment==='Positive'?'#018a16':r.sentiment==='Mixed'?'#f5a300':'#8a8a8a',
+        t=`<blockquote>“${esc(quote(r))}”</blockquote><small>${esc([r.origin==='internal'?'Internal':'Public',r.sentiment,r.site,r.car,fmt(r.postDate)].filter(Boolean).join(' · '))}</small>`;
+        return r.sourceUrl?`<a class="rep" style="--accent:${acc};--i:${i}" href="${esc(r.sourceUrl)}" target="_blank" rel="noopener"><div>${t}</div><span class="arr">↗</span></a>`
+          :`<div class="rep" style="--accent:${acc};--i:${i}"><div>${t}</div></div>`}).join('')}
+    </article>`}
+
+function render(){
+  const [a,b]=location.hash.replace(/^#\/?/,'').split('/'),d=DOMAINS.find(x=>x.id===a),p=P.find(x=>x.id===b&&x.domain===a);
+  $('#app').classList.toggle('wide',!!(d&&p));
+  if(d&&p){problem(p);markSeen(p.rs)}else if(d)domain(d);else home();
+  scrollTo(0,0)}
+document.addEventListener('click',e=>{const g=e.target.closest('[data-go]');if(g)location.hash='#/'+g.dataset.go});
+addEventListener('hashchange',render);
+
+Promise.all([fetch('data/feedback.json',{cache:'no-store'}).then(r=>r.json()),fetch('data/problems.json',{cache:'no-store'}).then(r=>r.json())]).then(([rows,probs])=>{
+  LIVE=rows.filter(r=>!r.duplicate);
+  probs.forEach((p,i)=>{p.color=PAL[i%PAL.length];p.variant=VARIANTS[i%VARIANTS.length];p.rs=LIVE.filter(r=>r.problem===p.id).sort((a,b)=>SW[a.sentiment]-SW[b.sentiment])});
+  P=probs.filter(p=>p.rs.length);
+  render();
+}).catch(e=>{$('#app').innerHTML='<p>Could not load data: '+esc(e.message)+'</p>'});
+</script>
 </body>
 </html>
