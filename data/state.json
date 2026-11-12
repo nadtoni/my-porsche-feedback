@@ -1,0 +1,17 @@
+{
+ "lastRun": "2026-11-12T06:09:15.416Z",
+ "sources": {
+  "Apple App Store": {
+   "lastOk": null,
+   "note": "Blocked: iTunes lookup API failed DNS resolution, so the app ID and storefront RSS feeds could not be checked."
+  },
+  "Google Play": {
+   "lastOk": null,
+   "note": "Blocked: public Google Play search failed DNS resolution."
+  },
+  "Public forums": {
+   "lastOk": null,
+   "note": "Blocked: Reddit search and public web search failed DNS resolution; forum pages could not be checked."
+  }
+ }
+}
