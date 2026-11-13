@@ -1,0 +1,33 @@
+{
+ "lastRun": "2026-11-13T06:23:48+00:00",
+ "sources": {
+  "Apple App Store RSS": {
+   "lastOk": "2026-11-13T06:23:48+00:00",
+   "note": "App ID 1542743354 confirmed; checked all 13 storefronts. No reviews in the last 14 days; Canada’s newest was October 7, and the other 12 feeds were empty."
+  },
+  "Google Play": {
+   "lastOk": "2026-11-13T06:23:48+00:00",
+   "note": "Public page and newest-first reviews were readable; no charging-related reviews in the last 14 days."
+  },
+  "PFF forum": {
+   "lastOk": "2026-11-13T06:23:48+00:00",
+   "note": "Public search was readable; no in-scope charging feedback found in the last 14 days."
+  },
+  "Taycanforum": {
+   "lastOk": "2026-11-13T06:23:48+00:00",
+   "note": "Search blocked by a 403 security challenge; skipped."
+  },
+  "Rennlist": {
+   "lastOk": "2026-11-13T06:23:48+00:00",
+   "note": "Search returned 403 Unauthorized; skipped."
+  },
+  "Reddit": {
+   "lastOk": "2026-11-13T06:23:48+00:00",
+   "note": "Search blocked with 403; skipped without logging in."
+  },
+  "Search engines": {
+   "lastOk": "2026-11-13T06:23:48+00:00",
+   "note": "Google returned 429 and DuckDuckGo showed a CAPTCHA; Bing results were unrelated, limiting discovery."
+  }
+ }
+}
