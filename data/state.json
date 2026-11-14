@@ -1,0 +1,85 @@
+{
+ "lastRun": "2026-11-14T06:12:27Z",
+ "sources": {
+  "iTunes lookup API": {
+   "lastOk": "2026-11-14T06:12:27Z",
+   "note": "Found My Porsche App Store ID 1542743354."
+  },
+  "App Store RSS (US)": {
+   "lastOk": "2026-11-14T06:12:27Z",
+   "note": "Feed readable; recent reviews checked, no eligible charging reports."
+  },
+  "App Store RSS (GB)": {
+   "lastOk": "2026-11-14T06:12:27Z",
+   "note": "Feed readable; no review entries."
+  },
+  "App Store RSS (DE)": {
+   "lastOk": "2026-11-14T06:12:27Z",
+   "note": "Feed readable; no review entries."
+  },
+  "App Store RSS (FR)": {
+   "lastOk": "2026-11-14T06:12:27Z",
+   "note": "Feed readable; no review entries."
+  },
+  "App Store RSS (IT)": {
+   "lastOk": "2026-11-14T06:12:27Z",
+   "note": "Feed readable; no review entries."
+  },
+  "App Store RSS (ES)": {
+   "lastOk": "2026-11-14T06:12:27Z",
+   "note": "Feed readable; no review entries."
+  },
+  "App Store RSS (NL)": {
+   "lastOk": "2026-11-14T06:12:27Z",
+   "note": "Feed readable; no review entries."
+  },
+  "App Store RSS (CH)": {
+   "lastOk": "2026-11-14T06:12:27Z",
+   "note": "Feed readable; no review entries."
+  },
+  "App Store RSS (AT)": {
+   "lastOk": "2026-11-14T06:12:27Z",
+   "note": "Feed readable; no review entries."
+  },
+  "App Store RSS (CN)": {
+   "lastOk": "2026-11-14T06:12:27Z",
+   "note": "Feed readable; no review entries."
+  },
+  "App Store RSS (JP)": {
+   "lastOk": "2026-11-14T06:12:27Z",
+   "note": "Feed readable; no review entries."
+  },
+  "App Store RSS (AU)": {
+   "lastOk": "2026-11-14T06:12:27Z",
+   "note": "Feed readable; no review entries."
+  },
+  "App Store RSS (CA)": {
+   "lastOk": "2026-11-14T06:12:27Z",
+   "note": "Feed readable; no eligible charging reports in recent reviews."
+  },
+  "Google Play": {
+   "lastOk": "2026-11-14T06:12:27Z",
+   "note": "Public reviews readable; newest checked, no eligible charging reports."
+  },
+  "Public forums search (Google)": {
+   "lastOk": null,
+   "note": "Blocked with HTTP 429; skipped without retry."
+  },
+  "Reddit": {
+   "lastOk": null,
+   "note": "Blocked with HTTP 403; skipped without retry."
+  },
+  "Taycanforum": {
+   "lastOk": null,
+   "note": "Blocked with HTTP 403; skipped without retry."
+  },
+  "Rennlist": {
+   "lastOk": null,
+   "note": "Blocked with HTTP 403; skipped without retry."
+  },
+  "Bing forum search": {
+   "lastOk": "2026-11-14T06:12:27Z",
+   "note": "Search loaded but returned irrelevant results; no candidate confirmed."
+  }
+ }
+}
