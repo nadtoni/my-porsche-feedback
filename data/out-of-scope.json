@@ -1738,5 +1738,103 @@
   "site": "Porsche Newsroom",
   "problem": "ctx-update",
   "archivedReason": "Remote/connected-car issue, outside Public/Home charging"
+ },
+ {
+  "id": "app-store-us-review-14771641633",
+  "title": "App Store review praises vehicle production progress updates",
+  "source": "App Store",
+  "sourceUrl": "https://itunes.apple.com/us/rss/customerreviews/id=1542743354/sortBy=mostRecent/json#review-14771641633",
+  "postDate": "2026-11-09",
+  "collectedAt": "2026-11-14T06:14:47Z",
+  "summary": "The review praises the app for showing each step of a vehicle's production. It contains no feedback about charging.",
+  "sentiment": "Positive",
+  "themes": [
+   "Production tracking"
+  ],
+  "rawExcerpt": "Very cool to watch each step as car is in production!",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app",
+  "site": "App Store US",
+  "reason": "Public app feedback is unrelated to charging."
+ },
+ {
+  "id": "app-store-us-review-14763268144",
+  "title": "App Store review reports missing phone support and software updates",
+  "source": "App Store",
+  "sourceUrl": "https://itunes.apple.com/us/rss/customerreviews/id=1542743354/sortBy=mostRecent/json#review-14763268144",
+  "postDate": "2026-11-07",
+  "collectedAt": "2026-11-14T06:14:47Z",
+  "summary": "The review complains about missing iPhone Duo support and a lack of vehicle software updates. The issue is unrelated to charging.",
+  "sentiment": "Negative",
+  "themes": [
+   "Compatibility",
+   "Vehicle software"
+  ],
+  "rawExcerpt": "no support for iphone duo",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app",
+  "site": "App Store US",
+  "reason": "Public app feedback is unrelated to charging."
+ },
+ {
+  "id": "app-store-us-review-14759225993",
+  "title": "App Store review reports remote services stopped after update",
+  "source": "App Store",
+  "sourceUrl": "https://itunes.apple.com/us/rss/customerreviews/id=1542743354/sortBy=mostRecent/json#review-14759225993",
+  "postDate": "2026-11-06",
+  "collectedAt": "2026-11-14T06:14:47Z",
+  "summary": "The review says remote services stopped working after an app update. It does not describe a charging feature or issue.",
+  "sentiment": "Negative",
+  "themes": [
+   "Remote services",
+   "App update"
+  ],
+  "rawExcerpt": "Update from last version to latest = no remote service.",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app",
+  "site": "App Store US",
+  "reason": "Public app feedback is unrelated to charging."
+ },
+ {
+  "id": "app-store-us-review-14757719541",
+  "title": "App Store review requests more vehicle delivery updates",
+  "source": "App Store",
+  "sourceUrl": "https://itunes.apple.com/us/rss/customerreviews/id=1542743354/sortBy=mostRecent/json#review-14757719541",
+  "postDate": "2026-11-06",
+  "collectedAt": "2026-11-14T06:14:47Z",
+  "summary": "The review asks for weekly status updates about delivery of a new vehicle. It does not discuss charging.",
+  "sentiment": "Neutral",
+  "themes": [
+   "Delivery updates"
+  ],
+  "rawExcerpt": "Would love to have weekly status on the delivery of my new auto",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app",
+  "site": "App Store US",
+  "reason": "Public app feedback is unrelated to charging."
+ },
+ {
+  "id": "google-play-review-2026-11-03-app-alarms",
+  "title": "Google Play review reports broken alarms and service appointments",
+  "source": "Google Play",
+  "sourceUrl": "https://play.google.com/store/apps/details?id=com.porsche.one&hl=en#review-2026-11-03",
+  "postDate": "2026-11-03",
+  "collectedAt": "2026-11-14T06:14:47Z",
+  "summary": "The review says speed and location alarms no longer work and that a dealer cannot see service appointments made in the app. These issues are unrelated to charging.",
+  "sentiment": "Negative",
+  "themes": [
+   "Alarms",
+   "Service appointments"
+  ],
+  "rawExcerpt": "now the speed and location alarms don't work",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app",
+  "site": "Google Play",
+  "reason": "Public app feedback is unrelated to charging."
  }
 ]

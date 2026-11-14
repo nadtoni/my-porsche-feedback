@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-11-14T06:12:27Z",
+ "lastRun": "2026-11-14T06:14:47Z",
  "sources": {
   "iTunes lookup API": {
    "lastOk": "2026-11-14T06:12:27Z",
@@ -7,7 +7,7 @@
   },
   "App Store RSS (US)": {
    "lastOk": "2026-11-14T06:12:27Z",
-   "note": "Feed readable; recent reviews checked, no eligible charging reports."
+   "note": "Feed readable; 4 recent non-charging reviews archived, no eligible charging reports."
   },
   "App Store RSS (GB)": {
    "lastOk": "2026-11-14T06:12:27Z",
@@ -59,7 +59,7 @@
   },
   "Google Play": {
    "lastOk": "2026-11-14T06:12:27Z",
-   "note": "Public reviews readable; newest checked, no eligible charging reports."
+   "note": "Public reviews readable; 1 recent non-charging review archived, no eligible charging reports."
   },
   "Public forums search (Google)": {
    "lastOk": null,
