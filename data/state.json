@@ -1,0 +1,29 @@
+{
+ "lastRun": "2026-11-15T06:09:14.609Z",
+ "sources": {
+  "App Store RSS": {
+   "lastOk": "2026-11-15T06:09:14.609Z",
+   "note": "iTunes lookup/search confirmed app IDs; RSS returned 200 for us, gb, de, fr, it, es, nl, ch, at, jp, au and ca; cn had no app listing. Two recent GB reviews matched charging terms: one added and one archived for subscription pricing."
+  },
+  "Google Play": {
+   "lastOk": "2026-11-15T06:09:14.609Z",
+   "note": "Public listing and reviews readable; newest visible reviews through Nov 3, 2026 had no recent charging-related report."
+  },
+  "MacanEVowners": {
+   "lastOk": "2026-11-15T06:09:14.609Z",
+   "note": "Public forum search returned two recent results dated Nov 1; one charging-insights report added and one non-charging vehicle-visibility issue archived."
+  },
+  "Reddit": {
+   "lastOk": "2026-11-15T06:09:14.609Z",
+   "note": "Public search returned HTTP 403; skipped without retry."
+  },
+  "Taycanforum": {
+   "lastOk": "2026-11-15T06:09:14.609Z",
+   "note": "Public forum search showed a security verification/HTTP 403; skipped without retry."
+  },
+  "Rennlist": {
+   "lastOk": "2026-11-15T06:09:14.609Z",
+   "note": "Public forum search returned HTTP 403 Unauthorized; skipped without retry."
+  }
+ }
+}

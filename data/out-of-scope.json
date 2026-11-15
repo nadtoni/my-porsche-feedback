@@ -1738,5 +1738,45 @@
   "site": "Porsche Newsroom",
   "problem": "ctx-update",
   "archivedReason": "Remote/connected-car issue, outside Public/Home charging"
+ },
+ {
+  "id": "app-store-14741674925",
+  "title": "Charging-monitoring subscription price described as excessive",
+  "source": "App Store",
+  "sourceUrl": "https://itunes.apple.com/gb/rss/customerreviews/id=1559529059/sortby=mostrecent/json#review-14741674925",
+  "postDate": "2026-11-02",
+  "collectedAt": "2026-11-15T06:09:14.609Z",
+  "summary": "A reviewer says they wanted to monitor charging in the app but considers its monthly price excessive. The complaint centers on subscription cost rather than the operation of home or public charging.",
+  "sentiment": "Negative",
+  "themes": [
+   "Subscription pricing"
+  ],
+  "rawExcerpt": "Really wanted to use the app to monitor charging etc but I think the monthly rate is excessive.",
+  "duplicate": false,
+  "place": "United Kingdom",
+  "product": "My Porsche app",
+  "car": null,
+  "site": "App Store",
+  "reason": "General Porsche Connect subscription pricing is out of scope, although charging monitoring is mentioned."
+ },
+ {
+  "id": "macanevowners-2026-11-01-28702",
+  "title": "Macan disappears from My Porsche app overnight",
+  "source": "Forum",
+  "sourceUrl": "https://www.macanevowners.com/forum/threads/macan-4-removed-from-%E2%80%98my-porsche%E2%80%99-app-overnight.28702/",
+  "postDate": "2026-11-01",
+  "collectedAt": "2026-11-15T06:09:14.609Z",
+  "summary": "A forum poster says their Macan 4 disappeared from the My Porsche app while their other vehicles remained listed. The post mentions the car was charging to 80% only as context and does not describe a charging-feature issue.",
+  "sentiment": "Negative",
+  "themes": [
+   "Vehicle connectivity"
+  ],
+  "rawExcerpt": "Overnight, my ‘24 Macan 4 was removed from the ‘My Porsche’ app for some unknown reason. My other Porsches are still in the app; just the Macan 4 was removed.",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app",
+  "car": "Macan 4",
+  "site": "MacanEVowners",
+  "reason": "The issue is vehicle visibility/connectivity; charging is mentioned only as context."
  }
 ]
