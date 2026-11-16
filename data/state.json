@@ -1,0 +1,77 @@
+{
+ "lastRun": "2026-11-16T06:12:40Z",
+ "sources": {
+  "App Store RSS (US)": {
+   "lastOk": "2026-11-16T06:12:40Z",
+   "note": "HTTP 200; 50 recent entries checked; no in-scope charging feedback; one general Connect-services review archived."
+  },
+  "App Store RSS (GB)": {
+   "lastOk": "2026-11-16T06:12:40Z",
+   "note": "HTTP 200; feed returned no entries."
+  },
+  "App Store RSS (DE)": {
+   "lastOk": "2026-11-16T06:12:40Z",
+   "note": "HTTP 200; feed returned no entries."
+  },
+  "App Store RSS (FR)": {
+   "lastOk": "2026-11-16T06:12:40Z",
+   "note": "HTTP 200; feed returned no entries."
+  },
+  "App Store RSS (IT)": {
+   "lastOk": "2026-11-16T06:12:40Z",
+   "note": "HTTP 200; feed returned no entries."
+  },
+  "App Store RSS (ES)": {
+   "lastOk": "2026-11-16T06:12:40Z",
+   "note": "HTTP 200; feed returned no entries."
+  },
+  "App Store RSS (NL)": {
+   "lastOk": "2026-11-16T06:12:40Z",
+   "note": "HTTP 200; feed returned no entries."
+  },
+  "App Store RSS (CH)": {
+   "lastOk": "2026-11-16T06:12:40Z",
+   "note": "HTTP 200; feed returned no entries."
+  },
+  "App Store RSS (AT)": {
+   "lastOk": "2026-11-16T06:12:40Z",
+   "note": "HTTP 200; feed returned no entries."
+  },
+  "App Store RSS (CN)": {
+   "lastOk": "2026-11-16T06:12:40Z",
+   "note": "HTTP 200; feed returned no entries."
+  },
+  "App Store RSS (JP)": {
+   "lastOk": "2026-11-16T06:12:40Z",
+   "note": "HTTP 200; feed returned no entries."
+  },
+  "App Store RSS (AU)": {
+   "lastOk": "2026-11-16T06:12:40Z",
+   "note": "HTTP 200; feed returned no entries."
+  },
+  "App Store RSS (CA)": {
+   "lastOk": "2026-11-16T06:12:40Z",
+   "note": "HTTP 200; 50 recent entries checked; no in-scope charging feedback."
+  },
+  "Google Play": {
+   "lastOk": "2026-11-16T06:12:40Z",
+   "note": "Public listing and reviews readable; newest visible review was dated 2026-11-03 and unrelated to charging, so it was archived."
+  },
+  "Reddit": {
+   "lastOk": null,
+   "note": "Blocked with HTTP 403; skipped after one request; no previous successful fetch is known."
+  },
+  "Taycanforum": {
+   "lastOk": null,
+   "note": "Blocked with HTTP 403 security verification; skipped after one request; no previous successful fetch is known."
+  },
+  "Rennlist": {
+   "lastOk": null,
+   "note": "Blocked with HTTP 403; skipped after one request; no previous successful fetch is known."
+  },
+  "Google web search": {
+   "lastOk": null,
+   "note": "Blocked with HTTP 429; skipped after one request; no previous successful fetch is known."
+  }
+ }
+}

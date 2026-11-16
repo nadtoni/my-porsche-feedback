@@ -1738,5 +1738,45 @@
   "site": "Porsche Newsroom",
   "problem": "ctx-update",
   "archivedReason": "Remote/connected-car issue, outside Public/Home charging"
+ },
+ {
+  "id": "app-store-2026-11-14-14789153957",
+  "title": "My Porsche Connect services reportedly do not work",
+  "source": "App Store",
+  "sourceUrl": "https://itunes.apple.com/us/rss/customerreviews/id=1542743354/sortby=mostrecent/json#review-14789153957",
+  "postDate": "2026-11-14",
+  "collectedAt": "2026-11-16T06:12:40Z",
+  "summary": "The review says Porsche Connect services do not work despite continued billing. The complaint concerns general Connect service charges and app reliability, not public or home charging.",
+  "sentiment": "Negative",
+  "themes": [
+   "Connect services",
+   "General app reliability"
+  ],
+  "rawExcerpt": "Doesn’t work and they keep charging you for connect services knowing that it doesn’t work!",
+  "duplicate": false,
+  "place": "US",
+  "product": "My Porsche app",
+  "site": "App Store",
+  "reason": "General Porsche Connect service billing and reliability are outside public and home charging feedback."
+ },
+ {
+  "id": "google-play-2026-11-03-1c1a92b4f70f3833",
+  "title": "Reports remote alarms and service appointment problems",
+  "source": "Google Play",
+  "sourceUrl": "https://play.google.com/store/apps/details?id=com.porsche.one#review-1c1a92b4f70f3833",
+  "postDate": "2026-11-03",
+  "collectedAt": "2026-11-16T06:12:40Z",
+  "summary": "The review says speed and location alarms stopped working and that a local dealer could not see service appointments made in the app. It does not describe charging.",
+  "sentiment": "Negative",
+  "themes": [
+   "Remote vehicle features",
+   "Service appointments"
+  ],
+  "rawExcerpt": "used to be good. now the speed and location alarms don't work. local dealer says it can't see the service appointments made in the app.",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app",
+  "site": "Google Play",
+  "reason": "Remote alarms and dealer service appointments are outside public and home charging feedback."
  }
 ]
