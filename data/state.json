@@ -1,0 +1,21 @@
+{
+ "lastRun": "2026-11-17T06:09:15.630Z",
+ "sources": {
+  "App Store RSS": {
+   "lastOk": "2026-11-17T06:09:15.630Z",
+   "note": "iTunes lookup confirmed app ID 1542743354. All 13 requested RSS endpoints returned 200; no charging-related reviews in the 14-day window."
+  },
+  "Google Play": {
+   "lastOk": "2026-11-17T06:09:15.630Z",
+   "note": "Public listing was readable; no qualifying recent charging feedback found."
+  },
+  "Public forums": {
+   "lastOk": "2026-11-17T06:09:15.630Z",
+   "note": "Taycanforum search returned 403; Google search returned 429 and DuckDuckGo required human verification. No forum feedback collected."
+  },
+  "Reddit": {
+   "lastOk": "2026-11-17T06:09:15.630Z",
+   "note": "Public search returned 403 and requested login or a developer token; skipped."
+  }
+ }
+}
