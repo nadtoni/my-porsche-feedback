@@ -1956,5 +1956,28 @@
   "problem": "pub-planner-lacks-filters",
   "domain": "public",
   "origin": "internal"
+ },
+ {
+  "id": "pff-2026-11-05-a1482f7d",
+  "title": "Porsche charging card fails at many 11 kW and Tesla chargers",
+  "source": "Forum",
+  "sourceUrl": "https://www.pff.de/en/thread/2832841-cayenne-e-bestellerthread/?postID=156570463#post156570463",
+  "postDate": "2026-11-05",
+  "collectedAt": "2026-11-18T06:09:36Z",
+  "summary": "A forum post reports that the Porsche charging card does not work at many 11 kW or Tesla charging stations. The post does not describe a cause or workaround.",
+  "sentiment": "Negative",
+  "themes": [
+   "Charging card",
+   "Network compatibility"
+  ],
+  "rawExcerpt": "Unfortunately, my Porsche card doesn’t work at many 11 kW charging stations or Tesla charging stations.",
+  "duplicate": false,
+  "place": null,
+  "product": "Porsche Charging Service",
+  "car": "Cayenne Electric",
+  "site": "PFF",
+  "problem": "pub-session-wont-start",
+  "domain": "public",
+  "origin": "public"
  }
 ]

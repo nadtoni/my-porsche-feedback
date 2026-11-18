@@ -1,0 +1,33 @@
+{
+ "lastRun": "2026-11-18T06:09:36Z",
+ "sources": {
+  "app_store": {
+   "lastOk": null,
+   "note": "iTunes lookup/search API failed DNS resolution; RSS reviews were not fetched."
+  },
+  "google_play": {
+   "lastOk": "2026-11-18T06:09:36Z",
+   "note": "Public page readable; no eligible charging-related reviews found in the visible recent reviews."
+  },
+  "pff": {
+   "lastOk": "2026-11-18T06:09:36Z",
+   "note": "Public search readable; found one recent public charging-card report."
+  },
+  "reddit": {
+   "lastOk": null,
+   "note": "Search returned HTTP 403; skipped without retry."
+  },
+  "taycanforum": {
+   "lastOk": null,
+   "note": "Search returned HTTP 403; skipped without retry."
+  },
+  "rennlist": {
+   "lastOk": null,
+   "note": "Search returned HTTP 403; skipped without retry."
+  },
+  "google_search": {
+   "lastOk": null,
+   "note": "Search returned HTTP 429; skipped without retry."
+  }
+ }
+}
