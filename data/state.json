@@ -1,0 +1,17 @@
+{
+ "lastRun": "2026-11-19T06:09:13.874Z",
+ "sources": {
+  "App Store RSS": {
+   "lastOk": "2026-11-19T06:09:13.874Z",
+   "note": "Lookup and feeds succeeded for US, GB, DE, FR, IT, ES, NL, CH, AT, JP, AU and CA; CN had no My Porsche listing. Four recent charging reports collected."
+  },
+  "Google Play": {
+   "lastOk": "2026-11-19T06:09:13.874Z",
+   "note": "Public listing and reviews readable; newest displayed review was 2026-11-03, before the 14-day window."
+  },
+  "Public forums": {
+   "lastOk": "2026-11-19T06:09:13.874Z",
+   "note": "MacanEVowners search completed with no matching recent results. Google search returned HTTP 429, Taycanforum and Reddit returned HTTP 403, and DuckDuckGo required human verification; blocked sources were not retried."
+  }
+ }
+}

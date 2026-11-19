@@ -1956,5 +1956,97 @@
   "problem": "pub-planner-lacks-filters",
   "domain": "public",
   "origin": "internal"
+ },
+ {
+  "id": "app-store-2026-11-05-gb-14755279359",
+  "title": "Departure schedules leave home charging too slow overnight",
+  "source": "App Store",
+  "sourceUrl": "https://itunes.apple.com/gb/rss/customerreviews/page=1/id=1559529059/sortby=mostrecent/json#review-14755279359",
+  "postDate": "2026-11-05",
+  "collectedAt": "2026-11-19T06:09:13.874Z",
+  "summary": "A reviewer says departure scheduling activates when the car is plugged in, leaving it to trickle-charge overnight. They report only about 20 miles of range after the night.",
+  "sentiment": "Negative",
+  "themes": [
+   "Scheduling",
+   "Home charging"
+  ],
+  "rawExcerpt": "“Why on earth does it set up departure schedules when it’s plugged in for charging? Ends up trickle charging overnight with about 20miles.”",
+  "duplicate": false,
+  "place": "United Kingdom",
+  "product": "My Porsche app",
+  "car": null,
+  "site": "App Store",
+  "problem": "home-schedule-wont-run",
+  "domain": "home",
+  "origin": "public"
+ },
+ {
+  "id": "app-store-2026-11-14-fr-14789916241",
+  "title": "Charging schedules cannot be set by time",
+  "source": "App Store",
+  "sourceUrl": "https://itunes.apple.com/fr/rss/customerreviews/page=1/id=1559529059/sortby=mostrecent/json#review-14789916241",
+  "postDate": "2026-11-14",
+  "collectedAt": "2026-11-19T06:09:13.874Z",
+  "summary": "The reviewer says the app lacks important information and does not allow charging to be scheduled by time. This points to a gap in home-charging schedule controls.",
+  "sentiment": "Negative",
+  "themes": [
+   "Scheduling",
+   "Home charging"
+  ],
+  "rawExcerpt": "“Pas de programmation possible pour les heures de chargement”",
+  "duplicate": false,
+  "place": "France",
+  "product": "My Porsche app",
+  "car": null,
+  "site": "App Store",
+  "problem": "home-fixed-start-time",
+  "domain": "home",
+  "origin": "public"
+ },
+ {
+  "id": "app-store-2026-11-07-es-14761668693",
+  "title": "Destination charger details are incomplete in route planning",
+  "source": "App Store",
+  "sourceUrl": "https://itunes.apple.com/es/rss/customerreviews/page=1/id=1559529059/sortby=mostrecent/json#review-14761668693",
+  "postDate": "2026-11-07",
+  "collectedAt": "2026-11-19T06:09:13.874Z",
+  "summary": "The reviewer says route calculation is good but destination charging information is insufficient: stations may be in garages or underground, and the app does not show whether they are on public roads. This makes it difficult to assess whether a destination stop is usable.",
+  "sentiment": "Negative",
+  "themes": [
+   "Charge planner",
+   "Charger information"
+  ],
+  "rawExcerpt": "“Insuficiente información de cargadores en destino. Muchos en garajes o subterráneos que no se especifican. Tampoco se indica si están en vía pública.”",
+  "duplicate": false,
+  "place": "Spain",
+  "product": "My Porsche app",
+  "car": null,
+  "site": "App Store",
+  "problem": "pub-planner-unreliable",
+  "domain": "public",
+  "origin": "public"
+ },
+ {
+  "id": "app-store-2026-11-06-jp-14759086190",
+  "title": "Taycan charging status is unavailable after app sync stopped",
+  "source": "App Store",
+  "sourceUrl": "https://itunes.apple.com/jp/rss/customerreviews/page=1/id=1559529059/sortby=mostrecent/json#review-14759086190",
+  "postDate": "2026-11-06",
+  "collectedAt": "2026-11-19T06:09:13.874Z",
+  "summary": "A Taycan owner says the vehicle and app have not synchronized since November 1, so remaining charge cannot be viewed in the app. They also say the paid subscription is not delivering expected functions.",
+  "sentiment": "Negative",
+  "themes": [
+   "Charging status",
+   "Connectivity"
+  ],
+  "rawExcerpt": "“タイカン乗りです。11/1から車両とアプリの同期が出来ず、アプリで残充電量等が見れません。高いサブスク払ってるのに、見合った機能が使えないので返金して欲しいです。”",
+  "duplicate": false,
+  "place": "Japan",
+  "product": "My Porsche app",
+  "car": "Taycan",
+  "site": "App Store",
+  "problem": "home-status-stale",
+  "domain": "home",
+  "origin": "public"
  }
 ]

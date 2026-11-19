@@ -1738,5 +1738,199 @@
   "site": "Porsche Newsroom",
   "problem": "ctx-update",
   "archivedReason": "Remote/connected-car issue, outside Public/Home charging"
+ },
+ {
+  "id": "app-store-2026-11-14-us-14789153957",
+  "title": "Connect services are reported not to work",
+  "source": "App Store",
+  "sourceUrl": "https://itunes.apple.com/us/rss/customerreviews/page=1/id=1542743354/sortby=mostrecent/json#review-14789153957",
+  "postDate": "2026-11-14",
+  "collectedAt": "2026-11-19T06:09:13.874Z",
+  "summary": "The reviewer says paid Connect services do not work. The complaint does not identify a charging feature.",
+  "sentiment": "Negative",
+  "themes": [
+   "Connect services"
+  ],
+  "rawExcerpt": "“Doesn’t work and they keep charging you for connect services knowing that it doesn’t work!”",
+  "duplicate": false,
+  "place": "United States",
+  "product": "My Porsche app",
+  "site": "App Store",
+  "reason": "General Connect service reliability feedback does not describe charging."
+ },
+ {
+  "id": "app-store-2026-11-13-us-14787126047",
+  "title": "Positive feedback on vehicle production tracking",
+  "source": "App Store",
+  "sourceUrl": "https://itunes.apple.com/us/rss/customerreviews/page=1/id=1542743354/sortby=mostrecent/json#review-14787126047",
+  "postDate": "2026-11-13",
+  "collectedAt": "2026-11-19T06:09:13.874Z",
+  "summary": "The reviewer likes watching the progress of a new Cayenne being built. This feedback concerns vehicle production tracking, not charging.",
+  "sentiment": "Positive",
+  "themes": [
+   "Production tracking"
+  ],
+  "rawExcerpt": "“I love watching the process of seeing it built!”",
+  "duplicate": false,
+  "place": "United States",
+  "product": "My Porsche app",
+  "site": "App Store",
+  "reason": "Vehicle production tracking is unrelated to charging."
+ },
+ {
+  "id": "app-store-2026-11-09-us-14771641633",
+  "title": "Positive feedback on production progress in the app",
+  "source": "App Store",
+  "sourceUrl": "https://itunes.apple.com/us/rss/customerreviews/page=1/id=1542743354/sortby=mostrecent/json#review-14771641633",
+  "postDate": "2026-11-09",
+  "collectedAt": "2026-11-19T06:09:13.874Z",
+  "summary": "The reviewer praises seeing each production step in the app. The post does not mention charging.",
+  "sentiment": "Positive",
+  "themes": [
+   "Production tracking"
+  ],
+  "rawExcerpt": "“Very cool to watch each step as car is in production!”",
+  "duplicate": false,
+  "place": "United States",
+  "product": "My Porsche app",
+  "site": "App Store",
+  "reason": "Vehicle production tracking is unrelated to charging."
+ },
+ {
+  "id": "app-store-2026-11-07-us-14763268144",
+  "title": "iPhone Duo support and vehicle software updates",
+  "source": "App Store",
+  "sourceUrl": "https://itunes.apple.com/us/rss/customerreviews/page=1/id=1542743354/sortby=mostrecent/json#review-14763268144",
+  "postDate": "2026-11-07",
+  "collectedAt": "2026-11-19T06:09:13.874Z",
+  "summary": "The reviewer requests iPhone Duo support and complains about a lack of vehicle software updates. Neither issue concerns charging.",
+  "sentiment": "Negative",
+  "themes": [
+   "Device compatibility",
+   "Software updates"
+  ],
+  "rawExcerpt": "“Besides, no support for iphone duo in porsche app”",
+  "duplicate": false,
+  "place": "United States",
+  "product": "My Porsche app",
+  "site": "App Store",
+  "reason": "Device support and general vehicle software updates are outside charging feedback."
+ },
+ {
+  "id": "app-store-2026-11-06-us-14759225993",
+  "title": "Remote services stopped after an app update",
+  "source": "App Store",
+  "sourceUrl": "https://itunes.apple.com/us/rss/customerreviews/page=1/id=1542743354/sortby=mostrecent/json#review-14759225993",
+  "postDate": "2026-11-06",
+  "collectedAt": "2026-11-19T06:09:13.874Z",
+  "summary": "The reviewer says remote services stopped working after an app update. No charging feature is specified.",
+  "sentiment": "Negative",
+  "themes": [
+   "Remote services",
+   "App update"
+  ],
+  "rawExcerpt": "“Update from last version to latest = no remote service. Previously fine.”",
+  "duplicate": false,
+  "place": "United States",
+  "product": "My Porsche app",
+  "site": "App Store",
+  "reason": "General remote-service availability is outside charging feedback."
+ },
+ {
+  "id": "app-store-2026-11-06-us-14757719541",
+  "title": "Request for more vehicle delivery updates",
+  "source": "App Store",
+  "sourceUrl": "https://itunes.apple.com/us/rss/customerreviews/page=1/id=1542743354/sortby=mostrecent/json#review-14757719541",
+  "postDate": "2026-11-06",
+  "collectedAt": "2026-11-19T06:09:13.874Z",
+  "summary": "The reviewer asks for weekly delivery status updates for a new vehicle. This does not concern charging.",
+  "sentiment": "Neutral",
+  "themes": [
+   "Production tracking"
+  ],
+  "rawExcerpt": "“Would love to have weekly status on the delivery of my new auto”",
+  "duplicate": false,
+  "place": "United States",
+  "product": "My Porsche app",
+  "site": "App Store",
+  "reason": "Vehicle delivery tracking is unrelated to charging."
+ },
+ {
+  "id": "app-store-2026-11-14-de-14792462516",
+  "title": "Request for more detailed vehicle consumption data",
+  "source": "App Store",
+  "sourceUrl": "https://itunes.apple.com/de/rss/customerreviews/page=1/id=1559529059/sortby=mostrecent/json#review-14792462516",
+  "postDate": "2026-11-14",
+  "collectedAt": "2026-11-19T06:09:13.874Z",
+  "summary": "The reviewer asks for more detailed vehicle consumption figures, including stationary consumption and a split between driving and auxiliary use. The post does not discuss home charging or charge history.",
+  "sentiment": "Neutral",
+  "themes": [
+   "Vehicle data"
+  ],
+  "rawExcerpt": "“Verbrauchsdaten sollten spezifizierter sein, z.B. Verbrauch im Stand, Verbrauchstrennung zwischen Fahrleistung und Nebenverbrauch”",
+  "duplicate": false,
+  "place": "Germany",
+  "product": "My Porsche app",
+  "site": "App Store",
+  "reason": "General vehicle consumption data is not specific to charging."
+ },
+ {
+  "id": "app-store-2026-11-12-de-14781003334",
+  "title": "Complaint about inaccurate trip information",
+  "source": "App Store",
+  "sourceUrl": "https://itunes.apple.com/de/rss/customerreviews/page=1/id=1559529059/sortby=mostrecent/json#review-14781003334",
+  "postDate": "2026-11-12",
+  "collectedAt": "2026-11-19T06:09:13.874Z",
+  "summary": "The reviewer points to implausible average-speed and fuel-consumption figures and says earlier app errors remain. The complaint concerns trip data rather than charging.",
+  "sentiment": "Negative",
+  "themes": [
+   "Trip data",
+   "App accuracy"
+  ],
+  "rawExcerpt": "“267 km/h Durchschnittsgeschwindigkeit bei 0 Liter”",
+  "duplicate": false,
+  "place": "Germany",
+  "product": "My Porsche app",
+  "site": "App Store",
+  "reason": "General trip-data accuracy is outside charging feedback."
+ },
+ {
+  "id": "app-store-2026-11-08-de-14767255915",
+  "title": "Vehicle became unreachable after an app update",
+  "source": "App Store",
+  "sourceUrl": "https://itunes.apple.com/de/rss/customerreviews/page=1/id=1559529059/sortby=mostrecent/json#review-14767255915",
+  "postDate": "2026-11-08",
+  "collectedAt": "2026-11-19T06:09:13.874Z",
+  "summary": "The reviewer says the vehicle has been unreachable since an app update. No charging status or charging control is mentioned.",
+  "sentiment": "Negative",
+  "themes": [
+   "Connectivity",
+   "App update"
+  ],
+  "rawExcerpt": "“Seit dem update vom 30.10.26 ist das Fahrzeug nicht mehr erreichbar.”",
+  "duplicate": false,
+  "place": "Germany",
+  "product": "My Porsche app",
+  "site": "App Store",
+  "reason": "General vehicle connectivity feedback does not identify a charging issue."
+ },
+ {
+  "id": "app-store-2026-11-08-de-14765721164",
+  "title": "App is not adapted for iPhone Duo",
+  "source": "App Store",
+  "sourceUrl": "https://itunes.apple.com/de/rss/customerreviews/page=1/id=1559529059/sortby=mostrecent/json#review-14765721164",
+  "postDate": "2026-11-08",
+  "collectedAt": "2026-11-19T06:09:13.874Z",
+  "summary": "The reviewer says the app is otherwise good but is not adapted for iPhone Duo. The post does not mention charging.",
+  "sentiment": "Mixed",
+  "themes": [
+   "Device compatibility"
+  ],
+  "rawExcerpt": "“Die App ist an sich super, sie ist jedoch nicht auf das iPhone Duo angepasst”",
+  "duplicate": false,
+  "place": "Germany",
+  "product": "My Porsche app",
+  "site": "App Store",
+  "reason": "General device compatibility is outside charging feedback."
  }
 ]
