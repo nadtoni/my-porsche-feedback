@@ -1,0 +1,45 @@
+{
+ "lastRun": "2026-11-20T06:09:41.440Z",
+ "sources": {
+  "appleAppStore": {
+   "lastOk": "2026-11-20T06:09:41.440Z",
+   "note": "Lookup confirmed app ID 1542743354. All 13 requested storefront feeds returned HTTP 200; no in-window charging reports (US 7 entries, Canada 50, other feeds empty)."
+  },
+  "googlePlay": {
+   "lastOk": "2026-11-20T06:09:41.440Z",
+   "note": "Public listing readable; visible reviews were not recent charging feedback."
+  },
+  "pff": {
+   "lastOk": "2026-11-20T06:09:41.440Z",
+   "note": "Public search readable; found 1 in-window report about preferred operator settings being overridden."
+  },
+  "macanEVowners": {
+   "lastOk": "2026-11-20T06:09:41.440Z",
+   "note": "Public search readable; no in-window My Porsche charging-app feedback found."
+  },
+  "taycanforum": {
+   "lastOk": "2026-11-20T06:09:41.440Z",
+   "note": "Blocked by security verification (403); skipped without retry."
+  },
+  "rennlist": {
+   "lastOk": "2026-11-20T06:09:41.440Z",
+   "note": "Search returned 403 Unauthorized; skipped without retry."
+  },
+  "reddit": {
+   "lastOk": "2026-11-20T06:09:41.440Z",
+   "note": "Search returned 403 blocked by network security; skipped without retry."
+  },
+  "googleSearch": {
+   "lastOk": "2026-11-20T06:09:41.440Z",
+   "note": "Search returned 429; skipped without retry."
+  },
+  "duckDuckGo": {
+   "lastOk": "2026-11-20T06:09:41.440Z",
+   "note": "Search requested a human-verification challenge; skipped."
+  },
+  "bingSearch": {
+   "lastOk": "2026-11-20T06:09:41.440Z",
+   "note": "Search accessible; no additional relevant in-window results found."
+  }
+ }
+}

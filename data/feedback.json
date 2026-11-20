@@ -1956,5 +1956,28 @@
   "problem": "pub-planner-lacks-filters",
   "domain": "public",
   "origin": "internal"
+ },
+ {
+  "id": "pff-2026-11-19-156575723",
+  "title": "Route planner overrides preferred charging operators",
+  "source": "Forum",
+  "sourceUrl": "https://www.pff.de/thread/2832529-verschleiss-reifen/?postID=156575723",
+  "postDate": "2026-11-19",
+  "collectedAt": "2026-11-20T06:09:41.440Z",
+  "summary": "A Macan Electric owner reports that Porsche navigation repeatedly inserts EnBW or EOff stops despite ARAL and Ionity being available and preferred in the app. They say the initial route follows those preferences, but a later automatic reroute does not. Replies explain that app and vehicle operator preferences are separate and do not synchronize.",
+  "sentiment": "Negative",
+  "themes": [
+   "Charge planner",
+   "Operator preferences"
+  ],
+  "rawExcerpt": "Leider ist die Porsche Navi bei der Auswahl der zu bevorzugenden Ladestationsbetreiber unbrauchbar. Die knallt mir regelmässig EnbWs oder EOffs in die Planung, obwohl ARAL/Ionity problemlos erreichbar sind. / Die anfängliche Planung berücksichtigt meine Präferenzen, aber irgendwann vor dem ersten Stop kommt die Meldung \"Wegen blabla wird umgeplant\" und siehe da es geht zur EnbW die ich meide.",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app",
+  "car": "Macan Electric",
+  "site": "PFF",
+  "problem": "pub-planner-lacks-filters",
+  "domain": "public",
+  "origin": "public"
  }
 ]
