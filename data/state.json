@@ -1,0 +1,25 @@
+{
+ "lastRun": "2026-11-21T06:09:19Z",
+ "sources": {
+  "App Store": {
+   "lastOk": "2026-11-21T06:09:19Z",
+   "note": "iTunes lookup succeeded; public RSS feeds returned no review entries for all checked locales."
+  },
+  "Google Play": {
+   "lastOk": "2026-11-21T06:09:19Z",
+   "note": "Public page readable; recent reviews checked, but no public charging report was found."
+  },
+  "Reddit": {
+   "lastOk": null,
+   "note": "Public search requests failed in the browser; skipped after one attempt."
+  },
+  "Taycanforum": {
+   "lastOk": null,
+   "note": "Cloudflare returned 403 on public search; skipped."
+  },
+  "Rennlist": {
+   "lastOk": null,
+   "note": "Public search returned 403; skipped."
+  }
+ }
+}
