@@ -1,0 +1,26 @@
+{
+ "lastRun": "2026-11-22T06:10:34Z",
+ "sources": {
+  "App Store": {
+   "note": "Blocked: public DNS/network unavailable while checking the iTunes RSS feed."
+  },
+  "Google Play": {
+   "note": "Blocked: public DNS/network unavailable while checking the public app page."
+  },
+  "Taycanforum": {
+   "note": "Blocked: public DNS/network unavailable while checking forum search."
+  },
+  "Rennlist": {
+   "note": "403 Unauthorized while checking public forum search."
+  },
+  "Porsche forums": {
+   "note": "Blocked: public DNS/network unavailable while checking public forum search."
+  },
+  "Reddit": {
+   "note": "Blocked: public DNS/network unavailable while checking public subreddit searches."
+  },
+  "Facebook": {
+   "note": "Blocked: public DNS/network unavailable; no private or logged-in sources used."
+  }
+ }
+}
