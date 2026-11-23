@@ -1,0 +1,29 @@
+{
+ "lastRun": "2026-11-23T06:10:27Z",
+ "sources": {
+  "Apple App Store": {
+   "lastOk": null,
+   "note": "Blocked or unreachable: iTunes lookup and RSS feeds could not resolve."
+  },
+  "Google Play": {
+   "lastOk": null,
+   "note": "Public pages unreachable; attempted known app package pages without success."
+  },
+  "Reddit": {
+   "lastOk": null,
+   "note": "Blocked with HTTP 403 by network security."
+  },
+  "Taycanforum": {
+   "lastOk": null,
+   "note": "Public page unreachable."
+  },
+  "Rennlist": {
+   "lastOk": null,
+   "note": "Public page unreachable."
+  },
+  "Porsche forums": {
+   "lastOk": null,
+   "note": "Public page unreachable."
+  }
+ }
+}
