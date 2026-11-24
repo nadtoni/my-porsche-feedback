@@ -1,0 +1,29 @@
+{
+ "lastRun": "2026-11-24T06:09:45Z",
+ "sources": {
+  "Apple App Store": {
+   "lastOk": "2026-11-24T06:10:33Z",
+   "note": "The public iTunes RSS feed was readable for checked locales but returned no review entries."
+  },
+  "Google Play": {
+   "lastOk": null,
+   "note": "Public review page could not be read in this run."
+  },
+  "Taycanforum": {
+   "lastOk": null,
+   "note": "Search was blocked by a Cloudflare security verification page."
+  },
+  "Rennlist": {
+   "lastOk": null,
+   "note": "Public search page could not be read in this run."
+  },
+  "Reddit": {
+   "lastOk": null,
+   "note": "Public search returned HTTP 403 and requires login or a developer token."
+  },
+  "Facebook": {
+   "lastOk": null,
+   "note": "Public search page could not be read in this run."
+  }
+ }
+}
