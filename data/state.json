@@ -1,0 +1,29 @@
+{
+ "lastRun": "2026-11-25T06:09:18.531Z",
+ "sources": {
+  "Apple App Store RSS": {
+   "lastOk": "2026-11-25T06:09:18.531Z",
+   "note": "App id 1542743354; all 13 country feeds returned HTTP 200. No in-scope feedback in the last 14 days; one US review about general Connect-service billing was archived."
+  },
+  "Google Play": {
+   "lastOk": "2026-11-25T06:09:18.531Z",
+   "note": "Public listing readable; latest visible review dated 2026-10-17, outside the 14-day window; no eligible charging feedback."
+  },
+  "Reddit (r/TaycanOwners)": {
+   "lastOk": null,
+   "note": "Search returned HTTP 403; skipped without retry."
+  },
+  "Taycanforum": {
+   "lastOk": null,
+   "note": "Search returned HTTP 403/security verification; skipped without retry."
+  },
+  "Rennlist": {
+   "lastOk": null,
+   "note": "Search returned HTTP 403; skipped without retry."
+  },
+  "Public search": {
+   "lastOk": null,
+   "note": "Google returned HTTP 429 and DuckDuckGo presented a CAPTCHA; skipped without retry or challenge bypass."
+  }
+ }
+}

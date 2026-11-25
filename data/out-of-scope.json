@@ -1738,5 +1738,26 @@
   "site": "Porsche Newsroom",
   "problem": "ctx-update",
   "archivedReason": "Remote/connected-car issue, outside Public/Home charging"
+ },
+ {
+  "id": "app-store-us-2026-11-14-14789153957",
+  "title": "App review reports non-charging Connect service billing frustration",
+  "source": "App Store",
+  "sourceUrl": "https://itunes.apple.com/us/rss/customerreviews/id=1542743354/sortBy=mostRecent/json#review-14789153957",
+  "postDate": "2026-11-14",
+  "collectedAt": "2026-11-25T06:09:18.531Z",
+  "summary": "The reviewer says Porsche Connect services do not work despite being billed and expresses frustration with the app and vehicle. This concerns general connected-service subscription value, not public or home charging.",
+  "sentiment": "Negative",
+  "themes": [
+   "Subscription pricing",
+   "Connectivity"
+  ],
+  "rawExcerpt": "“Doesn’t work and they keep charging you for connect services knowing that it doesn’t work! I would get rid of the car and the whole nonsense if I could!”",
+  "duplicate": false,
+  "place": "US",
+  "product": "My Porsche app",
+  "car": null,
+  "site": "App Store",
+  "reason": "General Porsche Connect subscription billing, unrelated to public or home charging."
  }
 ]
