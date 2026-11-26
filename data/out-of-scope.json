@@ -1738,5 +1738,25 @@
   "site": "Porsche Newsroom",
   "problem": "ctx-update",
   "archivedReason": "Remote/connected-car issue, outside Public/Home charging"
+ },
+ {
+  "id": "pff-20261125-post156578334",
+  "title": "My Porsche shows a low 12-V battery warning on a 992 GT3",
+  "source": "Forum",
+  "sourceUrl": "https://www.pff.de/en/thread/2812107-battery-preservation-992-gt3/?postID=156578334#post156578334",
+  "postDate": "2026-11-25",
+  "collectedAt": "2026-11-26T06:11:18Z",
+  "summary": "A 992 GT3 owner reports that after connecting the vehicle to a battery maintainer, the My Porsche app showed a low battery level and recommended driving 30–60 km to recharge it. This concerns 12-V battery maintenance rather than the app's public or home EV-charging flows.",
+  "sentiment": "Neutral",
+  "themes": [
+   "12-V battery",
+   "Status warning"
+  ],
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app",
+  "car": "992 GT3",
+  "site": "PFF",
+  "reason": "12-V battery-maintenance status is outside the Public and Home EV-charging domains"
  }
 ]
