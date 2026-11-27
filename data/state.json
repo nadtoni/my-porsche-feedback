@@ -1,0 +1,33 @@
+{
+ "lastRun": "2026-11-27T06:12:08Z",
+ "sources": {
+  "Apple App Store": {
+   "lastOk": "2026-11-27T06:12:08Z",
+   "note": "iTunes lookup found My Porsche (app ID 1542743354); all 13 requested country RSS feeds returned HTTP 200 with no entries."
+  },
+  "Google Play": {
+   "lastOk": null,
+   "note": "Public search navigation aborted; reviews could not be read and the source was not retried."
+  },
+  "Reddit": {
+   "lastOk": null,
+   "note": "Search returned 403; skipped without retry."
+  },
+  "Taycanforum": {
+   "lastOk": null,
+   "note": "Search page returned 403/security verification; skipped without retry."
+  },
+  "Rennlist": {
+   "lastOk": null,
+   "note": "Search timed out; skipped without retry."
+  },
+  "Porsche forums": {
+   "lastOk": null,
+   "note": "Search timed out; skipped without retry."
+  },
+  "Forum search": {
+   "lastOk": null,
+   "note": "Google search returned 429 and DuckDuckGo required human verification; no challenge was attempted."
+  }
+ }
+}
