@@ -1,0 +1,33 @@
+{
+ "lastRun": "2026-11-28T06:09:17Z",
+ "sources": {
+  "app_store_rss": {
+   "lastOk": "2026-11-28T06:09:17Z",
+   "note": "iTunes lookup resolved My Porsche app id 1542743354; all 13 requested storefront feeds returned HTTP 200 with no review entries."
+  },
+  "google_play": {
+   "lastOk": "2026-11-28T06:09:17Z",
+   "note": "Public listing readable; visible review cards were dated Nov 3, Oct 17, and Oct 9, with no charging-related item in the 14-day window."
+  },
+  "macanevowners_forum": {
+   "lastOk": "2026-11-28T06:09:17Z",
+   "note": "Public forum homepage readable; visible My Porsche app update thread was dated Oct 7, with no newer charging-related app report found."
+  },
+  "reddit": {
+   "lastOk": null,
+   "note": "Search returned HTTP 403 (network security block); skipped without retry."
+  },
+  "taycanforum": {
+   "lastOk": null,
+   "note": "Search page returned a security verification challenge and HTTP 403; skipped without retry."
+  },
+  "rennlist": {
+   "lastOk": null,
+   "note": "Search page returned HTTP 403 Unauthorized; skipped without retry."
+  },
+  "web_search": {
+   "lastOk": "2026-11-28T06:09:17Z",
+   "note": "Google returned HTTP 429 and DuckDuckGo presented a human-verification challenge; Bing results for the date-constrained query were irrelevant."
+  }
+ }
+}
