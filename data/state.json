@@ -1,0 +1,85 @@
+{
+ "lastRun": "2026-11-29T06:09:17.329Z",
+ "sources": {
+  "app-store-us": {
+   "lastOk": "2026-11-29T06:09:17.329Z",
+   "note": "iTunes lookup identified app 1542743354; RSS returned 200 with no reviews."
+  },
+  "app-store-gb": {
+   "lastOk": "2026-11-29T06:09:17.329Z",
+   "note": "RSS returned 200 with no reviews."
+  },
+  "app-store-de": {
+   "lastOk": "2026-11-29T06:09:17.329Z",
+   "note": "RSS returned 200 with no reviews."
+  },
+  "app-store-fr": {
+   "lastOk": "2026-11-29T06:09:17.329Z",
+   "note": "RSS returned 200 with no reviews."
+  },
+  "app-store-it": {
+   "lastOk": "2026-11-29T06:09:17.329Z",
+   "note": "RSS returned 200 with no reviews."
+  },
+  "app-store-es": {
+   "lastOk": "2026-11-29T06:09:17.329Z",
+   "note": "RSS returned 200 with no reviews."
+  },
+  "app-store-nl": {
+   "lastOk": "2026-11-29T06:09:17.329Z",
+   "note": "RSS returned 200 with no reviews."
+  },
+  "app-store-ch": {
+   "lastOk": "2026-11-29T06:09:17.329Z",
+   "note": "RSS returned 200 with no reviews."
+  },
+  "app-store-at": {
+   "lastOk": "2026-11-29T06:09:17.329Z",
+   "note": "RSS returned 200 with no reviews."
+  },
+  "app-store-cn": {
+   "lastOk": "2026-11-29T06:09:17.329Z",
+   "note": "RSS returned 200 with no reviews."
+  },
+  "app-store-jp": {
+   "lastOk": "2026-11-29T06:09:17.329Z",
+   "note": "RSS returned 200 with no reviews."
+  },
+  "app-store-au": {
+   "lastOk": "2026-11-29T06:09:17.329Z",
+   "note": "RSS returned 200 with no reviews."
+  },
+  "app-store-ca": {
+   "lastOk": "2026-11-29T06:09:17.329Z",
+   "note": "RSS returned 200 with no reviews."
+  },
+  "google-play": {
+   "lastOk": "2026-11-29T06:09:17.329Z",
+   "note": "Public page readable; visible reviews were older than 14 days and none concerned charging."
+  },
+  "google-search": {
+   "lastOk": "2026-11-29T06:09:17.329Z",
+   "note": "Search request returned 429; skipped."
+  },
+  "duckduckgo-search": {
+   "lastOk": "2026-11-29T06:09:17.329Z",
+   "note": "Search page required a bot challenge; skipped."
+  },
+  "bing-search": {
+   "lastOk": "2026-11-29T06:09:17.329Z",
+   "note": "Search returned unrelated results; no eligible forum posts found."
+  },
+  "reddit-search": {
+   "lastOk": "2026-11-29T06:09:17.329Z",
+   "note": "Public search returned 403; skipped."
+  },
+  "taycanforum-search": {
+   "lastOk": "2026-11-29T06:09:17.329Z",
+   "note": "Search page returned 403/security verification; skipped."
+  },
+  "rennlist-search": {
+   "lastOk": "2026-11-29T06:09:17.329Z",
+   "note": "Search page returned 403; skipped."
+  }
+ }
+}
