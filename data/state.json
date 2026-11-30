@@ -1,0 +1,49 @@
+{
+ "lastRun": "2026-11-30T06:13:17Z",
+ "sources": {
+  "itunes_lookup": {
+   "lastOk": "2026-11-30T06:12:07Z",
+   "note": "Public iTunes search succeeded; official My Porsche app id 1542743354."
+  },
+  "app_store_rss": {
+   "lastOk": "2026-11-30T06:12:07Z",
+   "note": "All 13 requested country feeds returned HTTP 200; US and CA had entries, with no recent charging-related reviews. One recent US Financial Services payment review was archived."
+  },
+  "google_play": {
+   "lastOk": "2026-11-30T06:12:07Z",
+   "note": "Public app page and reviews were readable; newest visible review was dated 2026-11-03, with no eligible recent charging reports."
+  },
+  "macanevowners": {
+   "lastOk": "2026-11-30T06:13:17Z",
+   "note": "Public forum search succeeded; newest matching result was dated 2026-11-01, with no eligible reports in the last 14 days."
+  },
+  "reddit": {
+   "lastOk": null,
+   "note": "Public r/TaycanOwners search returned HTTP 403; skipped without retry."
+  },
+  "taycanforum": {
+   "lastOk": null,
+   "note": "Public forum search returned HTTP 403/security verification; skipped without retry."
+  },
+  "rennlist": {
+   "lastOk": null,
+   "note": "Public forum search returned HTTP 403; skipped without retry."
+  },
+  "google_search": {
+   "lastOk": null,
+   "note": "Search returned HTTP 429; skipped without retry."
+  },
+  "duckduckgo": {
+   "lastOk": null,
+   "note": "Search presented a bot challenge; not bypassed."
+  },
+  "bing": {
+   "lastOk": "2026-11-30T06:12:07Z",
+   "note": "Search page was readable, but results were irrelevant; no reports collected."
+  },
+  "facebook": {
+   "lastOk": null,
+   "note": "Public posts search returned HTTP 404; not publicly readable."
+  }
+ }
+}
