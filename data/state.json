@@ -1,0 +1,89 @@
+{
+ "lastRun": "2026-12-01T06:13:34+00:00",
+ "sources": {
+  "app_store_us": {
+   "lastOk": "2026-12-01T06:13:34+00:00",
+   "note": "iTunes lookup resolved app ID 1542743354; RSS returned HTTP 200 with three reviews in the 14-day window, none about charging."
+  },
+  "app_store_gb": {
+   "lastOk": "2026-12-01T06:13:34+00:00",
+   "note": "RSS returned HTTP 200 with no reviews."
+  },
+  "app_store_de": {
+   "lastOk": "2026-12-01T06:13:34+00:00",
+   "note": "RSS returned HTTP 200 with no reviews."
+  },
+  "app_store_fr": {
+   "lastOk": "2026-12-01T06:13:34+00:00",
+   "note": "RSS returned HTTP 200 with no reviews."
+  },
+  "app_store_it": {
+   "lastOk": "2026-12-01T06:13:34+00:00",
+   "note": "RSS returned HTTP 200 with no reviews."
+  },
+  "app_store_es": {
+   "lastOk": "2026-12-01T06:13:34+00:00",
+   "note": "RSS returned HTTP 200 with no reviews."
+  },
+  "app_store_nl": {
+   "lastOk": "2026-12-01T06:13:34+00:00",
+   "note": "RSS returned HTTP 200 with no reviews."
+  },
+  "app_store_ch": {
+   "lastOk": "2026-12-01T06:13:34+00:00",
+   "note": "RSS returned HTTP 200 with no reviews."
+  },
+  "app_store_at": {
+   "lastOk": "2026-12-01T06:13:34+00:00",
+   "note": "RSS returned HTTP 200 with no reviews."
+  },
+  "app_store_cn": {
+   "lastOk": "2026-12-01T06:13:34+00:00",
+   "note": "RSS returned HTTP 200 with no reviews."
+  },
+  "app_store_jp": {
+   "lastOk": "2026-12-01T06:13:34+00:00",
+   "note": "RSS returned HTTP 200 with no reviews."
+  },
+  "app_store_au": {
+   "lastOk": "2026-12-01T06:13:34+00:00",
+   "note": "RSS returned HTTP 200 with no reviews."
+  },
+  "app_store_ca": {
+   "lastOk": "2026-12-01T06:13:34+00:00",
+   "note": "RSS returned HTTP 200 with 50 reviews, none from the 14-day window."
+  },
+  "google_play": {
+   "lastOk": "2026-12-01T06:13:34+00:00",
+   "note": "Public listing readable; sorted by newest. The latest rendered review was dated 2026-11-03, outside the 14-day window."
+  },
+  "reddit_taycanowners": {
+   "lastOk": "2026-12-01T06:13:34+00:00",
+   "note": "Search returned HTTP 403; skipped after one attempt."
+  },
+  "taycanforum": {
+   "lastOk": "2026-12-01T06:13:34+00:00",
+   "note": "Search returned HTTP 403; skipped after one attempt."
+  },
+  "rennlist": {
+   "lastOk": "2026-12-01T06:13:34+00:00",
+   "note": "Search returned HTTP 403; skipped after one attempt."
+  },
+  "google_search": {
+   "lastOk": "2026-12-01T06:13:34+00:00",
+   "note": "Search returned HTTP 429; skipped after one attempt."
+  },
+  "bing_search": {
+   "lastOk": "2026-12-01T06:13:34+00:00",
+   "note": "Search page was readable, but returned irrelevant results; no candidates found."
+  },
+  "pff_de": {
+   "lastOk": "2026-12-01T06:13:34+00:00",
+   "note": "Search URL returned HTTP 404; no results collected."
+  },
+  "facebook": {
+   "lastOk": "2026-12-01T06:13:34+00:00",
+   "note": "Public search page returned HTTP 404; no posts collected."
+  }
+ }
+}

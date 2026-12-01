@@ -1738,5 +1738,59 @@
   "site": "Porsche Newsroom",
   "problem": "ctx-update",
   "archivedReason": "Remote/connected-car issue, outside Public/Home charging"
+ },
+ {
+  "id": "app-store-us-review-14846836698",
+  "title": "Requests a macOS widget",
+  "source": "App Store",
+  "sourceUrl": "https://itunes.apple.com/us/review?id=14846836698&type=Purple%20Software",
+  "postDate": "2026-11-28",
+  "collectedAt": "2026-12-01T06:13:34+00:00",
+  "summary": "The reviewer rates the app positively and asks Porsche to add a macOS widget. The request is unrelated to charging.",
+  "sentiment": "Positive",
+  "themes": [
+   "App feature request"
+  ],
+  "rawExcerpt": "“Good app, create a widget for MacOS”",
+  "duplicate": false,
+  "place": "US",
+  "product": "My Porsche app",
+  "reason": "A macOS widget request is not about public or home charging."
+ },
+ {
+  "id": "app-store-us-review-14845617594",
+  "title": "Financial-services payment screen crashes",
+  "source": "App Store",
+  "sourceUrl": "https://itunes.apple.com/us/review?id=14845617594&type=Purple%20Software",
+  "postDate": "2026-11-28",
+  "collectedAt": "2026-12-01T06:13:34+00:00",
+  "summary": "The reviewer says the app crashes when opening the financial-services payment flow and that online payment also fails. This concerns general Porsche financial services, not charging payments.",
+  "sentiment": "Negative",
+  "themes": [
+   "Payment reliability"
+  ],
+  "rawExcerpt": "“Clicking on financial services / make a payment in the app makes it crash.”",
+  "duplicate": false,
+  "place": "US",
+  "product": "My Porsche app",
+  "reason": "The payment complaint concerns general financial services, not public charging."
+ },
+ {
+  "id": "app-store-us-review-14819277195",
+  "title": "Praises vehicle delivery updates",
+  "source": "App Store",
+  "sourceUrl": "https://itunes.apple.com/us/review?id=14819277195&type=Purple%20Software",
+  "postDate": "2026-11-21",
+  "collectedAt": "2026-12-01T06:13:34+00:00",
+  "summary": "The reviewer appreciates receiving progress updates while a new 911 is being built and shipped. This feedback is about vehicle delivery communications, not charging.",
+  "sentiment": "Positive",
+  "themes": [
+   "Delivery updates"
+  ],
+  "rawExcerpt": "“My thanks to Porsche for keeping me apprised of the progress of building and shipping my new 911 S Cab.”",
+  "duplicate": false,
+  "place": "US",
+  "product": "My Porsche app",
+  "reason": "Vehicle delivery updates are unrelated to public or home charging."
  }
 ]
