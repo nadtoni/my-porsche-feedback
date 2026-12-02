@@ -1,0 +1,17 @@
+{
+ "lastRun": "2026-12-02T06:12:02Z",
+ "sources": {
+  "App Store": {
+   "lastOk": "2026-12-02T06:12:02Z",
+   "note": "iTunes lookup found My Porsche app id 1542743354; customerreviews feeds checked for US, GB, DE, FR, IT, ES, NL, CH, AT, CN, JP, AU and CA; all returned no review entries."
+  },
+  "Google Play": {
+   "lastOk": "2026-12-02T06:12:02Z",
+   "note": "Public listing readable; visible recent reviews were unrelated to charging or outside the 14-day window."
+  },
+  "Public forums": {
+   "lastOk": "2026-12-02T06:12:02Z",
+   "note": "Reddit and Taycanforum returned 403; Rennlist returned 403; Google search returned 429. Skipped blocked pages without retrying."
+  }
+ }
+}
