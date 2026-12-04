@@ -11,7 +11,7 @@
   },
   "Public forums": {
    "lastOk": "2026-12-04T06:11:28Z",
-   "note": "Reddit, Taycanforum, and Rennlist searches were blocked with 403; skipped without retrying. Bing search results were unrelated, so no forum reports qualified."
+   "note": "Reddit, Taycanforum, and Rennlist searches were blocked with 403; skipped without retrying. Google Search returned 429, DuckDuckGo required a human verification challenge, and Bing results were unrelated. No forum reports qualified."
   }
  }
 }
