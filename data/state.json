@@ -1,0 +1,17 @@
+{
+ "lastRun": "2026-12-04T06:11:28Z",
+ "sources": {
+  "Apple App Store": {
+   "lastOk": "2026-12-04T06:11:28Z",
+   "note": "Looked up My Porsche app ID 1542743354 and checked customerreviews RSS for us, gb, de, fr, it, es, nl, ch, at, cn, jp, au, and ca. No reviews were posted or updated in the last 14 days; the latest review found was in ca on 2026-10-07."
+  },
+  "Google Play": {
+   "lastOk": "2026-12-04T06:11:28Z",
+   "note": "Public listing and reviews were readable. No charging-related reviews were posted or updated in the last 14 days."
+  },
+  "Public forums": {
+   "lastOk": "2026-12-04T06:11:28Z",
+   "note": "Reddit, Taycanforum, and Rennlist searches were blocked with 403; skipped without retrying. Bing search results were unrelated, so no forum reports qualified."
+  }
+ }
+}
