@@ -1,0 +1,29 @@
+{
+ "lastRun": "2026-12-05T06:10:31Z",
+ "sources": {
+  "Apple App Store RSS": {
+   "lastOk": null,
+   "note": "The iTunes search request failed (ERR_ABORTED) and the RSS feed failed (ERR_HTTP2_PROTOCOL_ERROR); skipped all 13 locales. App ID 1542743354 was found in existing feed URLs."
+  },
+  "Google Play": {
+   "lastOk": "2026-12-05T06:10:31Z",
+   "note": "Public listing and reviews were readable; the visible reviews were older than the 14-day window, so no qualifying charging feedback was found."
+  },
+  "Reddit": {
+   "lastOk": null,
+   "note": "Public search returned HTTP 403; skipped after one attempt."
+  },
+  "Taycanforum": {
+   "lastOk": null,
+   "note": "Search page returned HTTP 403/security verification; skipped after one attempt."
+  },
+  "Rennlist": {
+   "lastOk": null,
+   "note": "Search page returned HTTP 403; skipped after one attempt."
+  },
+  "Google Search": {
+   "lastOk": null,
+   "note": "Search returned HTTP 429; skipped after one attempt."
+  }
+ }
+}
