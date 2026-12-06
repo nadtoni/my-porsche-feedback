@@ -1,0 +1,41 @@
+{
+ "lastRun": "2026-12-06T06:17:19Z",
+ "sources": {
+  "iTunes lookup": {
+   "lastOk": "2026-12-06T06:17:19Z",
+   "note": "Public API returned the My Porsche app ID 1542743354."
+  },
+  "Apple App Store": {
+   "lastOk": "2026-12-06T06:17:19Z",
+   "note": "Checked US, GB, DE, FR, IT, ES, NL, CH, AT, CN, JP, AU and CA feeds; US had four reviews in the date window, all archived as unrelated; other feeds returned no entries."
+  },
+  "Google Play": {
+   "lastOk": "2026-12-06T06:17:19Z",
+   "note": "Public app page and newest reviews were readable; one recent general bill-payment complaint was archived as unrelated."
+  },
+  "Google Search": {
+   "lastOk": "2026-12-06T06:17:19Z",
+   "note": "Search returned 429; skipped without retry."
+  },
+  "Bing Search": {
+   "lastOk": "2026-12-06T06:17:19Z",
+   "note": "Search results were irrelevant; no qualifying public forum reports found."
+  },
+  "Reddit": {
+   "lastOk": "2026-12-06T06:17:19Z",
+   "note": "Public search returned 403; skipped without retry."
+  },
+  "Taycanforum": {
+   "lastOk": "2026-12-06T06:17:19Z",
+   "note": "Public search returned 403; skipped without retry."
+  },
+  "Rennlist": {
+   "lastOk": "2026-12-06T06:17:19Z",
+   "note": "Public search returned 403; skipped without retry."
+  },
+  "PFF": {
+   "lastOk": "2026-12-06T06:17:19Z",
+   "note": "Public search returned no matching recent My Porsche charging discussions."
+  }
+ }
+}
