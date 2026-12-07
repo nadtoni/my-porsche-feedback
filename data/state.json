@@ -9,6 +9,10 @@
    "lastOk": null,
    "note": "Skipped: public store page navigation timed out."
   },
+  "Google Search": {
+   "lastOk": null,
+   "note": "Skipped: search request returned 429; not retried."
+  },
   "Reddit": {
    "lastOk": null,
    "note": "Skipped: public search returned 403; not retried."
