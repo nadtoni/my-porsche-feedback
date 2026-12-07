@@ -1,0 +1,29 @@
+{
+ "lastRun": "2026-12-07T06:14:42Z",
+ "sources": {
+  "Apple App Store": {
+   "lastOk": null,
+   "note": "Skipped: iTunes lookup request failed with a DNS/network error, so the app ID and review feed were unavailable."
+  },
+  "Google Play": {
+   "lastOk": null,
+   "note": "Skipped: public store page navigation timed out."
+  },
+  "Reddit": {
+   "lastOk": null,
+   "note": "Skipped: public search returned 403; not retried."
+  },
+  "Taycanforum": {
+   "lastOk": null,
+   "note": "Skipped: public search timed out; not retried."
+  },
+  "Rennlist": {
+   "lastOk": null,
+   "note": "Skipped: public search returned 403; not retried."
+  },
+  "Facebook": {
+   "lastOk": null,
+   "note": "Not checked; public readability was not established."
+  }
+ }
+}
