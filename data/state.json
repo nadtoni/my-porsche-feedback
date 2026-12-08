@@ -1,0 +1,97 @@
+{
+ "lastRun": "2026-12-08T06:16:14Z",
+ "sources": {
+  "itunes_lookup": {
+   "lastOk": "2026-12-08T06:16:14Z",
+   "note": "Search API identified My Porsche as app id 1542743354."
+  },
+  "app_store_us": {
+   "lastOk": "2026-12-08T06:16:14Z",
+   "note": "RSS returned HTTP 200 with no review entries."
+  },
+  "app_store_gb": {
+   "lastOk": "2026-12-08T06:16:14Z",
+   "note": "RSS returned HTTP 200 with no review entries."
+  },
+  "app_store_de": {
+   "lastOk": "2026-12-08T06:16:14Z",
+   "note": "RSS returned HTTP 200 with no review entries."
+  },
+  "app_store_fr": {
+   "lastOk": "2026-12-08T06:16:14Z",
+   "note": "RSS returned HTTP 200 with no review entries."
+  },
+  "app_store_it": {
+   "lastOk": "2026-12-08T06:16:14Z",
+   "note": "RSS returned HTTP 200 with no review entries."
+  },
+  "app_store_es": {
+   "lastOk": "2026-12-08T06:16:14Z",
+   "note": "RSS returned HTTP 200 with no review entries."
+  },
+  "app_store_nl": {
+   "lastOk": "2026-12-08T06:16:14Z",
+   "note": "RSS returned HTTP 200 with no review entries."
+  },
+  "app_store_ch": {
+   "lastOk": "2026-12-08T06:16:14Z",
+   "note": "RSS returned HTTP 200 with no review entries."
+  },
+  "app_store_at": {
+   "lastOk": "2026-12-08T06:16:14Z",
+   "note": "RSS returned HTTP 200 with no review entries."
+  },
+  "app_store_cn": {
+   "lastOk": "2026-12-08T06:16:14Z",
+   "note": "RSS returned HTTP 200 with no review entries."
+  },
+  "app_store_jp": {
+   "lastOk": "2026-12-08T06:16:14Z",
+   "note": "RSS returned HTTP 200 with no review entries."
+  },
+  "app_store_au": {
+   "lastOk": "2026-12-08T06:16:14Z",
+   "note": "RSS returned HTTP 200 with no review entries."
+  },
+  "app_store_ca": {
+   "lastOk": "2026-12-08T06:16:14Z",
+   "note": "RSS returned HTTP 200 with no review entries."
+  },
+  "google_play": {
+   "lastOk": "2026-12-08T06:16:14Z",
+   "note": "Public page readable; latest visible review was dated 2026-12-03 but its listing URL already exists in out-of-scope.json, so skipped as duplicate."
+  },
+  "pff_porsche_forum": {
+   "lastOk": "2026-12-08T06:16:14Z",
+   "note": "Public search readable; no qualifying My Porsche charging feedback from the last 14 days. The recent charging result concerned charger output, not the app."
+  },
+  "reddit": {
+   "lastOk": null,
+   "note": "r/electricvehicles search returned 403; stopped further Reddit checks without retrying."
+  },
+  "taycanforum": {
+   "lastOk": null,
+   "note": "Search page returned 403/security verification; skipped without retrying."
+  },
+  "rennlist": {
+   "lastOk": null,
+   "note": "Search page returned 403; skipped without retrying."
+  },
+  "facebook": {
+   "lastOk": null,
+   "note": "Public post search returned 404; no login attempted."
+  },
+  "public_search_google": {
+   "lastOk": null,
+   "note": "Search returned 429; skipped."
+  },
+  "public_search_duckduckgo": {
+   "lastOk": null,
+   "note": "Search required a human-verification challenge; skipped."
+  },
+  "public_search_bing": {
+   "lastOk": "2026-12-08T06:16:14Z",
+   "note": "Search pages loaded but exposed no readable result set."
+  }
+ }
+}
