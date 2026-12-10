@@ -1,0 +1,77 @@
+{
+ "lastRun": "2026-12-10T06:14:11.632Z",
+ "sources": {
+  "app-store-us": {
+   "lastOk": "2026-12-10T06:14:11.632Z",
+   "note": "iTunes customerreviews JSON feed returned no entries."
+  },
+  "app-store-gb": {
+   "lastOk": "2026-12-10T06:14:11.632Z",
+   "note": "iTunes customerreviews JSON feed returned no entries."
+  },
+  "app-store-de": {
+   "lastOk": "2026-12-10T06:14:11.632Z",
+   "note": "iTunes customerreviews JSON feed returned no entries."
+  },
+  "app-store-fr": {
+   "lastOk": "2026-12-10T06:14:11.632Z",
+   "note": "iTunes customerreviews JSON feed returned no entries."
+  },
+  "app-store-it": {
+   "lastOk": "2026-12-10T06:14:11.632Z",
+   "note": "iTunes customerreviews JSON feed returned no entries."
+  },
+  "app-store-es": {
+   "lastOk": "2026-12-10T06:14:11.632Z",
+   "note": "iTunes customerreviews JSON feed returned no entries."
+  },
+  "app-store-nl": {
+   "lastOk": "2026-12-10T06:14:11.632Z",
+   "note": "iTunes customerreviews JSON feed returned no entries."
+  },
+  "app-store-ch": {
+   "lastOk": "2026-12-10T06:14:11.632Z",
+   "note": "iTunes customerreviews JSON feed returned no entries."
+  },
+  "app-store-at": {
+   "lastOk": "2026-12-10T06:14:11.632Z",
+   "note": "iTunes customerreviews JSON feed returned no entries."
+  },
+  "app-store-cn": {
+   "lastOk": "2026-12-10T06:14:11.632Z",
+   "note": "iTunes customerreviews JSON feed returned no entries."
+  },
+  "app-store-jp": {
+   "lastOk": "2026-12-10T06:14:11.632Z",
+   "note": "iTunes customerreviews JSON feed returned no entries."
+  },
+  "app-store-au": {
+   "lastOk": "2026-12-10T06:14:11.632Z",
+   "note": "iTunes customerreviews JSON feed returned no entries."
+  },
+  "app-store-ca": {
+   "lastOk": "2026-12-10T06:14:11.632Z",
+   "note": "iTunes customerreviews JSON feed returned no entries."
+  },
+  "google-play": {
+   "lastOk": "2026-12-10T06:14:11.632Z",
+   "note": "Public listing readable; recent Dec 9 review is non-charging and archived."
+  },
+  "reddit": {
+   "lastOk": "2026-12-10T06:14:11.632Z",
+   "note": "Public search returned HTTP 403; skipped."
+  },
+  "taycanforum": {
+   "lastOk": "2026-12-10T06:14:11.632Z",
+   "note": "Public forum search returned HTTP 403; skipped."
+  },
+  "rennlist": {
+   "lastOk": "2026-12-10T06:14:11.632Z",
+   "note": "Public forum search returned HTTP 403; skipped."
+  },
+  "web-search": {
+   "lastOk": "2026-12-10T06:14:11.632Z",
+   "note": "Google search returned HTTP 429; DuckDuckGo presented an anti-bot challenge."
+  }
+ }
+}

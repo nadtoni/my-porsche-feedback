@@ -1738,5 +1738,26 @@
   "site": "Porsche Newsroom",
   "problem": "ctx-update",
   "archivedReason": "Remote/connected-car issue, outside Public/Home charging"
+ },
+ {
+  "id": "google-play-2026-12-09-sign-in-connectivity",
+  "title": "Recent review reports repeated sign-in and slow vehicle connection",
+  "source": "Google Play",
+  "sourceUrl": "https://play.google.com/store/apps/details?id=com.porsche.one",
+  "postDate": "2026-12-09",
+  "collectedAt": "2026-12-10T06:14:11.632Z",
+  "summary": "The review reports repeated sign-in loops and says connecting to the car takes five to eight minutes. These login and general vehicle-connection issues are not specifically about charging.",
+  "sentiment": "Negative",
+  "themes": [
+   "Login",
+   "Connectivity"
+  ],
+  "rawExcerpt": "\"stuck in an infinite log in loop\" / \"takes a solid 5-8mins to connect to the car\"",
+  "duplicate": false,
+  "place": null,
+  "product": "My Porsche app",
+  "car": null,
+  "site": "Google Play",
+  "reason": "Login and general vehicle-connection issues are outside the public and home charging scope."
  }
 ]
