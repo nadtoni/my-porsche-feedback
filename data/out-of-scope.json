@@ -1738,5 +1738,118 @@
   "site": "Porsche Newsroom",
   "problem": "ctx-update",
   "archivedReason": "Remote/connected-car issue, outside Public/Home charging"
+ },
+ {
+  "id": "app-store-us-2026-12-09-14890723468",
+  "title": "Vehicle search fails after an app update",
+  "source": "App Store",
+  "sourceUrl": "https://itunes.apple.com/us/rss/customerreviews/id=1542743354/sortby=mostrecent/json#review-14890723468",
+  "postDate": "2026-12-09",
+  "collectedAt": "2026-12-11T06:17:33Z",
+  "summary": "A review reports that vehicle search stopped working in the mobile app after an update. It describes a redirect to the mobile site as a workaround; the report is about general vehicle search, not charging.",
+  "sentiment": "Negative",
+  "themes": [
+   "Vehicle search",
+   "App navigation"
+  ],
+  "rawExcerpt": "This new update has resulted in an issue with vehicle lookup failure on the mobile version.",
+  "duplicate": false,
+  "place": "US",
+  "product": "My Porsche app",
+  "reason": "General vehicle search is outside the public- or home-charging scope."
+ },
+ {
+  "id": "app-store-us-2026-11-30-14856707913",
+  "title": "Privacy mode prevents information sharing",
+  "source": "App Store",
+  "sourceUrl": "https://itunes.apple.com/us/rss/customerreviews/id=1542743354/sortby=mostrecent/json#review-14856707913",
+  "postDate": "2026-11-30",
+  "collectedAt": "2026-12-11T06:17:33Z",
+  "summary": "A review says the app often enters privacy mode, during which no information is shared. The issue is not specifically about charging.",
+  "sentiment": "Negative",
+  "themes": [
+   "Privacy mode",
+   "App status"
+  ],
+  "rawExcerpt": "The app often go into privacy mode. During privacy mode no information is shared",
+  "duplicate": false,
+  "place": "US",
+  "product": "My Porsche app",
+  "reason": "General privacy mode behavior is outside the public- or home-charging scope."
+ },
+ {
+  "id": "app-store-us-2026-11-30-14853949947",
+  "title": "Request for iPhone Duo support",
+  "source": "App Store",
+  "sourceUrl": "https://itunes.apple.com/us/rss/customerreviews/id=1542743354/sortby=mostrecent/json#review-14853949947",
+  "postDate": "2026-11-30",
+  "collectedAt": "2026-12-11T06:17:33Z",
+  "summary": "A review requests support for iPhone Duo and a newer iOS development environment. The compatibility request does not concern charging.",
+  "sentiment": "Neutral",
+  "themes": [
+   "Device compatibility"
+  ],
+  "rawExcerpt": "For Porsche to demonstrate they are on the cutting edge, they need to support iPhone Duo.",
+  "duplicate": false,
+  "place": "US",
+  "product": "My Porsche app",
+  "reason": "A general app compatibility request is outside the public- or home-charging scope."
+ },
+ {
+  "id": "app-store-us-2026-11-28-14846836698",
+  "title": "Request for a macOS widget",
+  "source": "App Store",
+  "sourceUrl": "https://itunes.apple.com/us/rss/customerreviews/id=1542743354/sortby=mostrecent/json#review-14846836698",
+  "postDate": "2026-11-28",
+  "collectedAt": "2026-12-11T06:17:33Z",
+  "summary": "A review praises the app and asks for a macOS widget. The feature request is not charging-related.",
+  "sentiment": "Positive",
+  "themes": [
+   "Feature request",
+   "Desktop support"
+  ],
+  "rawExcerpt": "Good app, create a widget for MacOS",
+  "duplicate": false,
+  "place": "US",
+  "product": "My Porsche app",
+  "reason": "A general desktop widget request is outside the public- or home-charging scope."
+ },
+ {
+  "id": "app-store-us-2026-11-28-14845617594",
+  "title": "Financial Services payment flow crashes",
+  "source": "App Store",
+  "sourceUrl": "https://itunes.apple.com/us/rss/customerreviews/id=1542743354/sortby=mostrecent/json#review-14845617594",
+  "postDate": "2026-11-28",
+  "collectedAt": "2026-12-11T06:17:33Z",
+  "summary": "A review reports that the app crashes when opening the Financial Services payment flow and says online payments also cause difficulty. This is a financial-services payment issue, not payment at a public charger.",
+  "sentiment": "Negative",
+  "themes": [
+   "Financial Services",
+   "App crash"
+  ],
+  "rawExcerpt": "Clicking on financial services / make a payment in the app makes it crash.",
+  "duplicate": false,
+  "place": "US",
+  "product": "My Porsche app",
+  "reason": "Financial Services bill payment is outside the charging-payment scope."
+ },
+ {
+  "id": "app-store-ca-2026-12-09-14891399002",
+  "title": "General app navigation and search errors",
+  "source": "App Store",
+  "sourceUrl": "https://itunes.apple.com/ca/rss/customerreviews/id=1542743354/sortby=mostrecent/json#review-14891399002",
+  "postDate": "2026-12-09",
+  "collectedAt": "2026-12-11T06:17:33Z",
+  "summary": "A review reports difficulty finding items, searching for used vehicles, and using the configurator, and says it falls back to desktop. The report does not concern charging.",
+  "sentiment": "Negative",
+  "themes": [
+   "App navigation",
+   "Vehicle search"
+  ],
+  "rawExcerpt": "Struggling finding things or searching used or using configurator. End up going to desktop",
+  "duplicate": false,
+  "place": "Canada",
+  "product": "My Porsche app",
+  "reason": "General app navigation and vehicle search are outside the public- or home-charging scope."
  }
 ]
