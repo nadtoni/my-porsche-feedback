@@ -1,0 +1,29 @@
+{
+ "lastRun": "2026-12-11T06:17:57Z",
+ "sources": {
+  "app_store": {
+   "lastOk": "2026-12-11T06:17:57Z",
+   "note": "The iTunes lookup identified My Porsche (ID 1542743354); all 13 storefront feeds responded. Six recent non-charging US/CA reviews were archived, 11 storefronts had no entries, and no charging reports were found."
+  },
+  "google_play": {
+   "lastOk": "2026-12-11T06:17:57Z",
+   "note": "The public listing and reviews were readable. The latest recent non-charging review used a listing URL already present in out-of-scope.json and was skipped as a duplicate."
+  },
+  "reddit": {
+   "lastOk": "2026-12-11T06:17:57Z",
+   "note": "Search returned HTTP 403; skipped without retry."
+  },
+  "taycanforum": {
+   "lastOk": "2026-12-11T06:17:57Z",
+   "note": "Search returned HTTP 403/security verification; skipped without retry."
+  },
+  "rennlist": {
+   "lastOk": "2026-12-11T06:17:57Z",
+   "note": "Search returned HTTP 403; skipped without retry."
+  },
+  "forum_search": {
+   "lastOk": "2026-12-11T06:17:57Z",
+   "note": "Google search returned HTTP 429 and DuckDuckGo required human verification; Bing returned unrelated results, so no forum items could be verified."
+  }
+ }
+}
